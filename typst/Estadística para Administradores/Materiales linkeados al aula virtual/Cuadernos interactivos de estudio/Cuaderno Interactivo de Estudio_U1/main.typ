@@ -1,4 +1,4 @@
-#import "@local/catedra:0.1.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 1, titulo: [Estadística descriptiva: mirar los datos para decidir], formulas-con-unidad: true)
 #let p = colores("ea")
 

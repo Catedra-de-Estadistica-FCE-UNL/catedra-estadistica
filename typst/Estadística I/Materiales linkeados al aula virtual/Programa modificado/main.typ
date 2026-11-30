@@ -1,4 +1,4 @@
-#import "@local/catedra:0.1.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: documento.with(
   asignatura: "ei",
   portada: "institucional",

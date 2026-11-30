@@ -23,17 +23,17 @@ typst/
 
 ## Cómo se escriben los documentos
 
-Todos usan el paquete `catedra` (repo `Catedra-de-Estadistica-FCE-UNL/typst-catedra`, local en `../typst-catedra`):
+Todos usan el paquete `plantilla-typst-catedra-estadistica` (repo `Catedra-de-Estadistica-FCE-UNL/plantilla-typst-catedra-estadistica`, local en `../plantilla-typst-catedra-estadistica`):
 
 ```typ
-#import "@local/catedra:0.1.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 1, titulo: [...])
 ```
 
-**Antes de crear o editar un documento, leer `../typst-catedra/GUIA.md`.** Regla central: nada de formato directo
+**Antes de crear o editar un documento, leer `../plantilla-typst-catedra-estadistica/GUIA.md`.** Regla central: nada de formato directo
 en los documentos; si falta un componente, se agrega al paquete.
 
 ## Compilar en local
 
 `typst compile "typst/<ruta>/main.typ"` — el paquete se resuelve por el enlace
-`%APPDATA%\typst\packages\local\catedra\0.1.0` → `../typst-catedra`. Fuente requerida: Source Sans 3.
+`%APPDATA%\typst\packages\local\plantilla-typst-catedra-estadistica\0.1.0` → `../plantilla-typst-catedra-estadistica`. Fuente requerida: Source Sans 3.

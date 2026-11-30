@@ -5,4 +5,6 @@
 !.gitattributes
 
 
-typst/
+# De typst/ solo se trackean los paquetes (por ahora)
+typst/*
+!typst/packages/

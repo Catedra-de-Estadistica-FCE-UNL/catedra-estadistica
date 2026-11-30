@@ -7,12 +7,10 @@ Materiales de la Cátedra de Estadística (FCE-UNL) escritos en Typst.
 ```
 typst/
 ├─ Cátedra de Estadística/          documentos de toda la cátedra (protocolos, acuerdos)
-└─ <Materia>/          (misma estructura que "Materiales linkeados al aula virtual" del Drive)
+└─ <Materia>/          (estructura de "Materiales linkeados al aula virtual" del Drive, solo lo que es Typst)
    ├─ Banner AATD1/ · Consigna AATD1/ · Modalidad de cursado/ · Programa modificado/ ...
    ├─ Actividades introductorias/
-   ├─ Base de datos AATD1/
    ├─ Cuadernos interactivos de estudio/
-   ├─ Guiones de clase/
    └─ TP y resoluciones/
 ```
 

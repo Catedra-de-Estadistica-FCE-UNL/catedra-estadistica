@@ -1,6 +1,5 @@
 #import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 1, titulo: [Estadística descriptiva: mirar los datos para decidir], formulas-con-unidad: true)
-#let p = colores("ea")
 
 Las organizaciones generan datos todo el tiempo: ventas, turnos, legajos, encuestas, pagos digitales. En esta unidad van a aprender a ordenarlos, resumirlos y mostrarlos para convertirlos en información útil. Es el primer paso del pensamiento estadístico: entender la variabilidad antes de decidir.
 
@@ -16,14 +15,12 @@ Las organizaciones generan datos todo el tiempo: ventas, turnos, legajos, encues
 
 #hoja-de-ruta()
 
-#pagebreak()
-
 #sec(none, [Video introductorio y sobre los ejemplos], min: 10, video: 5, oculta: true)
 #video([Mirar para decidir], "https://youtu.be/uHEkJwdsBMM", dur: [5 min])[Un video para empezar: qué preguntas de la administración se responden con estadística descriptiva, con casos de empresas, del sector público y de organizaciones sociales.]
 
 #tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno se construyeron con fines didácticos a partir de situaciones habituales en distintas organizaciones, y son diferentes de los del caso Grano Litoral que se trabaja en las clases. Salvo que la fuente indique un organismo oficial, los datos son ficticios.]
 
-#sec("1.1", [¿Qué es la estadística y para qué sirve en la gestión?], min: 5)
+#sec([¿Qué es la estadística y para qué sirve en la gestión?], min: 5)<s-estadistica>
 
 #pregunta("En la gestión")[Una tienda online registra miles de pedidos por mes; un hospital, miles de atenciones en la guardia; un municipio, miles de trámites. ¿Qué tendría que mirar quien administra para decidir mejor?]
 
@@ -37,7 +34,7 @@ La *estadística inferencial* es el conjunto de métodos utilizados para conocer
 
 Esta unidad trabaja con la estadística descriptiva. Hoy a las organizaciones no les faltan datos: les sobran. Miles de registros, por sí solos, son solo ruido… hasta que alguien los ordena, los resume y los convierte en información para decidir.
 
-#sec("1.2", [Variable estadística e indicadores], min: 5)
+#sec([Variable estadística e indicadores], min: 5)<s-variable>
 
 #pregunta("Gestión de personas")[Recursos Humanos quiere conocer mejor al personal. ¿Qué características de cada empleado conviene registrar? ¿Y cómo se convierten en información para la dirección?]
 
@@ -68,17 +65,17 @@ En la gestión, los datos de una variable rara vez se miran uno por uno. Se los 
 
 #tener[Un indicador es tan bueno como la variable en la que se apoya. Si la variable no está bien definida en tiempo y espacio, el indicador no se puede comparar ni interpretar.]
 
-#sec("1.3", [Escalas de medición y tipos de datos], min: 5)
+#sec([Escalas de medición y tipos de datos], min: 5)<s-escalas>
 
 #pregunta("Cooperativa de servicios")[La cooperativa preguntó a sus asociados qué tan satisfechos están con el servicio. ¿Se puede calcular un promedio con las respuestas «satisfecho» o «insatisfecho»?]
 
 Las escalas de medición se presentan en *orden de inclusión*: cada una cumple las propiedades de la anterior y agrega una nueva.
 
-#defi("Escala nominal")[Los valores son etiquetas o nombres de los atributos de la variable. Las categorías son mutuamente excluyentes y exhaustivas. \ _Ejemplos:_ estado civil de los empleados; rubro de los comercios habilitados en un municipio.]
+#defi("Escala nominal", ejemplos: [estado civil de los empleados; rubro de los comercios habilitados en un municipio.])[Los valores son etiquetas o nombres de los atributos de la variable. Las categorías son mutuamente excluyentes y exhaustivas.]
 
-#defi("Escala ordinal")[Cumple la propiedad de la escala nominal y, además, permite establecer un orden o jerarquía entre las categorías. \ _Ejemplos:_ nivel de idioma de los empleados; nivel de satisfacción de los asociados.]
+#defi("Escala ordinal", ejemplos: [nivel de idioma de los empleados; nivel de satisfacción de los asociados.])[Cumple la propiedad de la escala nominal y, además, permite establecer un orden o jerarquía entre las categorías.]
 
-#defi("Escala numérica")[Cumple las propiedades de la escala ordinal y, además, la distancia entre valores se expresa en términos de una unidad de medición fija, que tiene un significado. \ _Ejemplos:_ años de antigüedad; minutos de espera; monto de un pedido.]
+#defi("Escala numérica", ejemplos: [años de antigüedad; minutos de espera; monto de un pedido.])[Cumple las propiedades de la escala ordinal y, además, la distancia entre valores se expresa en términos de una unidad de medición fija, que tiene un significado.]
 
 #tabla(([Tipo de dato], [Escala de medición], [Ejemplo en la gestión]), ([Cualitativo], [Nominal u ordinal], [Área de trabajo; nivel de satisfacción]),
     ([Cuantitativo], [Numérica], [Cantidad de integrantes del hogar; tiempo de espera]),
@@ -86,7 +83,7 @@ Las escalas de medición se presentan en *orden de inclusión*: cada una cumple 
 
 #tener[La escala de medición define qué se puede hacer con los datos: qué tablas, qué gráficos y qué medidas tienen sentido. Con variables medidas en escala ordinal, como el nivel de satisfacción, no se calcula un promedio, pero sí se puede informar la categoría más frecuente.]
 
-#sec("1.4", [Población estadística y muestra], min: 5)
+#sec([Población estadística y muestra], min: 5)<s-poblacion>
 
 #pregunta("Hospital público")[Los 320 trabajadores del hospital, ¿son «la población»? ¿O la población son sus antigüedades, sus áreas de trabajo, sus sueldos?]
 
@@ -108,7 +105,7 @@ Si se seleccionan 40 legajos y se registra la antigüedad de esas personas, las 
 
 #tener[En la clase se explora la representatividad con una simulación. El tema se profundiza en Inferencia Estadística.]
 
-#sec("1.5", [Presentación de datos: tablas], min: 20, video: 4)
+#sec([Presentación de datos: tablas], min: 20, video: 4)<s-tablas>
 
 #pregunta("Sector público")[¿Cómo se distribuye la población activa de Santa Fe según su categoría ocupacional? ¿Qué peso tiene el empleo público?]
 
@@ -158,7 +155,7 @@ donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. El 
 
 #video([Regla de Sturges], "https://youtu.be/FoUuLmJL_zY", dur: [4.5 min])[Tratamiento de datos agrupados en intervalos de clase: cuándo agrupar, con criterio previo o con reglas empíricas, y cómo se aplica la regla de Sturges.]
 
-#sec("1.6", [Presentación de datos: gráficos], min: 30, video: 15)
+#sec([Presentación de datos: gráficos], min: 30, video: 15)<s-graficos>
 
 #pregunta("Organizaciones sociales")[¿Qué gráfico conviene para mostrar las edades de los asociados de una mutual? ¿Y para comparar la satisfacción de dos sucursales?]
 
@@ -212,7 +209,7 @@ El gráfico adecuado depende del tipo de dato. Como en las tablas, todo gráfico
 
 #video([Tutorial: tablas y gráficos en InfoStat], "https://youtu.be/HaalGx2kREU", dur: [5 min])[Paso a paso para construir tablas de distribución de frecuencias, gráficos de barras, de sectores e histogramas con el software InfoStat.]
 
-#sec("1.7", [Montos en el tiempo: moneda corriente y moneda constante], min: 10)
+#sec([Montos en el tiempo: moneda corriente y moneda constante], min: 10)<s-moneda>
 
 #pregunta("Mutual")[Una mutual cobró \$ 52,0 millones en cuotas sociales en diciembre de 2024 y \$ 66,6 millones en diciembre de 2025. ¿Sus ingresos crecieron un 28 %? ¿Crecieron igual en todos sus planes?]
 
@@ -226,7 +223,7 @@ Cuando se comparan montos de distintos períodos (ventas, sueldos, ingresos, cos
 
 Para pasar un monto de moneda corriente a moneda constante se lo *deflacta*, es decir, se lo divide por un índice de precios. El IPC actúa como *deflactor*:
 
-#formula([Monto a precios constantes], $V_t^"const" = V_t^"corr" dot "IPC"_"ref" / "IPC"_t$)
+#formula([Monto a precios constantes], $V_t^"const" = V_t^"corr" dot "IPC"_"ref" / "IPC"_t$)<f-deflactar>
 
 donde $V_t^"corr"$ es el monto del período $t$ a precios corrientes, $"IPC"_t$ es el índice de ese período y $"IPC"_"ref"$, el del período de referencia en cuyos pesos se quieren expresar los montos. Si se toma como referencia el período base ($"IPC"_"ref" = 100$), los montos quedan expresados en pesos del período base. Para comparar dos períodos se usa la variación porcentual:
 
@@ -239,16 +236,17 @@ donde $V_t^"corr"$ es el monto del período $t$ a precios corrientes, $"IPC"_t$ 
     ([Total], [52,0], [69,2], [66,6], [−3,7]),
   titulo: [Ingresos por cuotas sociales de una mutual de la ciudad de Santa Fe según plan de cobertura, a precios corrientes y a precios constantes de diciembre de 2025. Diciembre de 2024 y diciembre de 2025], fuente: [Ingresos: área contable de la mutual (datos ficticios). IPC: Instituto Provincial de Estadística y Censos (IPEC) de Santa Fe, Índice de Precios al Consumidor, nivel general (base 2014 = 100): diciembre de 2024 = 14.839,1; diciembre de 2025 = 19.743,0.], total: true, columnas: (2.3cm, 2.6cm, 3.2cm, 2.6cm, 2.6cm))
 
-*Paso 1. Deflactar.* Se expresan los montos de diciembre de 2024 en pesos de diciembre de 2025 con la fórmula (1-2). El cociente de los índices es $19.743,0 \/ 14.839,1 approx 1,3305$; por ejemplo, para el plan básico: \
-$V_"dic 2024"^"const" = 18,0 dot (19.743,0) / (14.839,1) approx 23,9$ millones.
+#paso([Deflactar])[Se expresan los montos de diciembre de 2024 en pesos de diciembre de 2025 con la fórmula @f-deflactar. El cociente de los índices es $19.743,0 \/ 14.839,1 approx 1,3305$; por ejemplo, para el plan básico:
+$ V_"dic 2024"^"const" = 18,0 dot (19.743,0) / (14.839,1) approx 23,9 "millones." $]
 
-*Paso 2. Comparar.* Con los dos años en pesos de diciembre de 2025: \
-plan básico: $(25,8 \/ 23,9 - 1) dot 100 approx +7,7 %$; total: $(66,6 \/ 69,2 - 1) dot 100 approx -3,7 %$. \
-A precios corrientes, en cambio, el total habría crecido un $(66,6 \/ 52,0 - 1) dot 100 approx 28,1 %$, mientras que los precios subieron un $(19.743,0 \/ 14.839,1 - 1) dot 100 approx 33,0 %$.
+#paso([Comparar])[Con los dos años en pesos de diciembre de 2025:
+- plan básico: $(25,8 \/ 23,9 - 1) dot 100 approx +7,7 %$;
+- total: $(66,6 \/ 69,2 - 1) dot 100 approx -3,7 %$.
+A precios corrientes, en cambio, el total habría crecido un $(66,6 \/ 52,0 - 1) dot 100 approx 28,1 %$, mientras que los precios subieron un $(19.743,0 \/ 14.839,1 - 1) dot 100 approx 33,0 %$.]
 
 #figura([Ingresos por cuotas sociales de una mutual de la ciudad de Santa Fe según plan de cobertura, a precios constantes de diciembre de 2025. Diciembre de 2024 y diciembre de 2025],
   barras(("Básico", "Intermedio", "Superior"), (23.9, 29.3, 16.0), (25.8, 28.4, 12.4),
-    leyenda: ([Diciembre de 2024], [Diciembre de 2025]), colores: (p.primario-medio, p.primario), ylab: [Ingresos (millones de \$ de dic. 2025)], xlab: [Plan de cobertura],
+    leyenda: ([Diciembre de 2024], [Diciembre de 2025]), temporal: true, ylab: [Ingresos (millones de \$ de dic. 2025)], xlab: [Plan de cobertura],
     max: 35, paso: 5, ancho: 11cm, alto: 4.4cm, dec: 1, ancho-barra: 1.1cm),
   fuente: [Área contable de la mutual (datos ficticios), deflactados con el IPC de Santa Fe (IPEC).], obs: [En este gráfico la altura de cada barra representa pesos de ingresos, no cantidad de asociados. El orden de los planes lo da la variable (ordinal).])
 
@@ -261,20 +259,19 @@ A precios corrientes, en cambio, el total habría crecido un $(66,6 \/ 52,0 - 1)
 
 #tener[El título o el encabezado debe indicar siempre si los montos están *a precios corrientes* o *a precios constantes*, y de qué período. Comparar montos de distintos períodos sin deflactarlos es otra forma de presentar los datos de manera engañosa. Los números índice se estudian con más detalle en la unidad de Series.]
 
-#sec("1.8", [Medidas de tendencia central], min: 15)
+#sec([Medidas de tendencia central], min: 15)<s-tendencia>
 
 #pregunta("Gestión de personas")[Un político promete que, si gana, nadie va a cobrar por debajo del sueldo promedio nacional. ¿Es posible cumplir esa promesa?]
 
 #subsec[Antes de calcular: la notación]
 Las fórmulas de esta unidad usan una notación que conviene tener clara desde el principio.
 
-#tener(titulo: [NOTACIÓN · SUBÍNDICES Y SUMATORIA], partir: true)[
+#tener(titulo: [NOTACIÓN · SUBÍNDICES Y SUMATORIA], partir: true,
+  ejemplo: [Las ventas semanales (en millones de \$) de las cuatro sucursales de una cadena de ferreterías fueron $x_1 = 12$, $x_2 = 8$, $x_3 = 15$ y $x_4 = 10$. Entonces $n = 4$, $sum_(i=1)^4 x_i = 12 + 8 + 15 + 10 = 45$ y $sum_(i=1)^4 x_i^2 = 144 + 64 + 225 + 100 = 533$. Ordenado el lote, $x_((1)) = 8$ y $x_((4)) = 15$. Observen que $sum x_i^2 = 533$ no es lo mismo que $(sum x_i)^2 = 2.025$.])[
 - $x$ designa la variable, y $x_i$, el valor observado en la unidad experimental $i$. El *subíndice* $i$ es un contador: $x_1$ es el primer dato registrado, $x_2$ el segundo, y así hasta $x_n$, donde $n$ es la cantidad de datos.
 - El paréntesis en el subíndice indica *lote ordenado*: $x_((1))$ es el menor valor, $x_((2))$ el segundo menor, …, $x_((n))$ el mayor. Se los llama *estadísticos de orden*.
 - La letra griega $sum$ (sigma mayúscula) indica una *sumatoria*. La expresión $sum_(i=1)^n x_i$ se lee «sumatoria de $x_i$, para $i$ desde 1 hasta $n$» y significa $x_1 + x_2 + dots + x_n$.
-- En los datos agrupados, $k$ es la cantidad de categorías o intervalos, $f_i$ la frecuencia de la categoría o intervalo $i$, y $m_i$ su marca de clase.
-
-_Ejemplo._ Las ventas semanales (en millones de \$) de las cuatro sucursales de una cadena de ferreterías fueron $x_1 = 12$, $x_2 = 8$, $x_3 = 15$ y $x_4 = 10$. Entonces $n = 4$, $sum_(i=1)^4 x_i = 12 + 8 + 15 + 10 = 45$ y $sum_(i=1)^4 x_i^2 = 144 + 64 + 225 + 100 = 533$. Ordenado el lote, $x_((1)) = 8$ y $x_((4)) = 15$. Observen que $sum x_i^2 = 533$ no es lo mismo que $(sum x_i)^2 = 2.025$.]
+- En los datos agrupados, $k$ es la cantidad de categorías o intervalos, $f_i$ la frecuencia de la categoría o intervalo $i$, y $m_i$ su marca de clase.]
 
 #defi("Modo (Mo)")[Es el valor de la variable que se presenta con mayor frecuencia. Puede haber más de uno o ser único, se puede calcular en cualquier escala de medición y puede no ser representativo.]
 
@@ -282,11 +279,11 @@ _Ejemplo._ Las ventas semanales (en millones de \$) de las cuatro sucursales de 
 
 #defi("Media aritmética")[Es el valor de la variable que se corresponde con el promedio aritmético del lote de datos. Requiere escala numérica, es afectada por valores extremos y es el punto de equilibrio del lote.]
 
-#formula([Media aritmética (datos sin agrupar)], $overline(x) = (sum_(i=1)^n x_i) / n$)
-#formula([Posición de la mediana (datos sin agrupar)], $Pos Me = (n + 1) / 2$)
+#formula([Media aritmética], caso: [datos sin agrupar], $overline(x) = (sum_(i=1)^n x_i) / n$)
+#formula([Posición de la mediana], caso: [datos sin agrupar], $Pos Me = (n + 1) / 2$)
 
 #ejemplo("Fundación")[Sueldos de bolsillo (en miles de \$) de los nueve integrantes del área administrativa de una fundación en septiembre de 2026, ya ordenados:
-#align(center)[850 #h(8pt) 900 #h(8pt) 920 #h(8pt) 950 #h(8pt) 980 #h(8pt) 1.000 #h(8pt) 1.050 #h(8pt) 3.200 #h(8pt) 4.500]
+#lote(850, 900, 920, 950, 980, 1000, 1050, 3200, 4500)
 La media es $overline(x) = 14.350 \/ 9 approx 1.594,4$ miles de pesos. La posición de la mediana es $(9 + 1) \/ 2 = 5$, de modo que $Me = x_((5)) = 980$ miles de pesos.
 
 #lectura[Siete de las nueve personas cobran menos que el promedio: los dos sueldos más altos lo empujan hacia arriba. La mediana describe mejor lo que gana la mayoría del área: la mitad cobra 980 mil pesos o menos. Por eso la promesa del político es imposible: siempre habrá personas por debajo del promedio.]]
@@ -294,12 +291,12 @@ La media es $overline(x) = 14.350 \/ 9 approx 1.594,4$ miles de pesos. La posici
 #subsec[Media y mediana con datos agrupados en intervalos]
 Cuando solo se dispone de la tabla agrupada, se supone que todos los datos de un intervalo toman el valor de su marca de clase. El resultado es una *aproximación*.
 
-#formula([Media aritmética (datos agrupados)], $overline(x) approx (sum_(i=1)^k m_i dot f_i) / n$)
-#formula([Mediana (datos agrupados)], $Me approx L_i + (n\/2 - F_(i))/f_i dot A_i$)
+#formula([Media aritmética], caso: [datos agrupados], $overline(x) approx (sum_(i=1)^k m_i dot f_i) / n$)
+#formula([Mediana], caso: [datos agrupados], $Me approx L_i + (n\/2 - F_(i))/f_i dot A_i$)<f-mediana-agrupados>
 
-En la fórmula (1-7), el intervalo $\[L_i ; L_(i+1))$ es el que contiene la posición central, $F_i$ es la cantidad de datos menores que $L_i$ (la frecuencia acumulada «menor que» de ese intervalo), $f_i$ su frecuencia y $A_i$ su amplitud.
+En la fórmula @f-mediana-agrupados, el intervalo $\[L_i ; L_(i+1))$ es el que contiene la posición central, $F_i$ es la cantidad de datos menores que $L_i$ (la frecuencia acumulada «menor que» de ese intervalo), $f_i$ su frecuencia y $A_i$ su amplitud.
 
-#ejemplo("Mutual")[Con la tabla de edades de los 120 asociados (sección 1.5), las marcas de clase son 33, 39, 45, 51, 57, 63, 69 y 75. Entonces:
+#ejemplo("Mutual")[Con la tabla de edades de los 120 asociados (@s-tablas), las marcas de clase son 33, 39, 45, 51, 57, 63, 69 y 75. Entonces:
 $ sum_(i=1)^8 m_i f_i = 33 dot 6 + 39 dot 11 + 45 dot 18 + 51 dot 24 + 57 dot 22 + 63 dot 17 + 69 dot 13 + 75 dot 9 = 6.558 $
 y $overline(x) approx 6.558 \/ 120 approx 54,7$ años.
 Para la mediana, $n \/ 2 = 60$. Hay 59 asociados menores de 54 años y 81 menores de 60, de modo que el dato central está en el intervalo $\[54 ; 60)$: $Me approx 54 + (60 - 59) \/ 22 dot 6 approx 54,3$ años.
@@ -308,7 +305,7 @@ Para la mediana, $n \/ 2 = 60$. Hay 59 asociados menores de 54 años y 81 menore
 
 #tener[Elegir qué medida usar también es tomar una decisión. En el comedor comunitario, el modo es 4 integrantes (la cantidad más frecuente) y sirve para planificar; en la cooperativa, con datos ordinales, el modo y la mediana son las medidas posibles.]
 
-#sec("1.9", [Medidas de posición], min: 10)
+#sec([Medidas de posición], min: 10)<s-posicion>
 
 #pregunta("Centro de atención al cliente")[¿Qué duración de llamada no es superada por el 90 % de las llamadas que atiende un operador? ¿Cuántos minutos conviene prever por llamada para organizar los turnos?]
 
@@ -318,7 +315,7 @@ Para la mediana, $n \/ 2 = 60$. Hay 59 asociados menores de 54 años y 81 menore
 
 #defi("Cuartiles y deciles")[Los *cuartiles* son tres valores que dividen al lote ordenado en cuatro partes, cada una con aproximadamente el 25 % de las observaciones: $Q_1 = P_(25)$, $Q_2 = Me = P_(50)$ y $Q_3 = P_(75)$. Los *deciles* son nueve valores que lo dividen en diez partes: $D_1 = P_(10)$, $D_2 = P_(20)$, …, $D_9 = P_(90)$.]
 
-#formula([Posición de un percentil (datos sin agrupar)], $Pos P_i = ((n + 1) dot i) / 100$)
+#formula([Posición de un percentil], caso: [datos sin agrupar], $Pos P_i = ((n + 1) dot i) / 100$)
 
 Cuando la posición no es un número entero, el valor se obtiene interpolando entre los dos estadísticos de orden vecinos. Por ejemplo, si $Pos P_(25) = 30,25$, entonces $P_(25) = x_((30)) + 0,25 dot (x_((31)) - x_((30)))$.
 
@@ -329,26 +326,26 @@ Cuando la posición no es un número entero, el valor se obtiene interpolando en
   titulo: [Ejemplos de lectura de medidas de posición en distintas organizaciones], fuente: [Elaboración propia de la cátedra.], alinear: (left, left), columnas: (4.4cm, 1fr))
 
 #ejemplo("Centro de atención al cliente")[Duración (en minutos) de las 23 llamadas atendidas por un operador del centro de atención al cliente de una empresa de servicios de internet de Santa Fe, el martes 6 de octubre de 2026 entre las 8 y las 12, ya ordenadas:
-#align(center)[2 #h(5pt) 3 #h(5pt) 3 #h(5pt) 4 #h(5pt) 4 #h(5pt) 5 #h(5pt) 5 #h(5pt) 5 #h(5pt) 6 #h(5pt) 6 #h(5pt) 7 #h(5pt) 7 #h(5pt) 8 #h(5pt) 8 #h(5pt) 9 #h(5pt) 9 #h(5pt) 10 #h(5pt) 11 #h(5pt) 12 #h(5pt) 13 #h(5pt) 15 #h(5pt) 24 #h(5pt) 38]
+#lote(2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 11, 12, 13, 15, 24, 38)
 
-*Primer cuartil.* $Pos Q_1 = Pos P_(25) = (24 dot 25) \/ 100 = 6$, entonces $Q_1 = x_((6)) = 5$ minutos. \
-_Interpretación:_ aproximadamente el 25 % de las llamadas duró 5 minutos o menos.
+#calculo([Primer cuartil], [$Pos Q_1 = Pos P_(25) = (24 dot 25) \/ 100 = 6$, entonces $Q_1 = x_((6)) = 5$ minutos.],
+  interpretacion: [aproximadamente el 25 % de las llamadas duró 5 minutos o menos.])
 
-*Mediana.* $Pos Me = (24 dot 50) \/ 100 = 12$, entonces $Me = x_((12)) = 7$ minutos. \
-_Interpretación:_ la mitad de las llamadas duró 7 minutos o menos, y la otra mitad, 7 minutos o más.
+#calculo([Mediana], [$Pos Me = (24 dot 50) \/ 100 = 12$, entonces $Me = x_((12)) = 7$ minutos.],
+  interpretacion: [la mitad de las llamadas duró 7 minutos o menos, y la otra mitad, 7 minutos o más.])
 
-*Tercer cuartil.* $Pos Q_3 = (24 dot 75) \/ 100 = 18$, entonces $Q_3 = x_((18)) = 11$ minutos. \
-_Interpretación:_ aproximadamente el 75 % de las llamadas duró 11 minutos o menos; una de cada cuatro superó los 11 minutos.
+#calculo([Tercer cuartil], [$Pos Q_3 = (24 dot 75) \/ 100 = 18$, entonces $Q_3 = x_((18)) = 11$ minutos.],
+  interpretacion: [aproximadamente el 75 % de las llamadas duró 11 minutos o menos; una de cada cuatro superó los 11 minutos.])
 
-*Percentil 15.* $Pos P_(15) = (24 dot 15) \/ 100 = 3,6$, entonces $P_(15) = x_((3)) + 0,6 dot (x_((4)) - x_((3))) = 3 + 0,6 dot (4 - 3) = 3,6$ minutos. \
-_Interpretación:_ aproximadamente el 15 % de las llamadas fue muy breve, de 3,6 minutos o menos (consultas simples que podrían resolverse con mensajes automáticos).
+#calculo([Percentil 15], [$Pos P_(15) = (24 dot 15) \/ 100 = 3,6$, entonces $P_(15) = x_((3)) + 0,6 dot (x_((4)) - x_((3))) = 3 + 0,6 dot (4 - 3) = 3,6$ minutos.],
+  interpretacion: [aproximadamente el 15 % de las llamadas fue muy breve, de 3,6 minutos o menos (consultas simples que podrían resolverse con mensajes automáticos).])
 
-*Noveno decil.* $Pos D_9 = Pos P_(90) = (24 dot 90) \/ 100 = 21,6$, entonces $P_(90) = x_((21)) + 0,6 dot (x_((22)) - x_((21))) = 15 + 0,6 dot (24 - 15) = 20,4$ minutos. \
-_Interpretación:_ aproximadamente el 90 % de las llamadas duró 20,4 minutos o menos, y el 10 % restante, más de 20,4 minutos.
+#calculo([Noveno decil], [$Pos D_9 = Pos P_(90) = (24 dot 90) \/ 100 = 21,6$, entonces $P_(90) = x_((21)) + 0,6 dot (x_((22)) - x_((21))) = 15 + 0,6 dot (24 - 15) = 20,4$ minutos.],
+  interpretacion: [aproximadamente el 90 % de las llamadas duró 20,4 minutos o menos, y el 10 % restante, más de 20,4 minutos.])
 
 #lectura[Para organizar los turnos, el promedio no alcanza: conviene prever unos 20 minutos para cubrir 9 de cada 10 llamadas, y derivar a un área especializada las que superen ese tiempo.]]
 
-#sec("1.10", [Medidas de dispersión], min: 10)
+#sec([Medidas de dispersión], min: 10)<s-dispersion>
 
 #pregunta("Cooperativa agrícola")[La cooperativa evalúa en cuál de dos proyectos invertir. Los dos tuvieron la misma ganancia mensual promedio el año pasado. ¿Da lo mismo elegir cualquiera?]
 
@@ -356,7 +353,7 @@ _Interpretación:_ aproximadamente el 90 % de las llamadas duró 20,4 minutos o 
 
 #defi("Varianza y desviación estándar")[La *varianza* mide cuánto se alejan, en promedio, los datos de la media aritmética, a partir de los cuadrados de los desvíos $(x_i - overline(x))$; se expresa en la unidad de la variable al cuadrado. La *desviación estándar* es su raíz cuadrada y se expresa en la misma unidad que la variable.]
 
-#formula([Varianza (datos sin agrupar)], $s^2 = (sum_(i=1)^n (x_i - overline(x))^2) / (n - 1)$)
+#formula([Varianza], caso: [datos sin agrupar], $s^2 = (sum_(i=1)^n (x_i - overline(x))^2) / (n - 1)$)
 #formula([Desviación estándar], $s = sqrt(s^2)$)
 #formula([Coeficiente de variación], $"CV" = s / overline(x) dot 100$)
 
@@ -368,7 +365,7 @@ _Interpretación:_ aproximadamente el 90 % de las llamadas duró 20,4 minutos o 
 
 #tener[El rango solo usa dos valores y es muy sensible a un valor alejado. Para comparar la variabilidad de lotes con medias distintas o con distintas unidades (por ejemplo, precios de quesos por kilo y de leches por litro), se usa el coeficiente de variación, que no tiene unidad de medida.]
 
-#sec("1.11", [Forma de la distribución y diagrama de caja], min: 10)
+#sec([Forma de la distribución y diagrama de caja], min: 10)<s-forma>
 
 #pregunta("Centro de atención al cliente")[Dos llamadas duraron mucho más que el resto. ¿Fue un error de registro, un caso aislado o un problema del proceso de atención?]
 
@@ -388,29 +385,29 @@ Una distribución es *simétrica* cuando sus dos mitades son aproximadamente igu
 - *muy alejado*, si está a más de $3 dot "RIC"$ del cuartil correspondiente.
 En cada caso se indica si está a la izquierda o a la derecha de la distribución, y se usan símbolos distintos para alejados y muy alejados.]
 
-#ejemplo("Centro de atención al cliente")[Se retoman las 23 llamadas de la sección 1.9, cuyos cuartiles ya se calcularon. La media es $overline(x) = 214 \/ 23 approx 9,3$ minutos.
+#ejemplo("Centro de atención al cliente")[Se retoman las 23 llamadas de la @s-posicion, cuyos cuartiles ya se calcularon. La media es $overline(x) = 214 \/ 23 approx 9,3$ minutos.
 
-*Paso 1. Resumen de cinco números.*
+#paso([Resumen de cinco números])[
 #tabla(([Mínimo], [$Q_1$], [$Me$], [$Q_3$], [Máximo]), ([2], [5], [7], [11], [38]),
-  titulo: [Resumen de cinco números de la duración (en minutos) de las llamadas atendidas por un operador del centro de atención al cliente de una empresa de servicios de internet de Santa Fe. 6 de octubre de 2026], fuente: [Registro del sistema de llamadas del centro de atención.], columnas: (2cm, 2cm, 2cm, 2cm, 2cm))
+  titulo: [Resumen de cinco números de la duración (en minutos) de las llamadas atendidas por un operador del centro de atención al cliente de una empresa de servicios de internet de Santa Fe. 6 de octubre de 2026], fuente: [Registro del sistema de llamadas del centro de atención.], columnas: (2cm, 2cm, 2cm, 2cm, 2cm))]
 
-*Paso 2. Zonas de valores atípicos.* $"RIC" = 11 - 5 = 6$.
+#paso([Zonas de valores atípicos])[$"RIC" = 11 - 5 = 6$.
 - Límite izquierdo: $5 - 1,5 dot 6 = -4$. Ninguna duración es menor: no hay atípicos a la izquierda.
 - Zona de valores alejados a la derecha: entre $11 + 1,5 dot 6 = 20$ y $11 + 3 dot 6 = 29$. El valor *24 es alejado a la derecha*.
-- Zona de valores muy alejados a la derecha: más de 29. El valor *38 es muy alejado a la derecha*.
+- Zona de valores muy alejados a la derecha: más de 29. El valor *38 es muy alejado a la derecha*.]
 
-*Paso 3. Colas.* La cola izquierda va de 2 a $Q_1 = 5$; la cola derecha va de $Q_3 = 11$ hasta 15, el mayor valor que no es atípico.
+#paso([Colas])[La cola izquierda va de 2 a $Q_1 = 5$; la cola derecha va de $Q_3 = 11$ hasta 15, el mayor valor que no es atípico.]
 
 #figura([Distribución de la duración de las llamadas atendidas por un operador del centro de atención al cliente de una empresa de servicios de internet de Santa Fe. 6 de octubre de 2026],
   caja-bigotes(2, 5, 7, 11, 15, atipicos: (24,), extremos: (38,), desde: 0, hasta: 40, paso: 5,
     xlab: [Duración de la llamada (en minutos)]),
-  fuente: [Registro del sistema de llamadas del centro de atención.], obs: [○ valor alejado · ● valor muy alejado.])
+  fuente: [Registro del sistema de llamadas del centro de atención.])
 
 #lectura[La mitad de las llamadas duró entre 5 y 11 minutos. La distribución es asimétrica a la derecha: la media (9,3 minutos) supera a la mediana (7 minutos) y la cola derecha es más larga que la izquierda. Hay dos valores atípicos a la derecha: 24 minutos (alejado) y 38 minutos (muy alejado). Antes de sacar conclusiones, hay que volver a la fuente: si fueron errores de registro, se corrigen; si ocurrieron, se investiga qué tipo de consulta las originó, por ejemplo, para derivar esos casos al área técnica.]]
 
 #tener[Las zonas de valores alejados y muy alejados se calculan para detectar atípicos, pero no se dibujan en el diagrama. El diagrama de caja también permite comparar varios lotes sobre una misma escala, por ejemplo, la duración de las llamadas de distintos operadores o de distintos días.]
 
-#sec("1.12", [Tableros de control], min: 5)
+#sec([Tableros de control], min: 5)<s-tableros>
 
 #pregunta("Cadena de farmacias")[La dirección de una cadena de farmacias, el gerente de cada sucursal y el responsable de cada turno miran los mismos datos de ventas. ¿Necesitan el mismo tablero?]
 
@@ -432,24 +429,12 @@ Un buen tablero aplica todo lo trabajado en la unidad:
 
 #tener[Un tablero elaborado con inteligencia artificial se verifica número por número con el software estadístico antes de usarlo para decidir. La IA calcula rápido, pero puede elegir mal la medida, omitir datos o graficar con distorsiones: la responsabilidad de la decisión sigue siendo de quien administra.]
 
-#block(breakable: false, above: 14pt, width: 100%,
-  box(stroke: 0.8pt + p.lectura, radius: 3pt, width: 100%, clip: true,
-    grid(columns: (2.2cm, 1fr), fill: (p.lectura, p.lectura-suave), inset: ((x: 3pt, y: 10pt), (x: 12pt, y: 10pt)), align: (center + horizon, left + horizon),
-      text(fill: white, weight: "bold", size: 7.5pt)[PARA \ REFORZAR],
-      [
-        #text(fill: p.lectura, weight: "bold", size: 11.5pt)[Si necesitan reforzar los contenidos de la unidad]
-        #v(2pt)
-        Lind, D. A., Marchal, W. G. y Wathen, S. A. (2012). _Estadística aplicada a los negocios y la economía_ (15.ª ed.). McGraw-Hill.
-        #v(2pt)
-        #set text(size: 10pt)
-        #table(columns: (2.4cm, 1fr), stroke: none, inset: (x: 2pt, y: 2.5pt), align: (left + top, left + top),
-          text(weight: "bold")[Capítulo 1], [Qué es la estadística: tipos de variables y niveles de medición (secciones 1.2 a 1.4 del cuaderno).],
-          text(weight: "bold")[Capítulo 2], [Descripción de datos: tablas de frecuencias, distribuciones de frecuencias y su representación gráfica (secciones 1.5 y 1.6).],
-          text(weight: "bold")[Capítulo 3], [Descripción de datos: medidas numéricas de tendencia central y de dispersión (secciones 1.8 y 1.10).],
-          text(weight: "bold")[Capítulo 4], [Descripción de datos: presentación y análisis; cuartiles, diagrama de caja y asimetría (secciones 1.9 y 1.11).],
-        )
-        #link("https://drive.google.com/file/d/1ho2x2seMUO3FODNI3ZNIkrlBiWWVf809/view?usp=sharing")[#text(fill: p.lectura, weight: "bold", size: 9pt)[Ir al recurso →]]
-      ])))
+#reforzar(libro([Lind, D. A., Marchal, W. G. y Wathen, S. A. (2012). _Estadística aplicada a los negocios y la economía_ (15.ª ed.). McGraw-Hill.],
+  url: "https://drive.google.com/file/d/1ho2x2seMUO3FODNI3ZNIkrlBiWWVf809/view?usp=sharing",
+  ([1], [Qué es la estadística: tipos de variables y niveles de medición.], [@s-variable[] a @s-poblacion[]]),
+  ([2], [Descripción de datos: tablas de frecuencias, distribuciones de frecuencias y su representación gráfica.], [@s-tablas[] y @s-graficos[]]),
+  ([3], [Descripción de datos: medidas numéricas de tendencia central y de dispersión.], [@s-tendencia[] y @s-dispersion[]]),
+  ([4], [Descripción de datos: presentación y análisis; cuartiles, diagrama de caja y asimetría.], [@s-posicion[] y @s-forma[]])))
 
 #ideas-clave(
   [Describir datos es el primer paso para decidir: ordena, resume y muestra la información.],

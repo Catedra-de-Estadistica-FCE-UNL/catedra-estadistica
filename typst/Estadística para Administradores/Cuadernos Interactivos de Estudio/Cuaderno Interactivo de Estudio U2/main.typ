@@ -138,8 +138,6 @@ En la unidad anterior, el análisis se centró en una variable por vez. Sin emba
 
 #hoja-de-ruta()
 
-#pagebreak()
-
 #sec(none, [Sobre los ejemplos y la notación], min: 5, video: 0, oculta: true)
 #tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno se construyeron con fines didácticos a partir de situaciones habituales en distintas organizaciones, y son diferentes de los del caso Grano Litoral que se trabaja en las clases. Los datos son ficticios.]
 

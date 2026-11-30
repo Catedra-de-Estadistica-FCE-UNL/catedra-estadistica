@@ -15,8 +15,6 @@ La economía se mide todo el tiempo: precios, salarios, ventas, empleo, exportac
 
 #hoja-de-ruta()
 
-#pagebreak()
-
 #sec(none, [Sobre los ejemplos y las demostraciones], min: 5, video: 0, oculta: true)
 
 #tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno recorren distintos ámbitos del trabajo del economista (una consultora, un observatorio de empleo, el área de estudios de una cámara empresaria, un ministerio, una mesa de análisis financiero) y son diferentes del caso Panel Bursátil Litoral que se trabaja en las clases. Salvo que la fuente indique un organismo oficial, los datos son ficticios.]
@@ -289,8 +287,8 @@ $ overline(x) = 1.200 / 2.000 dot 950 + 800 / 2.000 dot 1.240 = 570 + 496 = 1.06
 #subsec[Media y mediana con datos agrupados]
 Con la tabla agrupada, cada intervalo se trata como un grupo cuyos datos se resumen en su marca de clase: por la proposición anterior, la media es el promedio ponderado de las marcas de clase. El resultado es una *aproximación*.
 
-#formula([Media (datos agrupados)], $overline(x) approx 1/n sum_(i=1)^K m_i f_i = sum_(i=1)^K m_i h_i$)
-#formula([Mediana (datos agrupados)], $Me approx L_i + (n\/2 - F_(i-1)) / f_i dot A_i$)
+#formula([Media], caso: [datos agrupados], $overline(x) approx 1/n sum_(i=1)^K m_i f_i = sum_(i=1)^K m_i h_i$)
+#formula([Mediana], caso: [datos agrupados], $Me approx L_i + (n\/2 - F_(i-1)) / f_i dot A_i$)
 
 En (1-6), $\[L_i ; L_(i+1))$ es el intervalo que contiene la posición central, $F_(i-1)$ la cantidad de datos menores que $L_i$, $f_i$ su frecuencia y $A_i$ su amplitud. La fórmula supone que los datos se reparten uniformemente dentro del intervalo.
 
@@ -523,25 +521,14 @@ En la AATD 1 van a elaborar un *informe técnico* con microdatos de una base eco
 
 #tener[Si usan inteligencia artificial para redactar o calcular, cada número se verifica con el software y la entrega incluye una declaración de uso (qué herramienta, para qué y qué verificaron). La IA puede elegir mal la medida, confundir media con mediana o afirmar más de lo que los datos permiten: la responsabilidad del informe es de ustedes.]
 
-#block(breakable: false, above: 14pt, width: 100%,
-  box(stroke: 0.8pt + p.lectura, radius: 3pt, width: 100%, clip: true,
-    grid(columns: (2.2cm, 1fr), fill: (p.lectura, p.lectura-suave), inset: ((x: 3pt, y: 10pt), (x: 12pt, y: 10pt)), align: (center + horizon, left + horizon),
-      text(fill: white, weight: "bold", size: 7.5pt)[PARA \ REFORZAR],
-      [
-        #text(fill: p.lectura, weight: "bold", size: 11.5pt)[Si necesitan reforzar los contenidos de la unidad]
-        #v(2pt)
-        Lind, D. A., Marchal, W. G. y Wathen, S. A. (2020). _Estadística aplicada a los negocios y la economía_ (17.ª ed.). McGraw-Hill.
-        #v(2pt)
-        #set text(size: 10pt)
-        #table(columns: (2.4cm, 1fr), stroke: none, inset: (x: 2pt, y: 2.5pt), align: (left + top, left + top),
-          text(weight: "bold")[Capítulo 1], [Qué es la estadística: tipos de variables y niveles de medición (secciones 1.1 a 1.4).],
-          text(weight: "bold")[Capítulo 2], [Tablas de frecuencias, distribuciones de frecuencias y su representación gráfica (secciones 1.5 y 1.6).],
-          text(weight: "bold")[Capítulo 3], [Medidas numéricas de tendencia central y de dispersión (secciones 1.8 y 1.10).],
-          text(weight: "bold")[Capítulo 4], [Cuartiles, diagrama de caja, asimetría y tablas de contingencia (secciones 1.9, 1.11 y 1.13).],
-        )
-        #v(2pt)
-        Walpole, R. E., Myers, R. H., Myers, S. L. y Ye, K. (2012). _Probabilidad y estadística para ingeniería y ciencias_ (9.ª ed.). Pearson. Capítulo 1: medidas de posición y de variabilidad, con un tratamiento más formal.
-      ])))
+#reforzar(
+  libro([Lind, D. A., Marchal, W. G. y Wathen, S. A. (2020). _Estadística aplicada a los negocios y la economía_ (17.ª ed.). McGraw-Hill.],
+    ([1], [Qué es la estadística: tipos de variables y niveles de medición.], [1.1 a 1.4]),
+    ([2], [Tablas de frecuencias, distribuciones de frecuencias y su representación gráfica.], [1.5 y 1.6]),
+    ([3], [Medidas numéricas de tendencia central y de dispersión.], [1.8 y 1.10]),
+    ([4], [Cuartiles, diagrama de caja, asimetría y tablas de contingencia.], [1.9, 1.11 y 1.13])),
+  libro([Walpole, R. E., Myers, R. H., Myers, S. L. y Ye, K. (2012). _Probabilidad y estadística para ingeniería y ciencias_ (9.ª ed.). Pearson.],
+    ([1], [Medidas de posición y de variabilidad, con un tratamiento más formal.])))
 
 #ideas-clave(
   [Describir los datos es el primer paso del análisis económico: antes de modelizar, se mira, se ordena y se resume.],

@@ -1,10 +1,9 @@
+# Todo archivo o carpeta que empiece con "." (excepto la configuración de git)
 .*
-
-
 !.gitignore
 !.gitattributes
+!.gitkeep
 
-
-# De typst/ solo se trackean los paquetes (por ahora)
-typst/*
-!typst/packages/
+# Exportaciones de typst.app y archivos generados
+*.zip
+*.pdf

@@ -28,8 +28,10 @@ Todos usan el paquete `plantilla-typst-catedra-estadistica` (repo `Catedra-de-Es
 #show: cuaderno.with(asignatura: "ea", unidad: 1, titulo: [...])
 ```
 
-**Antes de crear o editar un documento, leer `../plantilla-typst-catedra-estadistica/GUIA.md`.** Regla central: nada de formato directo
-en los documentos; si falta un componente, se agrega al paquete.
+**Antes de crear o editar un documento, leer `../plantilla-typst-catedra-estadistica/GUIA.md` y seguir sus "Reglas para Claude".**
+Resumen: usar solo la semántica del paquete, sin formato directo. Si algo no se puede expresar con el paquete, avisarle al
+usuario y decirle que le informe a Jonatan Perren (mantenedor) para que lo implemente en el paquete; no modificar el paquete
+salvo que Jonatan lo pida explícitamente.
 
 ## Compilar en local
 

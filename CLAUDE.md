@@ -8,13 +8,14 @@ Materiales de la Cátedra de Estadística (FCE-UNL) escritos en Typst.
 typst/
 ├─ Cátedra de Estadística/          documentos de toda la cátedra (protocolos, acuerdos)
 └─ <Materia>/          (estructura de "Materiales linkeados al aula virtual" del Drive, solo lo que es Typst)
-   ├─ Banner AATD1/ · Consigna AATD1/ · Modalidad de cursado/ · Programa modificado/ ...
+   ├─ Banners/ · Consigna AATD1/ · Modalidad de Cursado/ · Programa Modificado/ ...
    ├─ Actividades introductorias/
-   ├─ Cuadernos interactivos de estudio/
-   └─ TP y resoluciones/
+   ├─ Cuadernos Interactivos de Estudio/
+   └─ TP y Resoluciones/
 ```
 
-- Cada documento es una carpeta con un `main.typ` (un proyecto de typst.app).
+- Cada documento es una carpeta con un `main.typ` (un proyecto de typst.app). Los nombres de carpetas son los mismos
+  que en typst.app (respetar mayúsculas); si se renombra algo, hacerlo igual en los dos lados.
 - Las materias sin material todavía tienen las carpetas vacías (con `.gitkeep`).
 - `.drive/` (ignorada) tiene los lineamientos de la cátedra copiados del Drive; consultarla solo si hace falta.
 

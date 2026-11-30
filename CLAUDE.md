@@ -34,4 +34,4 @@ en los documentos; si falta un componente, se agrega al paquete.
 ## Compilar en local
 
 `typst compile "typst/<ruta>/main.typ"` — el paquete se resuelve por el enlace
-`%APPDATA%\typst\packages\local\plantilla-typst-catedra-estadistica\0.1.0` → `../plantilla-typst-catedra-estadistica`. Fuente requerida: Source Sans 3.
+`%APPDATA%\typst\packages\local\plantilla-typst-catedra-estadistica\0.1.0` → `../plantilla-typst-catedra-estadistica`. Fuente requerida: Source Sans Pro (incluida en typst.app; en local hay que instalarla).

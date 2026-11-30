@@ -35,7 +35,7 @@
   ]
 }
 #let tablero() = {
-  set text(font: "Source Sans 3", fill: rgb("#1f2933"))
+  set text(fill: rgb("#1f2933"))
   set par(justify: false, leading: 0.45em, spacing: 0.5em)
   box(width: 100%, stroke: 0.6pt + rgb("#c9d1da"), inset: 7pt)[
     #text(size: 14pt)[Grano Litoral: así nos fue esta semana] \

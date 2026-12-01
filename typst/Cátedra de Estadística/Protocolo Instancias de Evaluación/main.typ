@@ -53,6 +53,28 @@ Preparación del aula física y virtual.
 - Cuando finaliza el tiempo, se hacen visibles las pestañas ocultas, se oculta la tarea para la corrección y se descargan las entregas, que luego se suben a la carpeta correspondiente; además, se cargan los temarios en el repositorio. De esto se ocupa el encargado designado de la materia.
 - En exámenes finales, los responsables de cada carrera envían un correo a Bedelía informando la clase de consulta y la fecha de entrega de notas (el formato está en la pestaña correspondiente).
 
+= Control de conexiones (registro de IP)
+
+Permite verificar que las entregas se hayan realizado desde la red de la facultad.
+
+#encargados
+- Una vez cerrada la tarea, ingresar al curso y seleccionar *Informes → Registros*.
+- Configurar los filtros: _Todos los participantes_, el día del examen, _Todas las actividades_ y _Todas las acciones_. Seleccionar *Conseguir estos registros*.
+- Al pie de la tabla, descargar los datos en formato Excel. Si se tomaron varios temas, se descarga un único archivo del día (incluye todas las tareas).
+- Subir el archivo a Claude junto con el pedido que figura abajo y guardar el informe obtenido en la carpeta correspondiente, junto con las entregas.
+- Si el informe señala algún cambio de IP antes de la entrega, comunicarlo al equipo para su análisis antes de la corrección.
+
+#tener(titulo: [Pedido para Claude], en-linea: true, color: "primario", borde: 3pt)[
+  _Adjunto el registro de Moodle del examen del día FECHA. Revisá, entre las HORA DE APERTURA y las HORA DE CIERRE (más 15 minutos), si algún estudiante cambió de dirección IP. Identificá la IP de la red de la facultad, indicá desde qué IP realizó cada estudiante su entrega y, para quienes aparezcan con otra IP, si fue antes o después de entregar y qué acciones realizó. Separá los resultados por tarea o tema._
+]
+
+#tener(titulo: [Criterios de lectura del informe], en-linea: true, color: "primario", borde: 3pt)[
+  - La IP que se repite en casi todos los registros corresponde a la red de la facultad.
+  - Un cambio de IP *después* de la entrega (por ejemplo, para consultar el estado del envío desde el celular) no constituye una irregularidad.
+  - Un cambio de IP *antes* de la entrega indica que el estudiante accedió al aula desde otra red durante el examen y debe analizarse.
+  - El registro no detecta el uso de otro dispositivo sin ingresar al aula con el usuario del estudiante; es un indicio complementario de la supervisión en el aula.
+]
+
 = Para la corrección del examen
 
 - Agendar la fecha límite para la corrección de los exámenes.

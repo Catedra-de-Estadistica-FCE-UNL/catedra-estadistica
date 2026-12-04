@@ -179,7 +179,7 @@ Un observatorio informa el ingreso medio por hogar de tres regiones: Norte (400 
 
 #inc[d] No. Ejemplo: grupo 1 = {1, 2, 3}, grupo 2 = {4, 5, 6}: medianas 2 y 5, mediana de la unión $(3 + 4) \/ 2 = 3,5$. Grupo 1' = {1, 2, 3}, grupo 2' = {0, 5, 100}: medianas también 2 y 5, pero la unión {0, 1, 2, 3, 5, 100} tiene mediana $(2 + 3) \/ 2 = 2,5$. Con iguales medianas y tamaños, la mediana de la unión cambia: depende de todos los datos, no solo de las medianas.
 
-#inc[e] #vf("V") Media: $(n overline(x) + overline(x)) \/ (n + 1) = overline(x)$. Varianza: la suma de cuadrados de los desvíos no cambia, porque el nuevo dato tiene desvío 0, pero se divide por $n + 1$: $s_"nueva"^2 = (n s^2) \/ (n + 1) < s^2$, siempre que $s^2 > 0$. (Si todos los datos eran iguales, la varianza sigue siendo 0.)
+#inc[e]#vf("V") Media: $(n overline(x) + overline(x)) \/ (n + 1) = overline(x)$. Varianza: la suma de cuadrados de los desvíos no cambia, porque el nuevo dato tiene desvío 0, pero se divide por $n + 1$: $s_"nueva"^2 = (n s^2) \/ (n + 1) < s^2$, siempre que $s^2 > 0$. (Si todos los datos eran iguales, la varianza sigue siendo 0.)
 ]
 
 // =================== ACTIVIDAD 7 ===================
@@ -352,25 +352,25 @@ Indicá si cada afirmación es verdadera o falsa y justificá con los datos de l
 #vof("j")[«El Gini del empleo (0,434) es menor que el de las ventas (0,621): el empleo está menos concentrado entre las empresas del panel que las ventas.»]
 ]
 #solucion[
-#inc[a] #vf("V") La media mayor que la mediana indica una cola hacia los valores altos: tres agroindustriales y un banco con ROE muy elevados.
+#inc[a]#vf("V") La media mayor que la mediana indica una cola hacia los valores altos: tres agroindustriales y un banco con ROE muy elevados.
 
-#inc[b] #vf("F") La unidad experimental es la empresa, no el peso vendido: las 10 extranjeras venden el 17,5 % del total. Reescritura: «…son el 20 % de las empresas y concentran el 17,5 % de las ventas».
+#inc[b]#vf("F") La unidad experimental es la empresa, no el peso vendido: las 10 extranjeras venden el 17,5 % del total. Reescritura: «…son el 20 % de las empresas y concentran el 17,5 % de las ventas».
 
-#inc[c] #vf("F") El cociente compara percentiles, no extremos: la empresa que deja por debajo al 90 % vende 23,8 veces lo que la que deja por debajo al 10 %. La más grande vende unas 500 veces lo que la más chica (18.851,9 contra 37,5 miles de millones).
+#inc[c]#vf("F") El cociente compara percentiles, no extremos: la empresa que deja por debajo al 90 % vende 23,8 veces lo que la que deja por debajo al 10 %. La más grande vende unas 500 veces lo que la más chica (18.851,9 contra 37,5 miles de millones).
 
-#inc[d] #vf("F") Por la invariancia de escala, multiplicar todas las ventas de un año por la misma constante (deflactar) no cambia la curva de Lorenz ni el Gini.
+#inc[d]#vf("F") Por la invariancia de escala, multiplicar todas las ventas de un año por la misma constante (deflactar) no cambia la curva de Lorenz ni el Gini.
 
-#inc[e] #vf("V") Pasar a dólares es $y = x \/ "TC"$ ($a = 0$, $b > 0$): la media y el desvío se dividen por el mismo número y el CV no cambia.
+#inc[e]#vf("V") Pasar a dólares es $y = x \/ "TC"$ ($a = 0$, $b > 0$): la media y el desvío se dividen por el mismo número y el CV no cambia.
 
-#inc[f] #vf("F") La media de la unión es el promedio ponderado: $(7 dot 11,2 + 8 dot 26,0 + 5 dot 5,6) \/ 20 approx 15,7$ %. Reescritura: «…es el promedio de las tres medias ponderado por la cantidad de empresas de cada sector, aproximadamente 15,7 %».
+#inc[f]#vf("F") La media de la unión es el promedio ponderado: $(7 dot 11,2 + 8 dot 26,0 + 5 dot 5,6) \/ 20 approx 15,7$ %. Reescritura: «…es el promedio de las tres medias ponderado por la cantidad de empresas de cada sector, aproximadamente 15,7 %».
 
-#inc[g] #vf("V") El límite de valores muy alejados es $Q_3 + 3 dot RIC = 16,5 + 29,1 = 45,6$ %; 47,6 y 61,3 lo superan.
+#inc[g]#vf("V") El límite de valores muy alejados es $Q_3 + 3 dot RIC = 16,5 + 29,1 = 45,6$ %; 47,6 y 61,3 lo superan.
 
-#inc[h] #vf("V") Si más de la mitad de las empresas tiene margen neto negativo, el dato central del lote ordenado es negativo (la mediana del margen neto de 2023 fue −1,1 %).
+#inc[h]#vf("V") Si más de la mitad de las empresas tiene margen neto negativo, el dato central del lote ordenado es negativo (la mediana del margen neto de 2023 fue −1,1 %).
 
-#inc[i] #vf("F") Con la tabla se supone que todas las empresas de cada intervalo tienen la marca de clase: el resultado (14,00 %) es una aproximación de la media exacta (13,56 %).
+#inc[i]#vf("F") Con la tabla se supone que todas las empresas de cada intervalo tienen la marca de clase: el resultado (14,00 %) es una aproximación de la media exacta (13,56 %).
 
-#inc[j] #vf("V") Un Gini menor indica una curva de Lorenz más cercana a la diagonal: el empleo se reparte de manera más pareja que las ventas (las empresas de capital intensivo venden mucho con relativamente pocos empleados).
+#inc[j]#vf("V") Un Gini menor indica una curva de Lorenz más cercana a la diagonal: el empleo se reparte de manera más pareja que las ventas (las empresas de capital intensivo venden mucho con relativamente pocos empleados).
 ]
 
 #recurso([Panel Bursátil Litoral: base de datos de las empresas], none, etiqueta: ([AULA VIRTUAL], [BASE DE DATOS]))[Las hojas Empresas y Macro reúnen los datos que se usan en la Actividad 12 y en los guiones de clase.]

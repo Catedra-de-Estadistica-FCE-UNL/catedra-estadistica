@@ -286,25 +286,25 @@ Indicá si cada afirmación es verdadera o falsa y justificá. Si es falsa, rees
 ]
 
 #solucion[
-#inc[a] #vf("F") 8.420 es un único valor: la cantidad de seguidores de la cuenta en septiembre de 2026 funciona como un indicador, no como una variable observada en un conjunto de unidades. Reescritura posible: «Si se estudia la edad de los seguidores, la variable es la edad de cada seguidor (escala numérica) y la unidad experimental es el seguidor».
+#inc[a]#vf("F") 8.420 es un único valor: la cantidad de seguidores de la cuenta en septiembre de 2026 funciona como un indicador, no como una variable observada en un conjunto de unidades. Reescritura posible: «Si se estudia la edad de los seguidores, la variable es la edad de cada seguidor (escala numérica) y la unidad experimental es el seguidor».
 
-#inc[b] #vf("V") Con clases de distinta amplitud hay que comparar densidades (% por año de edad): 13–17: 0,2; 18–24: 2,0; 25–34: 2,7; 35–44: 2,4; 45–54: 1,8; 55–64: 1,1; 65 y más (cerrada en 75): 0,5. La franja de 25 a 34 años tiene la mayor densidad.
+#inc[b]#vf("V") Con clases de distinta amplitud hay que comparar densidades (% por año de edad): 13–17: 0,2; 18–24: 2,0; 25–34: 2,7; 35–44: 2,4; 45–54: 1,8; 55–64: 1,1; 65 y más (cerrada en 75): 0,5. La franja de 25 a 34 años tiene la mayor densidad.
 
-#inc[c] #vf("F") Si el 14 % superó los 15 minutos, el 86 % tardó 15 minutos o menos: 15 minutos es aproximadamente el percentil 86. El tercer cuartil (percentil 75) es menor o igual que 15 minutos. Reescritura: «…el tercer cuartil del tiempo de preparación es menor que 15 minutos».
+#inc[c]#vf("F") Si el 14 % superó los 15 minutos, el 86 % tardó 15 minutos o menos: 15 minutos es aproximadamente el percentil 86. El tercer cuartil (percentil 75) es menor o igual que 15 minutos. Reescritura: «…el tercer cuartil del tiempo de preparación es menor que 15 minutos».
 
-#inc[d] #vf("F") La unidad experimental es la sesión, no la persona: una misma persona puede abrir varias sesiones. Reescritura: «La tienda online registró 4.870 sesiones en septiembre; la cantidad de personas distintas que la visitaron fue menor o igual».
+#inc[d]#vf("F") La unidad experimental es la sesión, no la persona: una misma persona puede abrir varias sesiones. Reescritura: «La tienda online registró 4.870 sesiones en septiembre; la cantidad de personas distintas que la visitaron fue menor o igual».
 
-#inc[e] #vf("F") La unidad es la búsqueda, no la persona: una misma persona puede buscar varias veces, y buscar no implica interés en comprar. Reescritura: «Se registraron 260 búsquedas de "café ciudad universitaria"; esto sugiere interés, pero no indica cuántas personas están interesadas».
+#inc[e]#vf("F") La unidad es la búsqueda, no la persona: una misma persona puede buscar varias veces, y buscar no implica interés en comprar. Reescritura: «Se registraron 260 búsquedas de "café ciudad universitaria"; esto sugiere interés, pero no indica cuántas personas están interesadas».
 
-#inc[f] #vf("F") El eje de las frecuencias nunca se corta: cortarlo rompe la proporcionalidad entre la altura de las barras y la cantidad de tickets, y exagera las diferencias entre franjas. Reescritura: «Para comparar las franjas horarias, el eje de la cantidad de tickets debe empezar en cero».
+#inc[f]#vf("F") El eje de las frecuencias nunca se corta: cortarlo rompe la proporcionalidad entre la altura de las barras y la cantidad de tickets, y exagera las diferencias entre franjas. Reescritura: «Para comparar las franjas horarias, el eje de la cantidad de tickets debe empezar en cero».
 
-#inc[g] #vf("V") Coeficientes de variación: local Centro, $10.077 \/ 16.548 approx 61 %$; tienda online, $17.436 \/ 53.047 approx 33 %$; PedidosYa, $5.368 \/ 18.008 approx 30 %$. La desviación mide la dispersión absoluta; para comparar grupos con promedios tan distintos se usa el CV.
+#inc[g]#vf("V") Coeficientes de variación: local Centro, $10.077 \/ 16.548 approx 61 %$; tienda online, $17.436 \/ 53.047 approx 33 %$; PedidosYa, $5.368 \/ 18.008 approx 30 %$. La desviación mide la dispersión absoluta; para comparar grupos con promedios tan distintos se usa el CV.
 
-#inc[h] #vf("F") Con la tabla se supone que todos los tickets de cada clase valen la marca de clase: la media es aproximada. Reescritura: «…es una aproximación de la que se obtiene con los 661 montos».
+#inc[h]#vf("F") Con la tabla se supone que todos los tickets de cada clase valen la marca de clase: la media es aproximada. Reescritura: «…es una aproximación de la que se obtiene con los 661 montos».
 
-#inc[i] #vf("V") La media y la desviación estándar usan los valores de todos los datos; la mediana depende solo de la posición, así que un valor alejado casi no la modifica.
+#inc[i]#vf("V") La media y la desviación estándar usan los valores de todos los datos; la mediana depende solo de la posición, así que un valor alejado casi no la modifica.
 
-#inc[j] #vf("V") La variabilidad entre muestras disminuye al aumentar el tamaño muestral: los histogramas de muestras grandes se parecen más entre sí y a la distribución de todos los tickets.
+#inc[j]#vf("V") La variabilidad entre muestras disminuye al aumentar el tamaño muestral: los histogramas de muestras grandes se parecen más entre sí y a la distribución de todos los tickets.
 ]
 
 #recurso([Grano Litoral: bases de datos de la organización], "https://docs.google.com/spreadsheets/d/1P1Es4kDll5pMkXQn6T_7wjvlbrzxLC1WmDXrpbFq8T8/edit?usp=sharing", etiqueta: ([AULA VIRTUAL], [BASE DE DATOS]))[La hoja Plataformas reúne las estadísticas de Instagram, del perfil de Google, de Google Analytics (tienda online) y del portal de socios de PedidosYa.]

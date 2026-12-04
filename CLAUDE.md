@@ -29,9 +29,10 @@ Todos usan el paquete `plantilla-typst-catedra-estadistica` (repo `Catedra-de-Es
 ```
 
 **Antes de crear o editar un documento, leer `../plantilla-typst-catedra-estadistica/GUIA.md` y seguir sus "Reglas para Claude".**
-Resumen: usar solo la semántica del paquete, sin formato directo. Si algo no se puede expresar con el paquete, avisarle al
-usuario y decirle que le informe a Jonatan Perren (mantenedor) para que lo implemente en el paquete; no modificar el paquete
-salvo que Jonatan lo pida explícitamente.
+Resumen: usar solo la semántica del paquete, sin formato directo. Si algo no se puede expresar con el paquete, el documento
+se hace igual, con la alternativa más simple, y cada parte provisoria se marca con `#pendiente([qué falta], propuesta: [...])`:
+la plantilla pone al principio del PDF un aviso para que Jonatan Perren (mantenedor) lo agregue al paquete y vuelva a
+parametrizar el documento. Nunca modificar el paquete salvo que Jonatan lo pida explícitamente.
 
 ## Compilar en local
 

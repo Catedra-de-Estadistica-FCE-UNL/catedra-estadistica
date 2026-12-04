@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: documento.with(asignatura: "ea", portada: "banda", rotulo: [CURSADO],
   sup: [Estadística para Administradores · Cátedra de Estadística],
   titulo: [Modalidad de cursado \ y dinámica de trabajo],

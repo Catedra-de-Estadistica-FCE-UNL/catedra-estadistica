@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: consigna.with(asignatura: "ei", numero: 1, titulo: [Un informe técnico con datos económicos],
   ficha: (([Modalidad], [Grupal, 5 integrantes]), ([Unidades], [1 y 2]), ([Producto], [Informe + base + video]), ([Entrega], [Tarea del aula virtual])))
 

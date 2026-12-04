@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: documento.with(
   titulo: [Protocolo de instancias de evaluación],
   subtitulo: [Para estudiantes · Parciales y exámenes finales],

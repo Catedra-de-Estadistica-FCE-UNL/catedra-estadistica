@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 1, titulo: [Estadística descriptiva: mirar los datos para decidir], formulas-con-unidad: true)
 
 Las organizaciones generan datos todo el tiempo: ventas, turnos, legajos, encuestas, pagos digitales. En esta unidad van a aprender a ordenarlos, resumirlos y mostrarlos para convertirlos en información útil. Es el primer paso del pensamiento estadístico: entender la variabilidad antes de decidir.

@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: cuaderno.with(asignatura: "ei", unidad: 1, titulo: [Estadística descriptiva: mirar los datos para analizar la economía], formulas-con-unidad: true)
 
 La economía se mide todo el tiempo: precios, salarios, ventas, empleo, exportaciones, tasas de interés. Pero un millón de registros, por sí solos, no dicen nada. En esta unidad van a aprender a ordenarlos, resumirlos y mostrarlos para convertirlos en información, y a demostrar por qué funcionan las medidas que usamos para resumirlos. Es el primer paso del pensamiento estadístico: entender la variabilidad antes de modelizarla.

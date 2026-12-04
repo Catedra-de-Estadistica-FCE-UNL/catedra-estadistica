@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: tp.with(asignatura: "ei", numero: 1, unidad: 1, titulo: [Estadística descriptiva], resolucion: false, resoluciones: "mostaza")
 
 #consignas[

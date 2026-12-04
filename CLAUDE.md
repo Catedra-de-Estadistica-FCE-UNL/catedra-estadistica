@@ -24,7 +24,7 @@ typst/
 Todos usan el paquete `plantilla-typst-catedra-estadistica` (repo `Catedra-de-Estadistica-FCE-UNL/plantilla-typst-catedra-estadistica`, local en `../plantilla-typst-catedra-estadistica`):
 
 ```typ
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 1, titulo: [...])
 ```
 
@@ -37,4 +37,4 @@ parametrizar el documento. Nunca modificar el paquete salvo que Jonatan lo pida 
 ## Compilar en local
 
 `typst compile "typst/<ruta>/main.typ"` — el paquete se resuelve por el enlace
-`%APPDATA%\typst\packages\local\plantilla-typst-catedra-estadistica\0.2.0` → `../plantilla-typst-catedra-estadistica`. Fuente requerida: Source Sans Pro (incluida en typst.app; en local hay que instalarla).
+`%APPDATA%\typst\packages\local\plantilla-typst-catedra-estadistica\0.1.0` → `../plantilla-typst-catedra-estadistica`. Fuente requerida: Source Sans Pro (incluida en typst.app; en local hay que instalarla).

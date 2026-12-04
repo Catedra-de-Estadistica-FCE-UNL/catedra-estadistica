@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: presentacion.with(
   asignatura: ("catedra", (paleta: "pizarra-coral")),
   titulo: [Uso elemental de Typst],
@@ -77,7 +77,7 @@ Todos los documentos de la cátedra dependen de ese único paquete. Un error ah�
 Las dos primeras líneas de todo `main.typ` cargan el paquete y eligen la plantilla:
 
 ```typ
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 1, titulo: [...])
 ```
 

@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
 #show: presentacion.with(
   asignatura: ("catedra", (paleta: "pizarra-coral")),
   titulo: [Actualizar los paneles HTML del aula virtual],

@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
 #show: documento.with(asignatura: "ea", portada: "banda", rotulo: [AGENDA], hoja: "ajustada",
   sup: [Estadística para Administradores · Cátedra de Estadística],
   titulo: [Cronograma de consultas \ permanentes],

@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
 #show: consigna.with(asignatura: "ea", numero: 1, titulo: [Un tablero estadístico para decidir el 2027],
   ficha: (([Modalidad], [Grupal, 5 integrantes]), ([Unidades], [1, 2 y 3]), ([Producto], [Informe en PDF con enlaces al tablero y al video]), ([Entrega], [Tarea del aula virtual])))
 

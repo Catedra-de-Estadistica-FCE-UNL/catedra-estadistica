@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 3, titulo: [Series de tiempo: anticipar el comportamiento de variables de gestión], guiones: false, formulas-con-unidad: true)
 #let p = colores("ea")
 

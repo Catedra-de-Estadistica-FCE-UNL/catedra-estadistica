@@ -1,4 +1,4 @@
-#import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
+#import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
 #show: cuaderno.with(asignatura: "ea", unidad: 2, titulo: [Regresión y asociación: relacionar variables para decidir], guiones: false, formulas-con-unidad: true)
 #let p = colores("ea")
 

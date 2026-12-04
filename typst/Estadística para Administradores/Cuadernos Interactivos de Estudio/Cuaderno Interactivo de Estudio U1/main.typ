@@ -153,7 +153,7 @@ donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. El 
   titulo: [Distribución de los asociados activos de una mutual de la ciudad de Santa Fe según edad. 30 de septiembre de 2026], fuente: [Padrón de asociados de la mutual.], total: true, alinear: (center, center, center, center), columnas: (2.7cm, 2.5cm, 2.3cm, 3.4cm))
 #lectura[Uno de cada tres asociados activos (39 de 120, es decir, el 32,5 %) tiene 60 años o más, y solo el 14,2 % es menor de 42 años. La mutual puede usar esta información para orientar sus servicios hacia los asociados de mayor edad y diseñar estrategias para incorporar asociados jóvenes.]]
 
-#video([Regla de Sturges], "https://youtu.be/FoUuLmJL_zY", dur: [4.5 min])[Tratamiento de datos agrupados en intervalos de clase: cuándo agrupar, con criterio previo o con reglas empíricas, y cómo se aplica la regla de Sturges.]
+#video([Regla de Sturges], "https://youtu.be/FoUuLmJL_zY", dur: 4.5)[Tratamiento de datos agrupados en intervalos de clase: cuándo agrupar, con criterio previo o con reglas empíricas, y cómo se aplica la regla de Sturges.]
 
 #sec([Presentación de datos: gráficos], min: 30, video: 15)<s-graficos>
 

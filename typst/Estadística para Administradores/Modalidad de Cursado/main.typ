@@ -5,19 +5,26 @@
   detalle: [Modalidad de cursado y dinámica de trabajo])
 #let p = colores("ea")
 
-// Réplica de la portada de cada unidad en el aula virtual (colores de Genially)
-#let boton(n, col, txt) = box(width: 100%, height: 1.25cm)[
-  #place(left + horizon, dx: 0.95cm, box(fill: white, stroke: 0.6pt + rgb("#d9dee5"), radius: (right: 0.62cm, left: 0.3cm), width: 6.0cm, height: 0.95cm, inset: (left: 0.75cm), align(left + horizon, text(fill: p.primario, weight: "bold", size: 10pt, txt))))
-  #place(left + horizon, circle(radius: 0.6cm, fill: col, align(center + horizon, text(fill: white, size: 15pt)[#n])))
-]
-#let portada-unidad = block(breakable: false, width: 100%, fill: rgb("#e9eef3"), radius: 4pt, inset: 12pt, above: 10pt, below: 6pt)[
-  #box(fill: p.primario, inset: (x: 12pt, y: 9pt))[#text(fill: white, weight: "bold", size: 13pt)[Unidad I: Estadística descriptiva] \ #text(fill: rgb("#9cc3e6"), size: 10pt)[Tocar para acceder]]
-  #v(6pt)
-  #grid(columns: (1fr, 1fr), row-gutter: 6pt, column-gutter: 14pt,
-    boton("1", rgb("#1a9e8f"), "Actividad introductoria"), boton("4", rgb("#2e75b6"), "Trabajo práctico"),
-    boton("2", rgb("#2e75b6"), "Cuaderno Interactivo de Estudio"), boton("5", rgb("#1a9e8f"), "Resoluciones TP"),
-    boton("3", rgb("#1a9e8f"), "Guion de clase"), boton("6", rgb("#2e75b6"), "Autoevaluación"))
-]
+// Réplica de la portada de cada unidad en el aula virtual (diseño del banner HTML del aula)
+#let rojo = rgb("#e2574c")
+#let boton(n, txt) = box(width: 100%, height: 1.45cm, fill: white.transparentize(92%), stroke: 0.6pt + white.transparentize(72%), radius: 5pt, inset: (x: 10pt),
+  align(horizon, grid(columns: (1cm, 1fr, 0.6cm), align: (left + horizon, left + horizon, right + horizon),
+    circle(radius: 0.4cm, fill: rojo, align(center + horizon, text(fill: white, weight: "bold", size: 11pt)[#n])),
+    text(fill: white, weight: "bold", size: 10pt, txt),
+    text(fill: rgb("#f0a59d"), weight: "bold", size: 12pt)[↗])))
+#let portada-unidad = ventana(url: "servicios.unl.edu.ar/aulavirtual/fce", block(breakable: false, width: 100%, inset: 16pt, above: 0pt,
+  fill: gradient.linear(rgb("#1c5a8a"), rgb("#17507c"), rgb("#123f66"), angle: 25deg))[
+  #text(fill: rgb("#c9d8e6"), size: 8pt, tracking: 0.3em)[UNIDAD I]
+  #v(-4pt)
+  #text(fill: white, weight: "bold", size: 24pt)[Estadística descriptiva]
+  #v(-6pt)
+  #line(length: 1.5cm, stroke: 2.5pt + rojo)
+  #v(8pt)
+  #grid(columns: (1fr, 1fr), row-gutter: 8pt, column-gutter: 12pt,
+    boton("1", "Actividad Introductoria"), boton("4", "Trabajo Práctico"),
+    boton("2", "Cuaderno Interactivo de Estudio"), boton("5", "Resoluciones TP"),
+    boton("3", "Guion de clase"), boton("6", "Autoevaluación"))
+])
 
 La asignatura se desarrolla con una modalidad teórico-práctica centrada en la interacción pedagógica: el encuentro entre docentes y estudiantes en el que los conocimientos se construyen a partir del diálogo, la discusión de ideas y el intercambio de argumentos. En cada clase, el equipo docente retoma las dudas registradas, plantea preguntas que desafían, hace visibles los razonamientos y los errores, y guía la construcción colectiva de argumentos. El propósito es que aprendan a razonar estadísticamente con datos para fundamentar decisiones en las organizaciones; por eso, la participación activa en cada encuentro es fundamental.
 
@@ -52,12 +59,12 @@ Cada unidad del programa tiene en el aula virtual una portada con seis recursos,
 #align(center, text(size: 8.5pt, fill: p.secundario)[Portada de la Unidad I en el aula virtual. Las demás unidades tienen la misma estructura.])
 
 #grid(columns: (0.8cm, 1fr), row-gutter: 9pt, align: (center + top, left + top),
-  circulo("1", color: rgb("#1a9e8f")), [*Actividad introductoria.* Una actividad breve e individual, previa a la primera clase de la unidad, para aproximarse al tema y poner en juego las primeras intuiciones. Su resultado es el punto de partida de la primera clase. Por ejemplo, en la Unidad 2, cada estudiante ubica «a ojo» la recta que mejor representa unos datos y registra su criterio.],
-  circulo("2", color: rgb("#2e75b6")), [*Cuaderno Interactivo de Estudio (CIE).* Es el recurso central del trabajo autónomo y forma parte de la bibliografía básica. Comienza con los resultados de aprendizaje de la unidad y una hoja de ruta de sus secciones. Articula la teoría con definiciones, fórmulas, ejemplos resueltos en contextos de distintas organizaciones, videos, tutoriales de software, lecturas recomendadas y enlaces a los recursos interactivos que se usan en clase.],
-  circulo("3", color: rgb("#1a9e8f")), [*Guion de clase.* Las presentaciones de cada encuentro, organizadas con preguntas «Para discutir» sobre Grano Litoral. Cada guion abre con las actividades previas, propone actividades en grupo (algunas con uso crítico de la IA), cierra con los conceptos abordados y con la actividad para la próxima clase. Permite anticipar la clase y retomarla después.],
-  circulo("4", color: rgb("#2e75b6")), [*Trabajo práctico (TP).* Uno por unidad, individual y sin entrega. Sus actividades están contextualizadas en distintas organizaciones, indican los resultados de aprendizaje que trabajan y el nivel de uso de IA permitido, e incluyen la base de datos en planilla para trabajar con software. Se corrige en las clases según el cronograma.],
-  circulo("5", color: rgb("#1a9e8f")), [*Resoluciones TP.* Resoluciones posibles de las actividades del TP, para controlar el propio trabajo. Son orientativas: puede haber otras respuestas igualmente válidas, siempre que estén bien justificadas. Conviene consultarlas después de haber resuelto, no antes.],
-  circulo("6", color: rgb("#2e75b6")), [*Autoevaluación.* Un cuestionario de opción múltiple autocorregible, con devolución inmediata. Permite monitorear el propio avance antes de pasar a la unidad siguiente y, al equipo docente, detectar dificultades para retomarlas en clase.],
+  circulo("1", color: rojo), [*Actividad introductoria.* Una actividad breve e individual, previa a la primera clase de la unidad, para aproximarse al tema y poner en juego las primeras intuiciones. Su resultado es el punto de partida de la primera clase. Por ejemplo, en la Unidad 2, cada estudiante ubica «a ojo» la recta que mejor representa unos datos y registra su criterio.],
+  circulo("2", color: rojo), [*Cuaderno Interactivo de Estudio (CIE).* Es el recurso central del trabajo autónomo y forma parte de la bibliografía básica. Comienza con los resultados de aprendizaje de la unidad y una hoja de ruta de sus secciones. Articula la teoría con definiciones, fórmulas, ejemplos resueltos en contextos de distintas organizaciones, videos, tutoriales de software, lecturas recomendadas y enlaces a los recursos interactivos que se usan en clase.],
+  circulo("3", color: rojo), [*Guion de clase.* Las presentaciones de cada encuentro, organizadas con preguntas «Para discutir» sobre Grano Litoral. Cada guion abre con las actividades previas, propone actividades en grupo (algunas con uso crítico de la IA), cierra con los conceptos abordados y con la actividad para la próxima clase. Permite anticipar la clase y retomarla después.],
+  circulo("4", color: rojo), [*Trabajo práctico (TP).* Uno por unidad, individual y sin entrega. Sus actividades están contextualizadas en distintas organizaciones, indican los resultados de aprendizaje que trabajan y el nivel de uso de IA permitido, e incluyen la base de datos en planilla para trabajar con software. Se corrige en las clases según el cronograma.],
+  circulo("5", color: rojo), [*Resoluciones TP.* Resoluciones posibles de las actividades del TP, para controlar el propio trabajo. Son orientativas: puede haber otras respuestas igualmente válidas, siempre que estén bien justificadas. Conviene consultarlas después de haber resuelto, no antes.],
+  circulo("6", color: rojo), [*Autoevaluación.* Un cuestionario de opción múltiple autocorregible, con devolución inmediata. Permite monitorear el propio avance antes de pasar a la unidad siguiente y, al equipo docente, detectar dificultades para retomarlas en clase.],
 )
 
 = Instancias de evaluación

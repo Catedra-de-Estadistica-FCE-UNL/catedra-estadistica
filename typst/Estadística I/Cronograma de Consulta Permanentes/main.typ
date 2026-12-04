@@ -1,5 +1,5 @@
 #import "@local/plantilla-typst-catedra-estadistica:0.1.0": *
-#show: documento.with(asignatura: "ei", portada: "banda", rotulo: [AGENDA],
+#show: documento.with(asignatura: "ei", portada: "banda", rotulo: [AGENDA], hoja: "ajustada",
   sup: [Estadística I · Cátedra de Estadística],
   titulo: [Cronograma de consultas \ permanentes],
   subtitulo: [Año 2027 · Segundo cuatrimestre],

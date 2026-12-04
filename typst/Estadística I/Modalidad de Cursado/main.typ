@@ -3,32 +3,9 @@
   sup: [Estadística I · Licenciatura en Economía · Cátedra de Estadística],
   titulo: [Modalidad de cursado \ y dinámica de trabajo],
   detalle: [Modalidad de cursado y dinámica de trabajo])
-#let p = colores("ei")
-
-// Réplica de la portada de cada unidad en el aula virtual (diseño del banner HTML del aula)
-#let naranja = rgb("#d06a2c")
-#let boton(n, txt) = box(width: 100%, height: 1.45cm, fill: white.transparentize(92%), stroke: 0.6pt + white.transparentize(72%), radius: 5pt, inset: (x: 10pt),
-  align(horizon, grid(columns: (1cm, 1fr, 0.6cm), align: (left + horizon, left + horizon, right + horizon),
-    circle(radius: 0.4cm, fill: naranja, align(center + horizon, text(fill: white, weight: "bold", size: 11pt)[#n])),
-    text(fill: white, weight: "bold", size: 10pt, txt),
-    text(fill: rgb("#f5bb93"), weight: "bold", size: 12pt)[↗])))
-#let portada-unidad = ventana(url: "servicios.unl.edu.ar/aulavirtual/fce", block(breakable: false, width: 100%, inset: 16pt, above: 0pt,
-  fill: gradient.linear(rgb("#3a5a48"), rgb("#2f4a3b"), rgb("#243a2d"), angle: 25deg))[
-  #text(fill: rgb("#c9d6cc"), size: 8pt, tracking: 0.3em)[UNIDAD I]
-  #v(-4pt)
-  #text(fill: white, weight: "bold", size: 24pt)[Estadística descriptiva]
-  #v(-6pt)
-  #line(length: 1.5cm, stroke: 2.5pt + rgb("#e8894e"))
-  #v(8pt)
-  #grid(columns: (1fr, 1fr), row-gutter: 8pt, column-gutter: 12pt,
-    boton("1", "Actividad Introductoria"), boton("4", "Trabajo Práctico"),
-    boton("2", "Cuaderno Interactivo de Estudio"), boton("5", "Resoluciones TP"),
-    boton("3", "Guion de clase"), boton("6", "Autoevaluación"))
-])
-
 La asignatura se desarrolla con una modalidad teórico-práctica centrada en la interacción pedagógica: el encuentro entre docentes y estudiantes en el que los conocimientos se construyen a partir del diálogo, la discusión de ideas y el intercambio de argumentos. En cada clase, el equipo docente retoma las dudas registradas, plantea preguntas que desafían, hace visibles los razonamientos y los errores, y guía la construcción colectiva de argumentos. La asignatura se asume con formalidad matemática: las principales propiedades se demuestran en clase, y cada paso se justifica con una definición, un axioma o una propiedad ya demostrada. El propósito es que aprendan a razonar estadísticamente con datos y a argumentar con rigor para analizar fenómenos económicos y fundamentar decisiones; por eso, la participación activa en cada encuentro es fundamental.
 
-#recuadro[📊 Una base de datos para toda la materia: las empresas que cotizan en nuestro mercado][
+#recuadro[Una base de datos para toda la materia: las empresas que cotizan en nuestro mercado][
   Trabajamos con los datos anuales de empresas que cotizan en el mercado de capitales argentino: sector, nacionalidad, ventas, EBITDA, estructura de inversión, márgenes, rentabilidad (RIT y ROE), liquidez, endeudamiento y solvencia, expresados en moneda a precios corrientes. Esta base nos acompaña en todas las unidades, con nuevas preguntas en cada una: ¿a qué se dedican y qué nivel de ventas y de endeudamiento tienen? ¿El sector se asocia con la rentabilidad? ¿Cuánto crecieron realmente las ventas una vez descontada la inflación? ¿Qué probabilidad hay de que una empresa de cierto sector tenga una rentabilidad alta? ¿Qué modelo describe el comportamiento de sus resultados? Los cuadernos y los trabajos prácticos suman ejemplos de otros problemas económicos: precios, empleo, comercio exterior, finanzas públicas y mercados financieros.
 ]
 
@@ -36,35 +13,35 @@ La asignatura se desarrolla con una modalidad teórico-práctica centrada en la 
 
 La interacción pedagógica (los encuentros presenciales con guion de clase, las clases de consulta y las instancias de evaluación) se sostiene en un *trabajo autónomo* diseñado por la cátedra: el tiempo propio de cada estudiante para apropiarse de los conceptos, ejercitar los procedimientos y registrar sus dudas, de modo que llegue a cada clase con preguntas. Las horas de trabajo autónomo están estimadas en cada sección del Cuaderno Interactivo de Estudio y en cada trabajo práctico, y el cronograma las discrimina semana a semana junto con las de interacción pedagógica. Cada unidad se recorre así en tres momentos:
 
-#block(breakable: false, height: 6.9cm)[
-  #grid(columns: (1fr, 1fr, 1fr), column-gutter: 8pt,
-    momento("1 · ANTES · TRABAJO AUTÓNOMO", "de cada clase", color: "primario")[Leer las secciones indicadas del Cuaderno Interactivo y realizar la actividad previa.
+#momentos(
+  ([1 · ANTES · TRABAJO AUTÓNOMO], [de cada clase], [Leer las secciones indicadas del Cuaderno Interactivo y realizar la actividad previa.
 
-      Anotar las dudas y subirlas al *Espacio Colaborativo (EC)*: con ellas comenzamos la clase.],
-    momento("2 · DURANTE · INTERACCIÓN PEDAGÓGICA", "la clase", color: "acento")[Retomamos las dudas registradas y trabajamos con el guion: analizamos los datos de las empresas cotizantes, discutimos las preguntas, construimos demostraciones guiadas y resolvemos actividades en grupo.
+      Anotar las dudas y subirlas al *Espacio Colaborativo (EC)*: con ellas comenzamos la clase.], "primario"),
+  ([2 · DURANTE · INTERACCIÓN PEDAGÓGICA], [la clase], [Retomamos las dudas registradas y trabajamos con el guion: analizamos los datos de las empresas cotizantes, discutimos las preguntas, construimos demostraciones guiadas y resolvemos actividades en grupo.
 
-      Algunas clases incluyen cuestionarios en vivo y simulaciones. Cada encuentro cierra con los conceptos abordados.],
-    momento("3 · DESPUÉS · TRABAJO AUTÓNOMO", "de la clase", color: "recurso")[Verificar con el software lo trabajado en el guion, resolver el trabajo práctico y cotejar con las resoluciones.
+      Algunas clases incluyen cuestionarios en vivo y simulaciones. Cada encuentro cierra con los conceptos abordados.], "acento"),
+  ([3 · DESPUÉS · TRABAJO AUTÓNOMO], [de la clase], [Verificar con el software lo trabajado en el guion, resolver el trabajo práctico y cotejar con las resoluciones.
 
-      Hacer el cuestionario de autoevaluación. Las nuevas dudas van al EC o a las clases de consulta.],
-  )
-]
+      Hacer el cuestionario de autoevaluación. Las nuevas dudas van al EC o a las clases de consulta.], "recurso"),
+)
 
 #pagebreak(weak: true)
 = La pestaña Unidades temáticas
 
 Cada unidad del programa tiene en el aula virtual una portada con seis recursos, numerados en el orden sugerido de uso:
 
-#portada-unidad
-#align(center, text(size: 8.5pt, fill: p.secundario)[Portada de la Unidad I en el aula virtual. Las demás unidades tienen la misma estructura.])
+#figura(none, portada-aula(unidad: [Unidad I], titulo: [Estadística descriptiva],
+  recursos: ([Actividad Introductoria], [Cuaderno Interactivo de Estudio], [Guion de clase],
+    [Trabajo Práctico], [Resoluciones TP], [Autoevaluación])),
+  epigrafe: [Portada de la Unidad I en el aula virtual. Las demás unidades tienen la misma estructura.])
 
-#grid(columns: (0.8cm, 1fr), row-gutter: 9pt, align: (center + top, left + top),
-  circulo("1", color: naranja), [*Actividad introductoria.* Una actividad breve e individual, previa a la primera clase de la unidad, para aproximarse al tema y poner en juego las primeras intuiciones. Su resultado es el punto de partida de la primera clase. Por ejemplo, en la Unidad 2, cada estudiante estima «a ojo» cuánto crecieron las ventas de una empresa entre dos años y registra su criterio, antes de distinguir entre variaciones de precios y de cantidades.],
-  circulo("2", color: naranja), [*Cuaderno Interactivo de Estudio (CIE).* Es el recurso central del trabajo autónomo y forma parte de la bibliografía básica. Comienza con los resultados de aprendizaje de la unidad y una hoja de ruta de sus secciones. Articula la teoría con definiciones, propiedades y sus demostraciones, ejemplos resueltos en contextos económicos, simulaciones, videos, tutoriales de software, lecturas recomendadas y enlaces a los recursos interactivos que se usan en clase.],
-  circulo("3", color: naranja), [*Guion de clase.* Las presentaciones de cada encuentro, organizadas con preguntas «Para discutir» sobre la base de datos de empresas cotizantes. Cada guion abre con las actividades previas, propone actividades en grupo (algunas con uso crítico de la IA) y momentos de demostración guiada, en los que se construye la prueba de una propiedad y se justifica cada paso, cierra con los conceptos abordados y con la actividad para la próxima clase. Permite anticipar la clase y retomarla después.],
-  circulo("4", color: naranja), [*Trabajo práctico (TP).* Uno por unidad, individual y sin entrega. Sus actividades están contextualizadas en problemas económicos, indican los resultados de aprendizaje que trabajan y el nivel de uso de IA permitido, incluyen la argumentación de pasos de demostraciones y la base de datos en planilla para trabajar con software. Se corrige en las clases según el cronograma.],
-  circulo("5", color: naranja), [*Resoluciones TP.* Resoluciones posibles de las actividades del TP, para controlar el propio trabajo. Son orientativas: puede haber otras respuestas igualmente válidas, siempre que estén bien justificadas. Conviene consultarlas después de haber resuelto, no antes.],
-  circulo("6", color: naranja), [*Autoevaluación.* Un cuestionario de opción múltiple autocorregible, con devolución inmediata. Permite monitorear el propio avance antes de pasar a la unidad siguiente y, al equipo docente, detectar dificultades para retomarlas en clase.],
+#leyenda(
+  [*Actividad introductoria.* Una actividad breve e individual, previa a la primera clase de la unidad, para aproximarse al tema y poner en juego las primeras intuiciones. Su resultado es el punto de partida de la primera clase. Por ejemplo, en la Unidad 2, cada estudiante estima «a ojo» cuánto crecieron las ventas de una empresa entre dos años y registra su criterio, antes de distinguir entre variaciones de precios y de cantidades.],
+  [*Cuaderno Interactivo de Estudio (CIE).* Es el recurso central del trabajo autónomo y forma parte de la bibliografía básica. Comienza con los resultados de aprendizaje de la unidad y una hoja de ruta de sus secciones. Articula la teoría con definiciones, propiedades y sus demostraciones, ejemplos resueltos en contextos económicos, simulaciones, videos, tutoriales de software, lecturas recomendadas y enlaces a los recursos interactivos que se usan en clase.],
+  [*Guion de clase.* Las presentaciones de cada encuentro, organizadas con preguntas «Para discutir» sobre la base de datos de empresas cotizantes. Cada guion abre con las actividades previas, propone actividades en grupo (algunas con uso crítico de la IA) y momentos de demostración guiada, en los que se construye la prueba de una propiedad y se justifica cada paso, cierra con los conceptos abordados y con la actividad para la próxima clase. Permite anticipar la clase y retomarla después.],
+  [*Trabajo práctico (TP).* Uno por unidad, individual y sin entrega. Sus actividades están contextualizadas en problemas económicos, indican los resultados de aprendizaje que trabajan y el nivel de uso de IA permitido, incluyen la argumentación de pasos de demostraciones y la base de datos en planilla para trabajar con software. Se corrige en las clases según el cronograma.],
+  [*Resoluciones TP.* Resoluciones posibles de las actividades del TP, para controlar el propio trabajo. Son orientativas: puede haber otras respuestas igualmente válidas, siempre que estén bien justificadas. Conviene consultarlas después de haber resuelto, no antes.],
+  [*Autoevaluación.* Un cuestionario de opción múltiple autocorregible, con devolución inmediata. Permite monitorear el propio avance antes de pasar a la unidad siguiente y, al equipo docente, detectar dificultades para retomarlas en clase.],
 )
 
 = Instancias de evaluación

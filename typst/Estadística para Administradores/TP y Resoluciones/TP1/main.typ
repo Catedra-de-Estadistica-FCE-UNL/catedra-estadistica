@@ -1,6 +1,5 @@
 #import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
 #show: tp.with(asignatura: "ea", numero: 1, unidad: 1, titulo: [Estadística descriptiva], resolucion: true, resoluciones: "mostaza")
-#let p = colores("ea")
 
 #consignas[
   Toda organización (una pyme, un hospital, una cooperativa, un club, un municipio) mide para decidir. En este trabajo vas a recorrer los temas de la Unidad 1 en organizaciones distintas: en cada actividad, empezá por preguntarte *para qué* se hace el estudio y qué decisión depende de él.
@@ -47,10 +46,10 @@
 #actividad(titulo: [La memoria anual del Banco de Alimentos], tiempo: [1 h], ra: (2, 4), ia: "rojo")
 #contexto(para: [El Banco de Alimentos de Santa Fe presenta su memoria anual 2025 en la asamblea de asociados. Con ese informe, la comisión directiva quiere decidir una campaña para que más donantes se sumen a la donación mensual.])[
 Para el informe, una voluntaria cargó en una IA la columna «frecuencia de donación» del registro de donantes de 2025 y obtuvo esta tabla:
-#align(center, box(width: 5.5cm, tabla(([x], [f]), ([Mensual], [58]), ([Única vez], [112]), ([Semanal], [14]), ([Ocasional], [66]),
-  filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left, right), columnas: (1fr, auto))))
+#tabla(([x], [f]), ([Mensual], [58]), ([Única vez], [112]), ([Semanal], [14]), ([Ocasional], [66]),
+  filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left, right), columnas: (1fr, auto), ancho: 5.5cm)
 El informe incluye, además, estos tres gráficos:
-#grafico([Gráfico A · Donantes según medio de donación. Año 2025], torta((("Transferencia", 52.4, p.primario), ("Alimentos", 26, p.acento), ("Efectivo", 21.6, rgb("#c8891e")))), [Registro de donantes del Banco de Alimentos.])
+#grafico([Gráfico A · Donantes según medio de donación. Año 2025], torta((("Transferencia", 52.4, "primario"), ("Alimentos", 26, "acento"), ("Efectivo", 21.6, "lectura"))), [Registro de donantes del Banco de Alimentos.])
 #grafico([Gráfico B · Ex donantes según motivo por el que dejaron de donar (%). Año 2025], barras-h((("Situación económica", 61), ("No supo a dónde iban sus donaciones", 34), ("Dificultad con los medios de pago", 22), ("Otro", 12), ("Se mudó de ciudad", 9))), [Encuesta telefónica a 80 ex donantes, marzo de 2026.], obs: [cada persona podía indicar más de un motivo.])
 #grafico([Gráfico C · Alimentos recibidos (miles de kg), por trimestre. Año 2025], barras-v((("1.er trim.", 38), ("2.º trim.", 52), ("3.er trim.", 47), ("4.º trim.", 71))), [Registro del depósito del Banco de Alimentos.])
 ]
@@ -154,8 +153,8 @@ Gráfico adecuado: barras (horizontales o verticales) con las variaciones porcen
   filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), total: true, alinear: (left, right), columnas: (1fr, 3.5cm))
 #fuente[Sistema de facturación de la distribuidora.] \
 Un empleado graficó la tabla así:
-#align(center, histograma((0, 20, 40, 60, 100, 200, 500), (420, 380, 210, 160, 90, 40), max: 450, paso: 100, ancho: 13cm, alto: 4cm,
-    relleno: p.primario-medio.lighten(25%), borde: p.primario, ylab: [Cantidad de facturas], xlab: [Monto de la factura (miles de \$)], corte: false))
+#figura(none, histograma((0, 20, 40, 60, 100, 200, 500), (420, 380, 210, 160, 90, 40), max: 450, paso: 100, ancho: 13cm, alto: 4cm,
+    relleno: "primario-medio", borde: "primario", ylab: [Cantidad de facturas], xlab: [Monto de la factura (miles de \$)], corte: false))
 ]
 + Respondé: ¿qué error tiene el gráfico? ¿Qué impresión equivocada puede llevarse el dueño al mirarlo? Realizá el gráfico adecuado.
 + El contador informa: «La factura típica es de unos \$ 51.000, que es el promedio». Calculá la mediana aproximada y comparala con la media. Respondé: ¿qué forma tiene la distribución? ¿Qué medida describe mejor la factura típica?
@@ -308,10 +307,4 @@ Indicá si cada afirmación es verdadera o falsa y justificá. Si es falsa, rees
 #inc[j] #vf("V") La variabilidad entre muestras disminuye al aumentar el tamaño muestral: los histogramas de muestras grandes se parecen más entre sí y a la distribución de todos los tickets.
 ]
 
-#block(breakable: false, above: 12pt, width: 100%,
-  box(stroke: 0.8pt + p.recurso, radius: 3pt, width: 100%, clip: true,
-    grid(columns: (2.2cm, 1fr), fill: (p.recurso, p.recurso-suave), inset: ((x: 3pt, y: 8pt), (x: 10pt, y: 8pt)), align: (center + horizon, left + horizon),
-      text(fill: white, weight: "bold", size: 7.5pt)[AULA \ VIRTUAL #line(length: 70%, stroke: 0.6pt + white) BASE DE DATOS],
-      [#text(fill: p.recurso, weight: "bold", size: 11.5pt)[Grano Litoral: bases de datos de la organización] \
-       La hoja Plataformas reúne las estadísticas de Instagram, del perfil de Google, de Google Analytics (tienda online) y del portal de socios de PedidosYa. \
-       #link("https://docs.google.com/spreadsheets/d/1P1Es4kDll5pMkXQn6T_7wjvlbrzxLC1WmDXrpbFq8T8/edit?usp=sharing")[#text(fill: p.recurso, weight: "bold", size: 9pt)[Ir al recurso →]]])))
+#recurso([Grano Litoral: bases de datos de la organización], "https://docs.google.com/spreadsheets/d/1P1Es4kDll5pMkXQn6T_7wjvlbrzxLC1WmDXrpbFq8T8/edit?usp=sharing", etiqueta: ([AULA VIRTUAL], [BASE DE DATOS]))[La hoja Plataformas reúne las estadísticas de Instagram, del perfil de Google, de Google Analytics (tienda online) y del portal de socios de PedidosYa.]

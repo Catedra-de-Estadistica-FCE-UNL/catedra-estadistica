@@ -29,15 +29,15 @@ Las tres bases tienen la misma estructura:
 
 Las etapas siguen un orden de trabajo, pero el producto final es uno solo: un *informe en PDF* que contiene el enlace al tablero y el enlace al video en el que el equipo lo presenta en una reunión de trabajo. Cada etapa indica con el semáforo cuánto pueden usar la inteligencia artificial.
 
-== Etapa 1 · Entender los datos y formular las preguntas #h(1fr) #semaforo("ambar")
+#etapa([Etapa 1 · Entender los datos y formular las preguntas], ia: "ambar")
 
 + Lean la ficha de la organización y describan la base: unidad de observación, población o muestra, variables, escala de medición (categórica o numérica) y si cada variable es de corte transversal o serie de tiempo.
 + Formulen entre *tres y cinco preguntas* que la dirección necesita responder para tomar la decisión. Cada pregunta tiene que poder contestarse con las variables de la base.
 + Señalen qué información les falta, es decir, qué les gustaría saber y la base no tiene.
 
-== Etapa 2 · Análisis estadístico #h(1fr) #semaforo("verde-claro")
+#etapa([Etapa 2 · Análisis estadístico], ia: "verde-claro")
 
-#tener(titulo: [Requisitos mínimos del análisis], color: "primario", borde: 3pt)[
+#tener(titulo: [Requisitos mínimos del análisis], color: "primario")[
   El análisis tiene que incluir, como mínimo:
   - *dos variables con datos cuantitativos* y *dos variables con datos cualitativos* de la hoja transversal;
   - un *análisis de asociación*;
@@ -67,23 +67,21 @@ Las etapas siguen un orden de trabajo, pero el producto final es uno solo: un *i
 + *Serie de períodos menores al año.* Calculen el índice estacional por el método de la razón a la media móvil, la tendencia neta sobre la serie desestacionalizada y el pronóstico para 2027.
 + Muestren la serie completa. Si en el tablero recortan un tramo, expliquen por qué ese recorte no cambia la conclusión.
 
-== Etapa 3 · El tablero #h(1fr) #semaforo("verde")
+#etapa([Etapa 3 · El tablero], ia: "verde")
 
 + Diseñen un tablero de una sola pantalla con la herramienta que elijan (planilla de cálculo, Looker Studio, Power BI, Canva, una página generada con IA u otra).
 + Organícenlo según los *niveles de decisión*: qué necesita ver la dirección (estratégico), qué necesitan las jefaturas (táctico) y qué se controla en el día a día (operativo).
 + Cada gráfico lleva título, fuente y unidad de medida. Incorporen *filtros* (por categoría, por período u otros) que permitan a quien mira el tablero profundizar en los datos y obtener más información.
 + Incluyan en el tablero una *recomendación para la dirección* de no más de 150 palabras, que diga qué decisión sugieren, con qué evidencia y con qué limitaciones.
 
-== Etapa 4 · La reunión de trabajo (video) #h(1fr) #semaforo("ambar-claro")
+#etapa([Etapa 4 · La reunión de trabajo (video)], ia: "ambar-claro")
 
 + Graben un video de *5 minutos como máximo* que simule una *reunión de trabajo con la dirección*: el equipo presenta el tablero y lo usa en vivo (aplica filtros, recorre los indicadores) para responder las preguntas de la Etapa 1 y sostener la recomendación.
 + Hablan los cinco integrantes y *se les tiene que ver el rostro* algo muy relevante en la comunicación (por ejemplo, con la cámara encendida en una videollamada, en un recuadro sobre la pantalla compartida o en una grabación presencial). La IA puede ayudar a ordenar el guion, pero la voz y la explicación son del equipo.
 
-#v(4pt)
-#tener(titulo: [Semáforo de uso de la IA], color: "acento", borde: 3pt)[
-  #set text(10pt)
-  #semaforo("rojo") sin IA · #semaforo("ambar-claro") · #semaforo("ambar") · #semaforo("verde-claro") · #semaforo("verde") IA como copiloto.
-  #v(2pt)
+#tener(titulo: [Semáforo de uso de la IA], color: "acento")[
+  #escala-ia()
+
   En todos los casos el uso se *declara* en el informe, los resultados numéricos se *verifican con InfoStat o Excel* y la interpretación y las conclusiones son del equipo.
 ]
 
@@ -99,7 +97,7 @@ El informe es el producto que se entrega. No puede superar las *tres páginas* �
 
 = Cómo y qué se entrega
 
-#tener(titulo: [Entrega en la tarea del aula virtual], color: "primario", borde: 3pt)[
+#tener(titulo: [Entrega en la tarea del aula virtual], color: "primario")[
   - Entrega *un integrante por grupo*, en nombre de todos. El grupo tiene que estar registrado previamente en el aula virtual.
   - Se sube *un único archivo*: el *informe en PDF*, con los enlaces al tablero y al video. Verifiquen que ambos enlaces se puedan abrir sin pedir permiso de acceso.
   - Si la actividad no se aprueba, el grupo tiene *una única re-entrega*, con la devolución de la cátedra como guía.
@@ -121,8 +119,6 @@ La AATD 1 se evalúa con una rúbrica que está disponible en el aula virtual de
   ([*9*], [Trabajo en equipo, reflexión sobre el propio proceso y presentación del informe según normas APA.]),
 )
 
-#v(6pt)
-#tener(titulo: [Para tener en cuenta], color: "acento", borde: 3pt)[
-  #set text(10pt)
+#tener(titulo: [Para tener en cuenta], color: "acento")[
   Un tablero no es neutral: lo que se muestra, lo que se deja afuera y cómo se muestra orienta la decisión. 
 ]

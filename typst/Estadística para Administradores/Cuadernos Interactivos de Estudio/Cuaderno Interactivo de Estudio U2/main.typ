@@ -391,7 +391,7 @@ donde $k$ es la menor cantidad de categorías entre las dos variables. $C$ toma 
 
 #ejemplo("Cooperativa eléctrica")[Frecuencias esperadas: por ejemplo, para débito automático en la zona urbana, $e_(1 1) = 170 dot 180 \/ 400 = 76,5$. Todas las esperadas superan 5.
 $ chi^2 = (120 - 76,5)^2 / (76,5) + (35 - 44,6)^2 / (44,6) + dots + (75 - 35,9)^2 / (35,9) approx 123,97 $
-$ C = sqrt((123\,97) / (123\,97 + 400)) approx 0,49 #h(1cm) C_"máx" = sqrt(2 \/ 3) approx 0,82 #h(1cm) C \/ C_"máx" approx 0,60 $
+$ C = sqrt((123\,97) / (123\,97 + 400)) approx 0,49 wide C_"máx" = sqrt(2 \/ 3) approx 0,82 wide C \/ C_"máx" approx 0,60 $
 
 #lectura[Existe una asociación moderada entre la zona y el medio de pago. Para promover el uso de la app, la cooperativa no debería aplicar la misma estrategia en todas las zonas: en la zona rural, el esfuerzo debería dirigirse a quienes pagan en ventanilla.]]
 
@@ -428,16 +428,11 @@ $ r_s = 1 - (6 dot 14) / (8 (64 - 1)) = 1 - 84 / 504 approx 0,83 $
 #pagebreak(weak: true)
 #sec("2.12", [¿Qué incorporamos al tablero construido en la Unidad 1?], min: 20)
 
-#text(size: 9.8pt)[En la Unidad 1, el tablero de la semana del 14 al 20 de septiembre se construyó con dos reglas: que entrara en una sola pantalla y que estuviera escrito en el lenguaje de la dueña. Para incorporar lo trabajado en esta unidad se agregaron dos gráficos y, para respetar la primera regla, se quitó «¿Cómo nos pagan?». En la versión interactiva del aula virtual se puede filtrar por canal, día y hora, mover la cantidad de productos para estimar el monto y tocar una compra para ver su error: #link("https://aula-virtual/pegar-enlace-tablero-u2")[#text(fill: p.recurso, weight: "bold")[ir al tablero →]]]
+En la Unidad 1, el tablero de la semana del 14 al 20 de septiembre se construyó con dos reglas: que entrara en una sola pantalla y que estuviera escrito en el lenguaje de la dueña. Para incorporar lo trabajado en esta unidad se agregaron dos gráficos y, para respetar la primera regla, se quitó «¿Cómo nos pagan?». En la versión interactiva del aula virtual se puede filtrar por canal, día y hora, mover la cantidad de productos para estimar el monto y tocar una compra para ver su error: #link("https://aula-virtual/pegar-enlace-tablero-u2")[ir al tablero]
 
-#v(2pt)
 #tablero()
-#v(1pt)
 
-#text(size: 9.8pt, weight: "bold", fill: p.primario)[Para trabajar en clase, en grupos: analicen las decisiones que se tomaron.]
-#v(-2pt)
-#set enum(spacing: 5pt, indent: 0pt)
-#text(size: 9.5pt)[
+#ttl[Para trabajar en clase, en grupos: analicen las decisiones que se tomaron.]
 + Para que el tablero siga entrando en una pantalla se quitó «¿Cómo nos pagan?». ¿Se perdió información? ¿Dónde aparece ahora? ¿Qué otro gráfico podría haberse quitado y con qué consecuencias?
 + La recta se estimó solo con las compras del salón; con las 925 compras, $r approx 0,16$. Filtren por canal: ¿por qué se debilita la relación lineal al mezclar los canales? ¿Qué supuesto del modelo está en juego?
 + La ordenada al origen es $-125$ y el tablero no la interpreta. ¿Por qué? Muevan la cantidad de productos hasta 9 o 10: ¿qué muestra el tablero y por qué no da un valor estimado?
@@ -446,7 +441,6 @@ $ r_s = 1 - (6 dot 14) / (8 (64 - 1)) = 1 - 84 / 504 approx 0,83 $
 + El tablero informa $C \/ C_"máx" approx 0,47$ entre el canal de venta y el medio de pago. Verifíquenlo con Excel y calculen el coeficiente sin PedidosYa. Si PedidosYa figura con el 100 % de los pagos en QR por la forma en que se registran, ¿se trata de una asociación o de un efecto del registro de los datos? ¿Qué valor corresponde informar?
 + El tablero traduce $b$ y $r^2$ en frases y muestra $C \/ C_"máx"$ en una escala de 0 a 1, con los valores técnicos en letra chica. ¿Qué medidas deberían figurar en un informe técnico y cuáles en el tablero de la dueña? ¿Por qué?
 + ¿Qué decisión de gestión puede apoyar cada gráfico nuevo? Pensando en el local de Ciudad Universitaria, ¿agregarían o cambiarían alguno? ¿Cuál quitarían para que siga entrando en una pantalla?
-]
 
 #ideas-clave(
   [Las relaciones de la gestión son estadísticas, no determinísticas: la recta da un promedio estimado y siempre deja un error.],

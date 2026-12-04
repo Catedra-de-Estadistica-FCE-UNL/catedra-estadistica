@@ -30,7 +30,7 @@ Las dos bases tienen la misma estructura:
 
 Las etapas siguen un orden de trabajo, pero el producto final es uno solo: el informe técnico, acompañado de la base de datos que construyeron y de un video en el que el equipo lo expone. Cada etapa indica con el semáforo cuánto pueden usar la inteligencia artificial.
 
-== Etapa 1 · Entender los datos y plantear la temática #h(1fr) #semaforo("ambar")
+#etapa([Etapa 1 · Entender los datos y plantear la temática], ia: "ambar")
 
 + Lean la ficha y describan la base: unidad de observación, población o muestra, fuente, variables y escala de medición de cada una.
 + Seleccionen *cuatro variables*: dos cuantitativas (una de ellas, la variable monetaria en pesos corrientes) y dos cualitativas. Al menos una de las cualitativas tiene que ser ordinal.
@@ -39,19 +39,18 @@ Las etapas siguen un orden de trabajo, pero el producto final es uno solo: el in
   - *Hoja 1:* el párrafo de la temática, la definición de cada variable (con su unidad de medida) y su codificación, cuando corresponda.
   - *Hoja 2:* los datos de las cuatro variables para los dos años, con una primera columna para el código de cada unidad de observación y una columna que indique el año.
 
-== Etapa 2 · Análisis descriptivo y asociación entre atributos #h(1fr) #semaforo("verde-claro")
+#etapa([Etapa 2 · Análisis descriptivo y asociación entre atributos], ia: "verde-claro")
 
 + Construyan las tablas de distribución de frecuencias, los gráficos y las medidas descriptivas adecuadas a la escala de cada variable, para cada año.
 + Analicen la asociación entre dos variables.
 
-#v(2pt)
-#tener(titulo: [Requisitos mínimos del análisis], color: "primario", borde: 3pt)[
+#tener(titulo: [Requisitos mínimos del análisis], color: "primario")[
   - Dos variables cuantitativas y dos cualitativas, descriptas en los dos años.
   - Un análisis de asociación.
   - La concentración de la variable monetaria (curva de Lorenz y coeficiente de Gini).
 ]
 
-== Etapa 3 · Números índice #h(1fr) #semaforo("verde-claro")
+#etapa([Etapa 3 · Números índice], ia: "verde-claro")
 
 + *Concentración.* Construyan la curva de Lorenz y calculen el coeficiente de Gini de la variable monetaria en cada año. Interpreten qué cambió en la distribución.
 + *Cambio de base.* Expresen el IPC con base en el primer año observado (primer año $= 100$).
@@ -59,25 +58,21 @@ Las etapas siguen un orden de trabajo, pero el producto final es uno solo: el in
 + *El IPC para actualizar.* Elijan un valor de referencia del primer año que tenga sentido para su temática (por ejemplo, un umbral, un monto mínimo o el primer cuartil) y actualícenlo a pesos del segundo año con el IPC. Calculen qué porcentaje de las unidades queda por debajo de ese valor en cada año e interpreten el cambio.
 + *Un índice de precios o de cantidades.* Con la hoja de precios y cantidades de la base, construyan un índice compuesto de precios *o* de cantidades para comparar los dos años, con las fórmulas de Laspeyres y de Paasche. Interpreten cada resultado, expliquen por qué difieren y, si es un índice de precios, compárenlo con la variación del IPC.
 
-
-
-== Etapa 4 · El informe técnico #h(1fr) #semaforo("ambar")
+#etapa([Etapa 4 · El informe técnico], ia: "ambar")
 
 + Redacten el informe con esta estructura: *carátula*; *resumen* (no más de 150 palabras); *introducción* (temática y preguntas); *datos y metodología* (fuente, variables, procedimientos, software y declaración de uso de la IA); *resultados*; *conclusiones* (respuesta a cada pregunta y sus límites); *referencias*.
 + Cada tabla y cada gráfico lleva número, título, fuente y unidad de medida, y se comenta en el texto. No incluyan tablas o gráficos que no se usen para responder las preguntas.
 + Escriban para un lector técnico que no conoce la base: con precisión estadística y sin pasos de cálculo innecesarios en el cuerpo del informe.
 
-== Etapa 5 · El video #h(1fr) #semaforo("ambar-claro")
+#etapa([Etapa 5 · El video], ia: "ambar-claro")
 
 + Graben un video de *5 minutos como máximo* en el que expongan el informe ante las autoridades del organismo: la temática y las preguntas, los resultados principales (concentración, variación real y asociación) y las conclusiones con sus límites.
 + Hablan los cinco integrantes y *se les ve la cara*. Pueden apoyarse en las tablas y los gráficos del informe o en una presentación breve.
 + Usen un lenguaje claro para quien no es especialista, sin perder precisión estadística. La IA puede ayudar a ordenar el guion, pero la voz y la explicación son del equipo.
 
-#v(4pt)
-#tener(titulo: [Semáforo de uso de la IA], color: "acento", borde: 3pt)[
-  #set text(10pt)
-  #semaforo("rojo") sin IA · #semaforo("ambar-claro") · #semaforo("ambar") · #semaforo("verde-claro") · #semaforo("verde") IA como copiloto.
-  #v(2pt)
+#tener(titulo: [Semáforo de uso de la IA], color: "acento")[
+  #escala-ia()
+
   En todos los casos el uso se *declara* en la sección de metodología, los resultados numéricos se *verifican con InfoStat o Excel* y la interpretación y las conclusiones son del equipo.
 ]
 
@@ -92,7 +87,7 @@ Al final del informe, en un anexo que no cuenta para el límite de páginas, inc
 
 = Cómo y qué se entrega
 
-#tener(titulo: [Entrega en la tarea del aula virtual], color: "primario", borde: 3pt)[
+#tener(titulo: [Entrega en la tarea del aula virtual], color: "primario")[
   - Entrega *un integrante por grupo*, en nombre de todos. El grupo tiene que estar registrado previamente en el aula virtual.
   - Se suben dos archivos, nombrados *AATD1_G\@* (reemplazar \@ por el nombre del grupo):
     - la *base de datos del equipo* en Excel (Etapa 1);
@@ -118,8 +113,6 @@ La AATD 1 se evalúa con una rúbrica que está disponible en el aula virtual de
   ([*10*], [Trabajo en equipo y reflexión sobre el propio proceso.]),
 )
 
-#v(6pt)
-#tener(titulo: [Para tener en cuenta], color: "acento", borde: 3pt)[
-  #set text(10pt)
+#tener(titulo: [Para tener en cuenta], color: "acento")[
   Un informe técnico dice qué se midió, cómo y con qué unidad, para que otra persona pueda llegar a los mismos números.
 ]

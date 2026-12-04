@@ -18,7 +18,6 @@ Typst es un sistema para escribir documentos: se escribe texto con algunas marca
 - Todos los materiales usan *la misma plantilla* (el paquete de la cátedra), así que se ven iguales sin que nadie tenga que darles formato.
 - Cada documento es un *proyecto* en typst.app, guardado también en GitHub.
 
-#v(4pt)
 #flujo(
   ([Escribimos], [el texto en `main.typ`]),
   ([Typst compila], [con la plantilla de la cátedra]),
@@ -63,17 +62,14 @@ Typst es un sistema para escribir documentos: se escribe texto con algunas marca
   Los docentes *no* abren ni modifican el proyecto `plantilla-typst-catedra-estadistica`: ni su código, ni sus guías, ni su versión.
 ]
 
-#v(2pt)
 Todos los documentos de la cátedra dependen de ese único paquete. Un error ahí no queda en un documento: *se arrastra a todos*.
 
-#v(2pt)
 #flujo(
   ([Un error], [en la plantilla]),
   ([Se publica], [el paquete]),
   ([Se rompen], [cuadernos, TP, parciales, programas…]),
 )
 
-#v(2pt)
 *Si falta algo:* el documento se hace igual y queda un aviso para Jonatán, que lo agrega a la plantilla para todos (última diapositiva).
 
 == Cada documento importa el paquete
@@ -118,7 +114,6 @@ Las dos primeras líneas de todo `main.typ` cargan el paquete y eligen la planti
   (26.2%, 27.2%, 62.7%, 28%),
 ))
 
-#v(4pt)
 #columnas(alinear: top,
   leyenda([*Carpetas*: agrupan proyectos, como _TP y Resoluciones_ o _Cuadernos Interactivos de Estudio_.]),
   leyenda(desde: 2, [*Proyectos*: cada uno es un documento. Se abre con un clic.]),
@@ -137,7 +132,6 @@ Las dos primeras líneas de todo `main.typ` cargan el paquete y eligen la planti
     (95.7%, 5.1%, 3.1%, 3.4%),
   )),
   {
-    set text(size: 9pt)
     leyenda(espacio: 0.5em,
       [Ruta: dónde está el proyecto],
       [Archivos del proyecto],
@@ -182,7 +176,6 @@ Las dos primeras líneas de todo `main.typ` cargan el paquete y eligen la planti
   ),
 )
 
-#v(2pt)
 #flujo(
   ([Pull #boton[↓]], [al abrir el proyecto]),
   ([Editar], [el documento]),
@@ -272,7 +265,6 @@ GitHub guarda *la copia común* de todos los materiales. Desde ahí trabajan typ
   ([PDF], [Quick export]),
 )
 
-#v(6pt)
 #tener(titulo: [¿FALTA ALGO EN LA PLANTILLA?], color: "primario")[
   *El documento se hace igual.* La IA resuelve esa parte de forma provisoria y deja un aviso al principio del PDF
   para Jonatán, que agrega lo que falta al paquete y vuelve a parametrizar el documento.

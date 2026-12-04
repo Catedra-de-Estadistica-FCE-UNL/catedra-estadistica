@@ -1,6 +1,5 @@
 #import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
 #show: tp.with(asignatura: "ei", numero: 1, unidad: 1, titulo: [Estadística descriptiva], resolucion: false, resoluciones: "mostaza")
-#let p = colores("ei")
 
 #consignas[
   Un economista mide para entender y para recomendar: precios, salarios, recaudación, deuda, concentración de mercados. En este trabajo vas a recorrer los temas de la Unidad 1 en distintos ámbitos del trabajo del economista. En cada actividad, empezá por preguntarte *para qué* se hace el análisis y qué conclusión depende de él.
@@ -44,10 +43,10 @@
 #actividad(titulo: [El informe de coyuntura], tiempo: [1 h], ra: (1, 2), ia: "rojo")
 #contexto(para: [El área de estudios de una cámara empresaria prepara su informe trimestral de coyuntura. Con él, la comisión directiva va a decidir qué reclamos llevar al gobierno provincial.])[
 Para el informe, un pasante cargó en una IA la columna «principal problema» de la encuesta a las pymes asociadas (tercer trimestre de 2026) y obtuvo esta tabla:
-#align(center, box(width: 6cm, tabla(([x], [f]), ([Presión tributaria], [64]), ([Costo financiero], [38]), ([Caída de ventas], [52]), ([Costo laboral], [26]),
-  filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left, right), columnas: (1fr, auto))))
+#tabla(([x], [f]), ([Presión tributaria], [64]), ([Costo financiero], [38]), ([Caída de ventas], [52]), ([Costo laboral], [26]),
+  filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left, right), columnas: (1fr, auto), ancho: 6cm)
 El informe incluye, además, estos tres gráficos:
-#grafico([Gráfico A · Pymes según destino principal de sus ventas. Tercer trimestre de 2026], torta((("Mercado local", 61.5, p.primario), ("Resto del país", 30, p.acento), ("Exportación", 8.5, rgb("#8fa89a")))), [Encuesta de coyuntura de la cámara.])
+#grafico([Gráfico A · Pymes según destino principal de sus ventas. Tercer trimestre de 2026], torta((("Mercado local", 61.5, "primario"), ("Resto del país", 30, "acento"), ("Exportación", 8.5, "primario-medio"))), [Encuesta de coyuntura de la cámara.])
 #grafico([Gráfico B · Pymes según medidas que tomaron frente a la caída de ventas (%). Tercer trimestre de 2026], barras-h((("Redujo stock", 58), ("Postergó inversiones", 47), ("Redujo horas extra", 31), ("Suspendió personal", 12), ("Ninguna", 9))), [Encuesta de coyuntura de la cámara.], obs: [cada pyme podía indicar más de una medida.])
 #grafico([Gráfico C · Ventas reales del conjunto de las pymes (índice, 2.º trim. 2025 = 100), por trimestre], barras-v((("3.er trim. 25", 97.2), ("4.º trim. 25", 95.8), ("1.er trim. 26", 93.1), ("2.º trim. 26", 94.4), ("3.er trim. 26", 92.6)), max: 100, ancho-barra: 1.1cm), [Encuesta de coyuntura de la cámara.])
 ]
@@ -130,8 +129,8 @@ Gráfico de barras bidireccional con las variaciones reales, el cero marcado, t�
   filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), total: true, alinear: (left, right), columnas: (1fr, 3.5cm))
 #fuente[Muestra de la cartera de la entidad (datos ficticios).] \
 Un integrante del equipo graficó la tabla así:
-#align(center, histograma((0, 20, 40, 60, 100, 200, 500), (420, 380, 210, 160, 90, 40), max: 450, paso: 100, ancho: 13cm, alto: 4cm,
-    relleno: p.primario-medio.lighten(25%), borde: p.primario, ylab: [Cantidad de facturas], xlab: [Monto de la factura (miles de \$)], corte: false))
+#figura(none, histograma((0, 20, 40, 60, 100, 200, 500), (420, 380, 210, 160, 90, 40), max: 450, paso: 100, ancho: 13cm, alto: 4cm,
+    relleno: "primario-medio", borde: "primario", ylab: [Cantidad de facturas], xlab: [Monto de la factura (miles de \$)], corte: false))
 ]
 + ¿Qué error tiene el gráfico? ¿Qué impresión equivocada produce? Construí el histograma correcto.
 + Justificá cada paso de la demostración de la propiedad del área y explicá por qué el histograma correcto la cumple y el incorrecto no.
@@ -165,9 +164,9 @@ Un observatorio informa el ingreso medio por hogar de tres regiones: Norte (400 
   $= sum_(i=1)^n x_i - n dot 1/n sum_(i=1)^n x_i = 0$,
 ))
 2. Los siguientes pasos demuestran que la media de la unión de dos grupos es un promedio ponderado, pero están desordenados. Ordenalos y justificá cada uno.
-    #block(inset: (left: 0.4cm, y: 4pt))[
-      (A) $= n_1/n overline(x)_1 + n_2/n overline(x)_2$ #h(1fr) (B) $overline(x) = 1/n (sum_("grupo 1") x_i + sum_("grupo 2") x_i)$ \
-      (C) $= 1/n (n_1 overline(x)_1 + n_2 overline(x)_2)$ #h(1fr) (D) $overline(x) = 1/n sum_("todos") x_i$]
+    #columnas(
+      [(A) $= n_1/n overline(x)_1 + n_2/n overline(x)_2$ \ (C) $= 1/n (n_1 overline(x)_1 + n_2 overline(x)_2)$],
+      [(B) $overline(x) = 1/n (sum_("grupo 1") x_i + sum_("grupo 2") x_i)$ \ (D) $overline(x) = 1/n sum_("todos") x_i$])
 + Extendé la propiedad a tres grupos y calculá el ingreso medio de los 1.000 hogares. ¿Por qué no es el promedio simple de las tres medias?
 + ¿Vale una propiedad análoga para la mediana? Construí un contraejemplo con dos grupos de tres datos cada uno, con las mismas medianas en ambos casos, cuyas uniones tengan medianas distintas.
 + *Verdadero o falso.* «Si a un lote de $n$ datos se le agrega un dato igual a su media, la media no cambia y la varianza disminuye». Si es verdadero, demostralo; si es falso, da un contraejemplo.
@@ -225,14 +224,15 @@ Propiedades: con $y = a + b x$, las medidas de posición se transforman como los
 #actividad(titulo: [La varianza de la inflación], tiempo: [1,5 h], ra: (3, 8), ia: "verde-claro")
 #contexto(para: [Para comparar la estabilidad de precios entre países, un equipo de investigación calcula la dispersión de la inflación mensual.])[
 #ttl[Inflación mensual (%) de un país de la región. Enero a diciembre de 2025]
-#align(center)[2,1 · 2,4 · 3,7 · 2,8 · 1,5 · 1,6 · 1,9 · 2,2 · 2,0 · 2,7 · 2,4 · 2,3]
+#lote(2.1, 2.4, 3.7, 2.8, 1.5, 1.6, 1.9, 2.2, 2.0, 2.7, 2.4, 2.3, dec: 1)
 #fuente[Instituto de estadística del país (datos ficticios).] \
 Una IA respondió así cuando le pidieron que demostrara la fórmula de trabajo de la varianza:
-#block(fill: p.primario-suave, stroke: 0.6pt + p.primario, radius: 3pt, inset: 10pt, width: 100%)[
+#caja(none, color: "primario")[
   _(1)_ $s^2 = 1/n sum (x_i - overline(x))^2 = 1/n sum (x_i^2 - 2 x_i overline(x) + overline(x)^2)$ \
   _(2)_ $= 1/n sum x_i^2 - 2 overline(x) dot 1/n sum x_i + overline(x)^2$ \
   _(3)_ $= 1/n sum x_i^2 - 2 overline(x)^2 + overline(x)^2$ \
-  _(4)_ $= 1/n sum x_i^2 + overline(x)^2$ #h(1fr) _«Por lo tanto, la varianza es la media de los cuadrados más el cuadrado de la media.»_]
+  _(4)_ $= 1/n sum x_i^2 + overline(x)^2$ \
+  _«Por lo tanto, la varianza es la media de los cuadrados más el cuadrado de la media.»_]
 ]
 + Auditá la demostración: indicá qué pasos son correctos (y por qué) y cuál tiene un error. Corregilo.
 + Sin hacer cuentas, explicá por qué la conclusión de la IA no puede ser cierta (pensá en un lote con todos los datos iguales).
@@ -322,8 +322,8 @@ Los dos diagramas se dibujan sobre una misma escala, con símbolos distintos par
 ))
 4. ¿Qué conclusión sacás sobre el uso de $chi^2$ para medir la intensidad de la asociación?
 + El ministerio también ordenó siete ramas industriales según productividad y según salario medio. Calculá el coeficiente de Spearman e interpretalo.
-    #align(center, tabla(([Rama], [1], [2], [3], [4], [5], [6], [7]), ([Rango por productividad], [2], [3], [5], [1], [7], [4], [6]), ([Rango por salario medio], [2], [3], [5], [1], [7], [6], [4]),
-  filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left,) + (center,) * 7, columnas: (3.4cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm)))
+    #tabla(([Rama], [1], [2], [3], [4], [5], [6], [7]), ([Rango por productividad], [2], [3], [5], [1], [7], [4], [6]), ([Rango por salario medio], [2], [3], [5], [1], [7], [6], [4]),
+  filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left,) + (center,) * 7, columnas: (3.4cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm, 0.8cm))
 #solucion[
 #inc[a] Accedieron al crédito: 48 % de las pymes industriales, 30 % de las comerciales y 22 % de las de servicios, frente a 33,3 % del total (marginal). Gráfico de barras comparadas (o apiladas al 100 %) por sector. Las condicionales difieren: hay asociación.
 
@@ -373,10 +373,4 @@ Indicá si cada afirmación es verdadera o falsa y justificá con los datos de l
 #inc[j] #vf("V") Un Gini menor indica una curva de Lorenz más cercana a la diagonal: el empleo se reparte de manera más pareja que las ventas (las empresas de capital intensivo venden mucho con relativamente pocos empleados).
 ]
 
-#block(breakable: false, above: 12pt, width: 100%,
-  box(stroke: 0.8pt + p.recurso, radius: 3pt, width: 100%, clip: true,
-    grid(columns: (2.2cm, 1fr), fill: (p.recurso, p.recurso-suave), inset: ((x: 3pt, y: 8pt), (x: 10pt, y: 8pt)), align: (center + horizon, left + horizon),
-      text(fill: white, weight: "bold", size: 7.5pt)[AULA \ VIRTUAL #line(length: 70%, stroke: 0.6pt + white) BASE DE DATOS],
-      [#text(fill: p.recurso, weight: "bold", size: 11.5pt)[Panel Bursátil Litoral: base de datos de las empresas] \
-       Las hojas Empresas y Macro reúnen los datos que se usan en la Actividad 12 y en los guiones de clase. \
-       #text(fill: p.recurso, weight: "bold", size: 9pt)[Disponible en el aula virtual →]])))
+#recurso([Panel Bursátil Litoral: base de datos de las empresas], none, etiqueta: ([AULA VIRTUAL], [BASE DE DATOS]))[Las hojas Empresas y Macro reúnen los datos que se usan en la Actividad 12 y en los guiones de clase.]

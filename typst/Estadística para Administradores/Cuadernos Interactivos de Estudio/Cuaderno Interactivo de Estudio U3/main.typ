@@ -120,7 +120,7 @@ En las unidades anteriores se trabajó, en general, con datos observados en un m
 
 #tener(titulo: [NOTACIÓN DE LA UNIDAD])[Se mantiene la notación de la Unidad 2: las variables sin subíndice van en mayúscula ($Y$, $hat(T)$, $overline(Y)$) y, con subíndice, en minúscula ($y_t$, $t$). El subíndice $t$ indica el período: $y_t$ es el valor observado de la serie en el período $t$. El tiempo se codifica con $t = 0$ en el primer período observado, $t = 1$ en el segundo, y así sucesivamente hasta $t = n - 1$; las sumatorias indican ese recorrido, por ejemplo, $sum_(t=0)^(n-1) y_t$.]
 
-#block(fill: p.primario, inset: (x: 12pt, y: 7pt), width: 100%, above: 14pt)[#text(fill: white, weight: "bold", size: 12pt)[PARTE A · SERIES ANUALES]]
+#parte[Series anuales]
 
 #sec("3.1", [¿Qué es una serie de tiempo?], min: 10)
 
@@ -165,7 +165,7 @@ Cuando la serie se expresa en pesos, la primera tarea es verificar si los montos
 Por ejemplo, para 2021: $120 dot 1.660 \/ 100 = 1.992$ millones de pesos de 2025.
 
 #figura([Recaudación anual por cuotas sociales de una mutual santafesina, a precios constantes de 2025. Años 2021 a 2025],
-  lineas(("2021", "2022", "2023", "2024", "2025"), (v: (1992, 1788, 1328, 1435, 1500), color: p.primario, grosor: 1.4pt),
+  lineas(("2021", "2022", "2023", "2024", "2025"), (v: (1992, 1788, 1328, 1435, 1500), color: "primario", grosor: 1.4pt),
     min: 1000, max: 2200, paso: 200, ancho: 10cm, alto: 4cm, xlab: [Año], ylab: [Millones de \$ de 2025], sombra: (2, 4)),
   fuente: [Elaboración propia a partir de los datos de la tesorería.], obs: [El sombreado marca los dos últimos años.])
 
@@ -192,14 +192,14 @@ Con $t = 0, 1, dots, n - 1$, el promedio de los códigos es $overline(t) = (n - 
   titulo: [Asociados activos de una cooperativa de agua potable de la provincia de Santa Fe al 31 de diciembre de cada año. Años 2015 a 2025], fuente: [Padrón de la cooperativa (datos ficticios).], obs: [Años indicados con sus dos últimas cifras.], columnas: (1.9cm,) + (1.1cm,) * 11)
 
 Con $n = 11$: $sum_(t=0)^(n-1) t = 55$, $overline(t) = 5$, $sum_(t=0)^(n-1) y_t = 55.212$, $overline(Y) approx 5.019,27$, $sum_(t=0)^(n-1) t thin y_t = 294.892$ y $sum_(t=0)^(n-1) t^2 = 385$.
-$ b = (294.892 - 11 dot 5 dot 5.019\,27) / (385 - 11 dot 5^2) = (18.832) / (110) approx 171,2 #h(1cm) a = 5.019,27 - 171,2 dot 5 approx 4.163,3 $
+$ b = (294.892 - 11 dot 5 dot 5.019\,27) / (385 - 11 dot 5^2) = (18.832) / (110) approx 171,2 wide a = 5.019,27 - 171,2 dot 5 approx 4.163,3 $
 La recta de tendencia es $hat(T) = 4.163,3 + 171,2 t$, con $t = 0$ en 2015, y $r^2 approx 0,96$.
 
 #figura([Asociados activos y tendencia lineal de una cooperativa de agua potable de la provincia de Santa Fe. Años 2015 a 2025],
-  lineas(AN, (v: AY, color: p.primario, grosor: 1.4pt), (v: range(11).map(t => 4163.3 + 171.2 * t), color: p.acento, grosor: 1.3pt, puntos: false),
+  lineas(AN, (v: AY, color: "primario", grosor: 1.4pt), (v: range(11).map(t => 4163.3 + 171.2 * t), color: "acento", grosor: 1.3pt, puntos: false),
     min: 4000, max: 6500, paso: 500, ancho: 10.5cm, alto: 4.4cm, xlab: [Año], ylab: [Asociados], cada: 2),
   fuente: [Elaboración propia a partir del padrón de la cooperativa.])
-#referencias((([Asociados activos], p.primario), ([Tendencia lineal], p.acento)), linea: true)
+#referencias((([Asociados activos], "primario"), ([Tendencia lineal], "acento")), linea: true)
 
 - *Pendiente.* Se estima que la cantidad de asociados aumenta en promedio unos 171 por año.
 - *Ordenada al origen.* La tendencia estimada para 2015 ($t = 0$) es de unos 4.163 asociados. Con esta codificación, $a$ siempre corresponde al primer período observado.
@@ -209,7 +209,7 @@ La recta de tendencia es $hat(T) = 4.163,3 + 171,2 t$, con $t = 0$ en 2015, y $r
 
 #tener[El pronóstico extrapola la tendencia fuera del período observado: supone que las condiciones que la generaron se mantienen. Es razonable a corto plazo y pierde confiabilidad a medida que el horizonte se aleja; un pronóstico para 2040 con esta recta no tendría sustento. Si la codificación cambiara (por ejemplo, $t = 1$ en 2015), cambiaría la ordenada al origen, pero no la pendiente ni los pronósticos.]
 
-#block(fill: p.primario, inset: (x: 12pt, y: 7pt), width: 100%, above: 14pt)[#text(fill: white, weight: "bold", size: 12pt)[PARTE B · SERIES DE PERÍODOS MENORES AL AÑO]]
+#parte[Series de períodos menores al año]
 
 #sec("3.4", [Aparece la estacionalidad], min: 10)
 
@@ -230,7 +230,7 @@ Cuando los datos son trimestrales, cuatrimestrales, mensuales o de cualquier per
   titulo: [Pasajeros que salieron de la terminal de ómnibus de una ciudad turística del Litoral, por trimestre (miles). Años 2022 a 2025], fuente: [Administración de la terminal (datos ficticios).], columnas: (2cm, 1.8cm, 1.8cm, 1.8cm, 1.8cm))
 
 #figura([Pasajeros que salieron de la terminal de ómnibus de una ciudad turística del Litoral, por trimestre (miles). Años 2022 a 2025],
-  lineas(QL, (v: QY, color: p.primario, grosor: 1.4pt),
+  lineas(QL, (v: QY, color: "primario", grosor: 1.4pt),
     min: 140, max: 270, paso: 20, ancho: 11cm, alto: 4.4cm, xlab: [Año y trimestre], ylab: [Miles de pasajeros]),
   fuente: [Administración de la terminal (datos ficticios).])
 
@@ -303,10 +303,10 @@ donde $"IE"_j$ es el índice estacional de la estación a la que pertenece el pe
 #ejemplo("Terminal de ómnibus")[Para el segundo trimestre de 2025: $y_(13)^d = 192,0 \/ 87,94 dot 100 approx 218,34$ miles de pasajeros. Para el primero: $y_(12)^d = 252,3 \/ 117,16 dot 100 approx 215,35$.
 
 #figura([Pasajeros que salieron de la terminal de ómnibus de una ciudad turística del Litoral, serie observada y desestacionalizada (miles). Años 2022 a 2025],
-  lineas(QL, (v: QY, color: rgb("#9fb7cf"), grosor: 1.2pt), (v: QYD, color: p.primario, grosor: 1.4pt),
+  lineas(QL, (v: QY, color: "primario-medio", grosor: 1.2pt), (v: QYD, color: "primario", grosor: 1.4pt),
     min: 140, max: 270, paso: 20, ancho: 11cm, alto: 4.4cm, xlab: [Año y trimestre], ylab: [Miles de pasajeros]),
   fuente: [Elaboración propia a partir de los datos de la administración de la terminal.])
-#referencias((([Serie observada], rgb("#9fb7cf")), ([Serie desestacionalizada], p.primario)), linea: true)
+#referencias((([Serie observada], "primario-medio"), ([Serie desestacionalizada], "primario")), linea: true)
 
 #lectura[Una vez eliminado el efecto de la estación, el segundo trimestre de 2025 (218,3 mil) supera al primero (215,4 mil): no fue un mal trimestre, sino un trimestre de temporada baja. La serie desestacionalizada muestra un crecimiento sostenido de los pasajeros.]]
 
@@ -322,7 +322,7 @@ donde $"IE"_j$ es el índice estacional de la estación a la que pertenece el pe
 La recta se calcula con las fórmulas (3-3) y (3-4), reemplazando $y_t$ por $y_t^d$. Para pronosticar, se prolonga la tendencia neta y se le devuelve el efecto de la estación multiplicando por el índice estacional correspondiente.
 
 #ejemplo("Terminal de ómnibus")[Con los 16 trimestres ($t = 0$ en 2022-T1): $overline(t) = 7,5$, $overline(Y^d) approx 203,09$, $sum_(t=0)^(n-1) t thin y_t^d approx 25.513,99$ y $sum_(t=0)^(n-1) t^2 = 1.240$.
-$ b = (25.513\,99 - 16 dot 7\,5 dot 203\,09) / (1.240 - 16 dot 7\,5^2) approx (1.142\,74) / (340) approx 3,361 #h(1cm) a = 203,09 - 3,361 dot 7,5 approx 177,89 $
+$ b = (25.513\,99 - 16 dot 7\,5 dot 203\,09) / (1.240 - 16 dot 7\,5^2) approx (1.142\,74) / (340) approx 3,361 wide a = 203,09 - 3,361 dot 7,5 approx 177,89 $
 La tendencia neta es $hat(T) = 177,89 + 3,361 t$, con $r^2 approx 0,97$.
 
 #tabla(([Trimestre], [$t$], [Tendencia neta $hat(T)_t$], [$"IE"_j$ (%)], [Pronóstico $hat(y)_t$]), ([2026-T1], [16], [231,66], [117,16], [271,4]),
@@ -334,10 +334,10 @@ La tendencia neta es $hat(T) = 177,89 + 3,361 t$, con $r^2 approx 0,97$.
 Por ejemplo, para el primer trimestre de 2026: $hat(T)_(16) = 177,89 + 3,361 dot 16 approx 231,66$ y $hat(y)_(16) = 231,66 dot 117,16 \/ 100 approx 271,4$ miles de pasajeros.
 
 #figura([Pasajeros que salieron de la terminal de ómnibus de una ciudad turística del Litoral (2022 a 2025) y pronóstico (2026), por trimestre (miles)],
-  lineas(QL + ("26-T1", "T2", "T3", "T4"), (v: QY + (none,) * 4, color: p.primario, grosor: 1.4pt), (v: (none,) * 15 + (205.7, 271.4, 206.7, 254.0, 213.5), color: p.acento, trazo: (paint: p.acento, thickness: 1.4pt, dash: "dashed")), (v: range(20).map(t => 177.89 + 3.361 * t), color: p.secundario, grosor: 0.9pt, puntos: false),
+  lineas(QL + ("26-T1", "T2", "T3", "T4"), (v: QY + (none,) * 4, color: "primario", grosor: 1.4pt), (v: (none,) * 15 + (205.7, 271.4, 206.7, 254.0, 213.5), color: "acento", trazo: (paint: "acento", thickness: 1.4pt, dash: "dashed")), (v: range(20).map(t => 177.89 + 3.361 * t), color: "secundario", grosor: 0.9pt, puntos: false),
     min: 140, max: 280, paso: 20, ancho: 11.5cm, alto: 4.4cm, xlab: [Año y trimestre], ylab: [Miles de pasajeros], cada: 2),
   fuente: [Elaboración propia a partir de los datos de la administración de la terminal.])
-#referencias((([Serie observada], p.primario), ([Pronóstico], p.acento), ([Tendencia neta], p.secundario)), linea: true)
+#referencias((([Serie observada], "primario"), ([Pronóstico], "acento"), ([Tendencia neta], "secundario")), linea: true)
 
 #lectura[Descontado el efecto estacional, se estima que los pasajeros aumentan en promedio unos 3.360 por trimestre. Si la tendencia y el patrón estacional se mantienen, en 2026 saldrían de la terminal unos 271 mil pasajeros en el primer trimestre y unos 207 mil en el segundo: los contratos y el personal deberían prever esa diferencia entre temporadas.]]
 
@@ -346,16 +346,11 @@ Por ejemplo, para el primer trimestre de 2026: $hat(T)_(16) = 177,89 + 3,361 dot
 #pagebreak(weak: true)
 #sec("3.8", [¿Qué incorporamos al tablero?], min: 20)
 
-#text(size: 9.5pt)[El tablero de esta unidad vuelve al de la semana de la Unidad 1 y le incorpora solo una serie de tiempo: las ventas trimestrales de la tienda online, con su pronóstico. La regresión y la asociación de la Unidad 2 no se incluyeron. En la versión interactiva del aula virtual, el botón «Sin estación» muestra la serie desestacionalizada y la tendencia neta: #link("https://servicios.unl.edu.ar/aulavirtual/fce/pluginfile.php/216981/mod_resource/content/1/Tablero_Grano_Litoral_U3.html")[#text(fill: p.recurso, weight: "bold")[ir al tablero →]]]
+El tablero de esta unidad vuelve al de la semana de la Unidad 1 y le incorpora solo una serie de tiempo: las ventas trimestrales de la tienda online, con su pronóstico. La regresión y la asociación de la Unidad 2 no se incluyeron. En la versión interactiva del aula virtual, el botón «Sin estación» muestra la serie desestacionalizada y la tendencia neta: #link("https://servicios.unl.edu.ar/aulavirtual/fce/pluginfile.php/216981/mod_resource/content/1/Tablero_Grano_Litoral_U3.html")[ir al tablero]
 
-#v(2pt)
 #tablero()
-#v(1pt)
 
-#text(size: 9.5pt, weight: "bold", fill: p.primario)[Para trabajar en clase, en grupos: analicen las decisiones que se tomaron.]
-#v(-2pt)
-#set enum(spacing: 5pt, indent: 0pt)
-#text(size: 9.3pt)[
+#ttl[Para trabajar en clase, en grupos: analicen las decisiones que se tomaron.]
 + La regresión y la asociación de la Unidad 2 no se incluyeron en este tablero. ¿Por qué un tablero no acumula todo lo que se analizó? ¿Con qué criterio elegirían qué mostrar?
 + El tablero describe una semana y la serie abarca casi cinco años. ¿Tiene sentido mostrarlas juntas? ¿Por qué la serie no cambia con los filtros de canal u hora?
 + La serie está en millones de pesos de septiembre de 2026. ¿Qué vería la dueña si estuviera en pesos corrientes?
@@ -364,7 +359,6 @@ Por ejemplo, para el primer trimestre de 2026: $hat(T)_(16) = 177,89 + 3,361 dot
 + El pronóstico se muestra con línea punteada y fondo de otro color. ¿Por qué importa esa diferencia? ¿Agregarían alguna advertencia?
 + ¿Hasta qué trimestre mostrarían el pronóstico? ¿Por qué no hasta 2030?
 + Si se abre el local de Ciudad Universitaria, ¿qué serie agregarían para seguir sus resultados y qué quitarían para que el tablero siga entrando en una pantalla?
-]
 
 #ideas-clave(
   [En una serie de tiempo el orden de los datos es información: se observa la misma variable período tras período.],

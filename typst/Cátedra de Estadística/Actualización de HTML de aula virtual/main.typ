@@ -27,7 +27,6 @@ Todos los paneles están juntos en un repositorio de GitHub. Esa es la ventaja c
   ],
 )
 
-#v(4pt)
 *Resultado:* el HTML nuevo o corregido queda igual al resto del aula, con el mismo diseño y los enlaces correctos, sin copiar estilos a mano.
 
 == Un repositorio para los paneles
@@ -69,10 +68,8 @@ Una carpeta por asignatura y, adentro, una carpeta por sección del aula:
   ([Push], [guardar el cambio en GitHub]),
 )
 
-#v(6pt)
 Es la misma regla que en typst.app: *pull antes de empezar, push al terminar*. Lo nuevo es el paso 3: pegar el panel en el aula.
 
-#v(4pt)
 #tener(titulo: [LOS PASOS 1, 2 Y 4 SE LOS PEDIMOS A CLAUDE], color: "primario")[
   En palabras, sin tocar el código ni GitHub: «hacé un pull», «cambiá el enlace del TP2 en la unidad 2 de LA»,
   «hacé commit y push». El paso 3 lo hacemos siempre nosotros, en el aula.
@@ -84,7 +81,6 @@ Antes de pedir cualquier cambio, traer los últimos cambios de GitHub.
 
 #tener(titulo: [SE LO PEDIMOS A CLAUDE], color: "primario")[«Hacé un pull del repositorio de los banners.»]
 
-#v(4pt)
 #tener(titulo: [SIN PULL], color: "acento")[
   Claude edita una versión vieja del panel y, al pegarla en el aula, borramos lo que otra persona ya había actualizado.
 ]
@@ -102,7 +98,6 @@ Describimos *qué* queremos, no el código. Claude busca el archivo, respeta el 
   ],
 )
 
-#v(4pt)
 Si falta algún dato (una dirección, el nombre de un material), Claude lo pregunta antes de inventarlo.
 
 == Paso 2 · Revisar lo que hizo Claude
@@ -113,7 +108,6 @@ Antes de pegar el panel en el aula, controlar que:
 - un panel nuevo se haya hecho copiando uno existente, así conserva el diseño y las marcas `ENLACE`;
 - si cambió un enlace, también se haya actualizado `ENLACES.md`.
 
-#v(4pt)
 #tener(titulo: [SI ALGO NO ESTÁ BIEN], color: "acento")[
   Se lo decimos a Claude en el mismo chat y lo corrige. No hace falta tocar el archivo a mano.
 ]
@@ -125,7 +119,6 @@ Antes de pegar el panel en el aula, controlar que:
 + Pasar al *modo código* (#boton[</>] o «HTML»), seleccionar todo el código, pegar encima y guardar.
 + Desactivar la edición y *probar los botones* que cambiaron.
 
-#v(4pt)
 #tener(titulo: [CUIDADOS], color: "acento")[
   - Nunca editar el panel en modo visual: el editor puede borrar el diseño.
   - Si algo se rompe, volver a pegar el archivo del repositorio: es la copia buena.
@@ -143,7 +136,6 @@ El *commit* guarda el cambio con una descripción; el *push* lo sube a GitHub pa
   ],
 )
 
-#v(4pt)
 #tener(titulo: [SIN PUSH], color: "acento")[
   El aula queda con un cambio que GitHub no tiene. El próximo que copie el archivo desde el repositorio lo borra.
 ]
@@ -157,7 +149,6 @@ El *commit* guarda el cambio con una descripción; el *push* lo sube a GitHub pa
   ([Push], [«hacé commit y push»]),
 )
 
-#v(6pt)
 #tener(titulo: [SI CAMBIA UN ENLACE], color: "primario")[
   Además del panel, se actualiza `ENLACES.md`. Para saber de dónde sacar la dirección de cada material,
   ver el _Protocolo de edición del aula virtual_.

@@ -19,11 +19,12 @@
 #actividad(titulo: [Capacitación y ventas en una aseguradora], ra: (1, 2, 3, 4), ia: "rojo")
 #contexto[Una compañía de seguros con sede en Santa Fe toma una prueba de capacitación a sus productores asesores antes de que empiecen a vender. La gerencia comercial quiere saber si la calificación de la prueba sirve para anticipar las ventas. Para eso, eligió al azar a 10 productores que ingresaron en 2025 y registró la calificación de la prueba (en puntos, de 0 a 5) y la cantidad de pólizas que vendió cada uno en su primer año de trabajo. Con esos datos obtuvo:
 
-#block(breakable: false, align(center, table(columns: 2, stroke: none, inset: (x: 10pt, y: 3pt), align: (left, left),
-  [Promedio de las calificaciones: 3,4 puntos], [$sum_(i=1)^n x_i^2 = 122,62$],
-  [Promedio de pólizas vendidas: 137,1 pólizas], [$sum_(i=1)^n y_i^2 = 201.121$],
-  [$n = 10$], [$sum_(i=1)^n x_i y_i = 4.954$])))
-#align(right, fuente[Gerencia comercial de la compañía (datos ficticios).])]
+#tabla(none,
+  ([Promedio de las calificaciones: 3,4 puntos], [$sum_(i=1)^n x_i^2 = 122,62$]),
+  ([Promedio de pólizas vendidas: 137,1 pólizas], [$sum_(i=1)^n y_i^2 = 201.121$]),
+  ([$n = 10$], [$sum_(i=1)^n x_i y_i = 4.954$]),
+  alinear: (left, left), filetes: false, cebra: false, tam: 10.5pt)
+#fuente[Gerencia comercial de la compañía (datos ficticios).]]
 
 + Definir la unidad experimental y las variables $X$ e $Y$, con sus unidades de medida.
 + Estimar, con las sumas dadas, la recta de regresión de mínimos cuadrados para estimar las pólizas vendidas a partir de la calificación.

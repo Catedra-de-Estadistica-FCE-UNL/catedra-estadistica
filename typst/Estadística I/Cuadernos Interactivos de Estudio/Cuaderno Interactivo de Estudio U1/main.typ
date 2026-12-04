@@ -1,6 +1,5 @@
 #import "@local/plantilla-typst-catedra-estadistica:0.2.0": *
 #show: cuaderno.with(asignatura: "ei", unidad: 1, titulo: [Estadística descriptiva: mirar los datos para analizar la economía], formulas-con-unidad: true)
-#let p = colores("ei")
 
 La economía se mide todo el tiempo: precios, salarios, ventas, empleo, exportaciones, tasas de interés. Pero un millón de registros, por sí solos, no dicen nada. En esta unidad van a aprender a ordenarlos, resumirlos y mostrarlos para convertirlos en información, y a demostrar por qué funcionan las medidas que usamos para resumirlos. Es el primer paso del pensamiento estadístico: entender la variabilidad antes de modelizarla.
 
@@ -250,7 +249,7 @@ En lo que sigue, $x_1, dots, x_n$ son los datos observados y $x_((1)) <= x_((2))
 #formula([Posición de la mediana], $Pos Me = (n + 1) / 2$)
 
 #ejemplo("Cámara empresaria")[Facturación anual (en millones de \$) de las nueve pymes metalúrgicas asociadas a una cámara en 2025, ya ordenadas:
-#align(center)[120 #h(8pt) 135 #h(8pt) 150 #h(8pt) 160 #h(8pt) 170 #h(8pt) 185 #h(8pt) 210 #h(8pt) 690 #h(8pt) 1.450]
+#lote(120, 135, 150, 160, 170, 185, 210, 690, 1450)
 La media es $overline(x) = 3.270 \/ 9 approx 363,3$ millones. La posición de la mediana es $(9 + 1) \/ 2 = 5$, de modo que $Me = x_((5)) = 170$ millones.
 
 #lectura[Siete de las nueve pymes facturan menos que el promedio: las dos más grandes lo empujan hacia arriba. Para describir a la pyme típica, la mediana (170 millones) es más adecuada; la media sirve, en cambio, para reconstruir el total ($9 dot 363,3 approx 3.270$ millones).]]
@@ -316,7 +315,7 @@ y $overline(x) approx 249.900 \/ 150 = 1.666$ miles de pesos. Para la mediana, $
 Si la posición $p$ no es entera, se interpola linealmente entre los estadísticos de orden vecinos: con $p = k + r$, $k$ entero y $0 < r < 1$, $P_i = x_((k)) + r dot (x_((k+1)) - x_((k)))$.
 
 #ejemplo("Consultora de precios")[Variación mensual de precios (%) de los 19 rubros de una canasta relevada por una consultora en septiembre de 2026, ya ordenadas:
-#align(center)[0,8 · 1,1 · 1,3 · 1,5 · 1,6 · 1,8 · 1,9 · 2,0 · 2,1 · 2,2 · 2,3 · 2,5 · 2,6 · 2,8 · 3,0 · 3,3 · 3,6 · 6,4 · 9,8]
+#lote(0.8, 1.1, 1.3, 1.5, 1.6, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.5, 2.6, 2.8, 3.0, 3.3, 3.6, 6.4, 9.8, dec: 1)
 
 Como $n + 1 = 20$:
 - $Pos Q_1 = 20 dot 25 \/ 100 = 5$, entonces $Q_1 = x_((5)) = 1,6$ %. Aproximadamente el 25 % de los rubros aumentó 1,6 % o menos.
@@ -349,7 +348,8 @@ Como $n + 1 = 20$:
   ), cierre: [Como $s^2 >= 0$, de aquí resulta una desigualdad útil: la media de los cuadrados nunca es menor que el cuadrado de la media.])
 
 #ejemplo("Mesa de análisis financiero")[Rendimientos mensuales (%) de un bono y de una acción entre octubre de 2025 y septiembre de 2026:
-#align(center)[Bono: 1,8 · 2,1 · 1,9 · 2,4 · 2,0 · 2,2 · 1,7 · 2,3 · 2,0 · 2,1 · 1,9 · 1,6 \ Acción: 5,2 · −3,1 · 4,0 · 6,5 · −2,4 · 3,3 · −4,0 · 7,1 · 1,2 · −1,5 · 4,6 · 3,1]
+#lote(1.8, 2.1, 1.9, 2.4, 2.0, 2.2, 1.7, 2.3, 2.0, 2.1, 1.9, 1.6, dec: 1, rotulo: [Bono])
+#lote(5.2, -3.1, 4.0, 6.5, -2.4, 3.3, -4.0, 7.1, 1.2, -1.5, 4.6, 3.1, dec: 1, rotulo: [Acción])
 En ambos casos $sum x_i = 24$ y $overline(x) = 2$ %. Con la fórmula de trabajo: para el bono, $sum x_i^2 = 48,62$ y $s^2 = 48,62 \/ 12 - 2^2 approx 0,0517$; para la acción, $sum x_i^2 = 212,42$ y $s^2 = 212,42 \/ 12 - 4 approx 13,70$.
 #tabla(([Activo], [Rendimiento medio], [Rango], [Varianza], [Desviación estándar], [Coeficiente de variación]), ([Bono], [2,0], [0,8], [0,05], [0,23], [11,4 %]), ([Acción], [2,0], [11,1], [13,70], [3,70], [185,1 %]),
   titulo: [Medidas de resumen de los rendimientos mensuales (%) de un bono y una acción. Octubre de 2025 a septiembre de 2026], fuente: [Mesa de análisis (datos ficticios).], columnas: (2cm, 2cm, 1.8cm, 1.8cm, 2.4cm, 2.4cm))
@@ -408,7 +408,7 @@ La *curtosis* mide cuánto pesan las colas de la distribución (los valores alej
 
 #figura([Distribución de la variación mensual de precios de los rubros de una canasta relevada por una consultora. Septiembre de 2026],
   caja-bigotes(0.8, 1.6, 2.2, 3.0, 3.6, atipicos: (6.4,), extremos: (9.8,), desde: 0, hasta: 10, paso: 1,
-    color-mediana: p.acento, xlab: [Variación mensual de precios (%)]),
+    color-mediana: "acento", xlab: [Variación mensual de precios (%)]),
   fuente: [Relevamiento de la consultora (datos ficticios).], obs: [○ valor alejado · ● valor muy alejado.])
 
 #lectura[La mitad central de los rubros aumentó entre 1,6 % y 3,0 %. La distribución es fuertemente asimétrica a la derecha ($g_1 > 0$, media mayor que la mediana) y leptocúrtica ($g_2 > 0$): dos rubros con aumentos muy por encima del resto concentran la cola. Antes de concluir, hay que volver a la fuente: si los aumentos son reales (por ejemplo, una actualización de tarifas), indican un cambio de precios relativos que el promedio por sí solo no muestra.]]

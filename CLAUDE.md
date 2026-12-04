@@ -38,3 +38,8 @@ parametrizar el documento. Nunca modificar el paquete salvo que Jonatan lo pida 
 
 `typst compile "typst/<ruta>/main.typ"` — el paquete se resuelve por el enlace
 `%APPDATA%\typst\packages\local\plantilla-typst-catedra-estadistica\0.1.0` → `../plantilla-typst-catedra-estadistica`. Fuente requerida: Source Sans Pro (incluida en typst.app; en local hay que instalarla).
+
+## Actualizar los PDF del Drive
+
+`bash scripts/actualizar-drive.sh` compila todos los documentos y sobrescribe sus PDF en la carpeta sincronizada del Drive
+(conserva los enlaces); `--prueba` solo compila. Si se suma un documento al Drive, agregarlo a la lista del script.

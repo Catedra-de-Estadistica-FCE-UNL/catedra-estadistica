@@ -5,29 +5,26 @@
   detalle: [Modalidad de cursado y dinámica de trabajo])
 #let p = colores("ei")
 
-// Réplica de la portada de cada unidad en el aula virtual (diseño de Genially)
-#let naranja = rgb("#e8894e")
-#let serif = ("Georgia", "Libertinus Serif")
-#let boton(n, txt) = box(width: 100%, height: 1.45cm, fill: white.transparentize(90%), stroke: 0.6pt + white.transparentize(65%), radius: 4pt, inset: (x: 10pt),
+// Réplica de la portada de cada unidad en el aula virtual (diseño del banner HTML del aula)
+#let naranja = rgb("#d06a2c")
+#let boton(n, txt) = box(width: 100%, height: 1.45cm, fill: white.transparentize(92%), stroke: 0.6pt + white.transparentize(72%), radius: 5pt, inset: (x: 10pt),
   align(horizon, grid(columns: (1cm, 1fr, 0.6cm), align: (left + horizon, left + horizon, right + horizon),
-    circle(radius: 0.4cm, fill: naranja, align(center + horizon, text(font: serif, fill: white, weight: "bold", size: 11pt)[#n])),
-    text(font: serif, fill: white, weight: "bold", size: 10pt, txt),
-    text(fill: white.transparentize(30%), size: 12pt)[→])))
-#let portada-unidad = block(breakable: false, width: 100%, radius: 4pt, inset: 16pt, above: 10pt, below: 6pt,
-  fill: gradient.linear(rgb("#3d5f4b"), rgb("#253d30"), angle: 25deg))[
-  #text(fill: rgb("#a9cfe0"), size: 8pt, tracking: 0.3em)[UNIDAD I]
+    circle(radius: 0.4cm, fill: naranja, align(center + horizon, text(fill: white, weight: "bold", size: 11pt)[#n])),
+    text(fill: white, weight: "bold", size: 10pt, txt),
+    text(fill: rgb("#f5bb93"), weight: "bold", size: 12pt)[↗])))
+#let portada-unidad = ventana(url: "servicios.unl.edu.ar/aulavirtual/fce", block(breakable: false, width: 100%, inset: 16pt, above: 0pt,
+  fill: gradient.linear(rgb("#3a5a48"), rgb("#2f4a3b"), rgb("#243a2d"), angle: 25deg))[
+  #text(fill: rgb("#c9d6cc"), size: 8pt, tracking: 0.3em)[UNIDAD I]
   #v(-4pt)
-  #text(font: serif, fill: white, weight: "bold", size: 24pt)[Estadística descriptiva]
+  #text(fill: white, weight: "bold", size: 24pt)[Estadística descriptiva]
   #v(-6pt)
-  #line(length: 1.5cm, stroke: 2.5pt + naranja)
-  #v(-2pt)
-  #box(fill: naranja, radius: 0.5cm, inset: (x: 11pt, y: 7pt), text(font: serif, fill: white, weight: "bold", size: 9pt)[Tocar para acceder ↓])
+  #line(length: 1.5cm, stroke: 2.5pt + rgb("#e8894e"))
   #v(8pt)
   #grid(columns: (1fr, 1fr), row-gutter: 8pt, column-gutter: 12pt,
     boton("1", "Actividad Introductoria"), boton("4", "Trabajo Práctico"),
     boton("2", "Cuaderno Interactivo de Estudio"), boton("5", "Resoluciones TP"),
     boton("3", "Guion de clase"), boton("6", "Autoevaluación"))
-]
+])
 
 La asignatura se desarrolla con una modalidad teórico-práctica centrada en la interacción pedagógica: el encuentro entre docentes y estudiantes en el que los conocimientos se construyen a partir del diálogo, la discusión de ideas y el intercambio de argumentos. En cada clase, el equipo docente retoma las dudas registradas, plantea preguntas que desafían, hace visibles los razonamientos y los errores, y guía la construcción colectiva de argumentos. La asignatura se asume con formalidad matemática: las principales propiedades se demuestran en clase, y cada paso se justifica con una definición, un axioma o una propiedad ya demostrada. El propósito es que aprendan a razonar estadísticamente con datos y a argumentar con rigor para analizar fenómenos económicos y fundamentar decisiones; por eso, la participación activa en cada encuentro es fundamental.
 

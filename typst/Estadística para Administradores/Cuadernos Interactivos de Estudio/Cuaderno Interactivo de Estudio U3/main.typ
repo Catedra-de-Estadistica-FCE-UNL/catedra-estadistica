@@ -75,17 +75,17 @@
         #let L = 0.45cm
         #let n = 22
         #let X(i) = L + (W - L) * (i + 0.5) / n
-        #let Y(v) = H - 0.35cm - (H - 0.45cm) * v / 18
+        #let Y(val) = H - 0.35cm - (H - 0.45cm) * val / 18
         #block(width: W, height: H, below: 2pt)[
           #place(top + left, dx: X(18) - (W - L) / n / 2, dy: Y(18), box(width: (W - L) / n * 4, height: Y(0) - Y(18), fill: rgb("#fff5f4")))
-          #for v in (0, 6, 12, 18) {
-            place(top + left, dx: L, dy: Y(v), line(length: W - L, stroke: 0.4pt + rgb("#eef1f4")))
-            place(top + left, dx: 0pt, dy: Y(v) - 3pt, box(width: L - 2pt, align(right, text(size: 5.4pt, fill: TMUTE, str(v)))))
+          #for val in (0, 6, 12, 18) {
+            place(top + left, dx: L, dy: Y(val), line(length: W - L, stroke: 0.4pt + rgb("#eef1f4")))
+            place(top + left, dx: 0pt, dy: Y(val) - 3pt, box(width: L - 2pt, align(right, text(size: 5.4pt, fill: TMUTE, str(val)))))
           }
           #for (i, l) in ("22-T2", "23-T1", "T4", "T3", "T2", "26-T1", "26-T4", "T3").enumerate() { place(top + left, dx: X(i * 3) - 0.4cm, dy: H - 0.3cm, box(width: 0.8cm, align(center, text(size: 5pt, fill: TMUTE, l)))) }
           #for i in range(17) { place(top + left, line(start: (X(i), Y(QY.at(i))), end: (X(i + 1), Y(QY.at(i + 1))), stroke: 1.1pt + TB)) }
           #for i in range(4) { place(top + left, line(start: (X(17 + i), Y(FC.at(i))), end: (X(18 + i), Y(FC.at(i + 1))), stroke: (paint: p.acento, thickness: 1.1pt, dash: "dashed"))) }
-          #for (i, v) in QY.enumerate() { place(top + left, dx: X(i) - 1.2pt, dy: Y(v) - 1.2pt, circle(radius: 1.2pt, fill: TB)) }
+          #for (i, val) in QY.enumerate() { place(top + left, dx: X(i) - 1.2pt, dy: Y(val) - 1.2pt, circle(radius: 1.2pt, fill: TB)) }
           #for i in range(1, 5) { place(top + left, dx: X(17 + i) - 1.4pt, dy: Y(FC.at(i)) - 1.4pt, circle(radius: 1.4pt, fill: p.acento)) }
           #place(top + left, dx: X(18), dy: Y(1.5), text(size: 5pt, fill: p.acento)[pronóstico])
         ]
@@ -188,7 +188,7 @@ Con $t = 0, 1, dots, n - 1$, el promedio de los códigos es $overline(t) = (n - 
 #ejemplo("Cooperativa de agua potable")[La cooperativa registró la cantidad de asociados activos al 31 de diciembre de cada año.
 
 #tabla(([Año], ..AN.map(a => a.slice(2))), ([$t$], ..range(11).map(str)),
-    ([Asociados], ..AY.map(v => { let s = str(v); s.slice(0, 1) + "." + s.slice(1) })),
+    ([Asociados], ..AY.map(x => num(x, desde: 4))),
   titulo: [Asociados activos de una cooperativa de agua potable de la provincia de Santa Fe al 31 de diciembre de cada año. Años 2015 a 2025], fuente: [Padrón de la cooperativa (datos ficticios).], obs: [Años indicados con sus dos últimas cifras.], columnas: (1.9cm,) + (1.1cm,) * 11)
 
 Con $n = 11$: $sum_(t=0)^(n-1) t = 55$, $overline(t) = 5$, $sum_(t=0)^(n-1) y_t = 55.212$, $overline(Y) approx 5.019,27$, $sum_(t=0)^(n-1) t thin y_t = 294.892$ y $sum_(t=0)^(n-1) t^2 = 385$.

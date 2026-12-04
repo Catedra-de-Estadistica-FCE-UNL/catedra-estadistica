@@ -72,15 +72,15 @@
         #let H = 3.1cm
         #let L = 1.05cm
         #let B = 0.55cm
-        #let X(v) = L + (W - L - 4pt) * (v - 0.5) / 7
-        #let Y(v) = (H - B) * (1 - v / 40)
+        #let X(val) = L + (W - L - 4pt) * (val - 0.5) / 7
+        #let Y(val) = (H - B) * (1 - val / 40)
         #v(4pt)
         #block(width: W, height: H, below: 3pt)[
-          #for v in (0, 10, 20, 30, 40) {
-            place(top + left, dx: L, dy: Y(v), line(length: W - L - 4pt, stroke: 0.4pt + rgb("#eef1f4")))
-            place(top + left, dx: 0pt, dy: Y(v) - 3pt, box(width: L - 3pt, align(right, text(size: 5.4pt, fill: TMUTE, if v == 0 [0] else [#v mil]))))
+          #for val in (0, 10, 20, 30, 40) {
+            place(top + left, dx: L, dy: Y(val), line(length: W - L - 4pt, stroke: 0.4pt + rgb("#eef1f4")))
+            place(top + left, dx: 0pt, dy: Y(val) - 3pt, box(width: L - 3pt, align(right, text(size: 5.4pt, fill: TMUTE, if val == 0 [0] else [#val mil]))))
           }
-          #for v in range(1, 8) { place(top + left, dx: X(v) - 4pt, dy: H - B + 2pt, box(width: 8pt, align(center, text(size: 5.4pt, fill: TMUTE, str(v))))) }
+          #for val in range(1, 8) { place(top + left, dx: X(val) - 4pt, dy: H - B + 2pt, box(width: 8pt, align(center, text(size: 5.4pt, fill: TMUTE, str(val))))) }
           #place(top + left, dx: L, dy: H - B, line(length: W - L - 4pt, stroke: 0.5pt + TLINE))
           #place(top + left, dx: L, line(start: (0pt, 0pt), end: (0pt, H - B), stroke: 0.5pt + TLINE))
           #place(top + left, dx: L, dy: H - 8pt, box(width: W - L, align(center, text(size: 5.8pt)[X: productos en la compra])))

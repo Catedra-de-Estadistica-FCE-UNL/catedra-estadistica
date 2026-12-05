@@ -10,13 +10,13 @@ Estos acuerdos valen para todas las asignaturas de la cátedra. Su objetivo es q
 = Ausencias, suspensión de clases y paros docentes
 
 - *Inasistencia del docente.* 
-- se procede según la reglamentación de la Oficina de Personal
-- se informa al Titular, para que tome conocimiento.
-- se modifica el cronograma de la clase y se comunica en el grupo de Telegram de la comisión.
+  - se procede según la reglamentación de la Oficina de Personal;
+  - se informa al Titular, para que tome conocimiento;
+  - se modifica el cronograma de la clase y se comunica en el grupo de Telegram de la comisión.
 - *Suspensión de una clase por otra actividad.* 
   - se notifica al Titular, para que tome conocimiento;
   - se notifica a Bedelía, para que pueda disponer del aula para otros usos;
-  - se modifica el cronograma de la clase y se comunica en el grupo de Telegram de la comisión.a los estudiantes.
+  - se modifica el cronograma de la clase y se comunica en el grupo de Telegram de la comisión.
 - *Paro docente.* se modifica, de adherirse, el cronograma de la clase y se comunica en el grupo de Telegram de la comisión a los estudiantes la decisión.
 
 = Organización del equipo

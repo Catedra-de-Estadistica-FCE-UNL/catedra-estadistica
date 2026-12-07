@@ -12,6 +12,7 @@ Estos acuerdos valen para todas las asignaturas de la cátedra. Su objetivo es q
 - *Inasistencia del docente.* 
   - se procede según la reglamentación de la Oficina de Personal;
   - se informa al Titular, para que tome conocimiento;
+  - se notifica a Bedelía, para que pueda disponer del aula para otros usos;
   - se modifica el cronograma de la clase y se comunica en el grupo de Telegram de la comisión.
 - *Suspensión de una clase por otra actividad.* 
   - se notifica al Titular, para que tome conocimiento;
@@ -23,13 +24,13 @@ Estos acuerdos valen para todas las asignaturas de la cátedra. Su objetivo es q
 
 - Todos los docentes deben conocer las reglamentaciones de la institución y los documentos compartidos en el Drive de la cátedra, y estar al tanto de los mensajes de los canales de comunicación (correo electrónico y Telegram), revisándolos al menos una vez al día.
 - Es fundamental cumplir con las tareas asignadas en tiempo y forma: cualquier demora o incumplimiento puede sobrecargar a otros integrantes del equipo.
-- Todo material didáctico elaborado para las clases de una comisión que complemente los guiones de clase debe compartirse con el resto del equipo, para evaluar su uso general.
+- Todo nuevo material didáctico elaborado para las clases de una comisión debe compartirse con el resto del equipo, para evaluar su uso general.
 - La cátedra trabaja con las aulas virtuales en Moodle, el Drive de la cátedra y Typst, por lo que es importante familiarizarse con estas herramientas.
 - Cualquier situación planteada a un docente que tenga implicancias más allá del cursado de su comisión debe remitirse al Titular.
 
 = Atención a estudiantes
 
-- La cátedra no atiende consultas conceptuales fuera de las clases, para garantizar que todos los estudiantes tengan el mismo acceso al conocimiento.
+- La cátedra no atiende consultas conceptuales fuera de los espacios previstos ( clases, clases de consulta, chatbot/foro), para garantizar que todos los estudiantes tengan el mismo acceso al conocimiento.
 
 = En relación con las clases
 

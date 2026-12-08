@@ -91,8 +91,7 @@
   $T_(n-1) = (overline(X) - mu_0)/(s_(n-1) \/ sqrt(n))$)
 #formula([Proporción muestral], caso: [siendo $X tilde "Bin"(n, p)$],
   $overline(P) = X/n quad quad E(overline(P)) = p quad quad V(overline(P)) = (p dot (1-p))/n$)
-#formula([Factor de corrección por población finita], caso: [despreciable para $n\/N <= 0,05$],
-  $"fpc" = (N - n)/(N - 1)$)
+
 
 = Intervalos de confianza
 

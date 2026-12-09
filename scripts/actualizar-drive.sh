@@ -29,6 +29,7 @@ $CAT/Protocolo Instancias de Evaluación|$GEN/Protocolo Instancias de Evaluació
 $CAT/Protocolo Instancias de Evaluación Estudiantes|$GEN/Protocolo Instancias de Evaluación Estudiantes.pdf|
 $CAT/Uso de Typst|$GEN/Uso de Typst.pdf|
 $CAT/Actualización de HTML de aula virtual|$GEN/Actualización de HTML de aula virtual.pdf|
+$CAT/Acuerdos generales de cátedra|$GEN/Acuerdos generales de cátedra.pdf|
 $EA/Consigna AATD1|$LA/Consigna AATD1.pdf|
 $EA/Modalidad de Cursado|$LA/Modalidad de cursado.pdf|
 $EA/Programa modificado|$LA/Programa modificado.pdf|

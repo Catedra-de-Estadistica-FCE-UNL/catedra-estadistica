@@ -142,7 +142,9 @@ Una *tabla de distribución de frecuencias* muestra los valores o categorías de
 #subsec[Datos agrupados en intervalos de clase]
 Cuando una variable cuantitativa toma muchos valores distintos, los valores se agrupan en *intervalos de clase* $\[L_i ; L_(i+1))$, que incluyen el límite inferior y excluyen el superior. La *amplitud* es $A_i = L_(i+1) - L_i$ y la *marca de clase* es el punto medio $m_i = (L_i + L_(i+1)) \/ 2$. Si todos los intervalos tienen la misma amplitud, las clases son *homogéneas*. Cuando no hay un criterio previo (por ejemplo, tramos fijados por una norma tributaria), una regla empírica para la cantidad de intervalos es la *regla de Sturges*:
 
-#formula([Regla de Sturges], $K = 1 + 3,322 dot log_(10) n$)
+#formula([Regla de Sturges], $K = [1 + 3,322 dot log_(10) n]$ )
+
+donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. Los corchetes simbolizan la parte entera, y la amplitud se elige de modo que los límites sean valores accesibles de leer.
 
 #ejemplo("Observatorio de empleo")[Se registró el salario bruto (en miles de \$) de 150 asalariados registrados de una rama de actividad de la provincia en septiembre de 2026. El menor salario fue de 612 y el mayor, de 2.985. Con la regla de Sturges, $K = 1 + 3,322 dot log_(10) 150 approx 8,2$, es decir, 8 intervalos. Como los datos van de 612 a 2.985, se toman intervalos de amplitud 300 desde 600 hasta 3.000: $(3.000 - 600) \/ 8 = 300$.
 #tabla(([Salario bruto (miles de \$)], [Cantidad de asalariados], [% de asalariados], [Cantidad de asalariados con menor salario]), ([\[600 ; 900)], [9], [6,0], [0]), ([\[900 ; 1.200)], [21], [14,0], [9]), ([\[1.200 ; 1.500)], [34], [22,7], [30]), ([\[1.500 ; 1.800)], [31], [20,7], [64]),

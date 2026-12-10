@@ -142,9 +142,9 @@ Cuando una variable cuantitativa toma muchos valores distintos (edades, montos, 
 
 Si no hay un criterio previo (por ejemplo, franjas de edad fijadas por una norma), una regla empírica para decidir cuántos intervalos usar es la *regla de Sturges*:
 
-#formula([Regla de Sturges], $K = 1 + 3,322 dot log_(10) n$)
+#formula([Regla de Sturges], $K = [1 + 3,322 dot log_(10) n]$ )
 
-donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. El resultado se redondea, y la amplitud se elige de modo que los límites sean valores cómodos de leer.
+donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. Los corchetes simbolizan la parte entera, y la amplitud se elige de modo que los límites sean valores accesibles de leer.
 
 #ejemplo("Mutual")[Se registró la edad de los 120 asociados activos de una mutual de la ciudad de Santa Fe al 30 de septiembre de 2026. La menor edad es 30 años y la mayor, 77. Con la regla de Sturges, $K = 1 + 3,322 dot log_(10) 120 = 1 + 3,322 dot 2,079 approx 7,9$, es decir, 8 intervalos. Como los datos van de 30 a 77 años, se toman intervalos de amplitud 6, desde 30 hasta 78: $(78 - 30) \/ 8 = 6$.
 #tabla(([Edad (en años cumplidos)], [Cantidad de asociados], [% de asociados], [Cantidad de asociados de menor edad]), ([\[30 ; 36)], [6], [5,0], [0]), ([\[36 ; 42)], [11], [9,2], [6]), ([\[42 ; 48)], [18], [15,0], [17]), ([\[48 ; 54)], [24], [20,0], [35]),

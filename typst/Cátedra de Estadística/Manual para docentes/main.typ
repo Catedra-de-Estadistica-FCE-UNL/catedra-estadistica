@@ -20,7 +20,6 @@ feriados y las evaluaciones de un *cronograma en Google Sheets*, que el equipo d
   ([leer las consultas anónimas de los estudiantes], [`/consultas`], [@consultas]),
   ([suspender una clase, recuperarla o quitar la suspensión], [`/suspender`, `/suspensiones`], [@suspender]),
   ([mostrar u ocultar la resolución de un TP], [`/publicar`, `/ocultar`], [@publicar]),
-  ([mandar un aviso a los estudiantes], [`/aviso`, `/programados`, `/historial`], [@avisos]),
   ([revisar qué está publicado y si el cronograma tiene errores], [`/estado`], [@estado]),
   ([agregar una clase extra, un tema propio o un horario], [la planilla del cronograma], [@cronograma]),
 )
@@ -412,21 +411,6 @@ estudiantes no los ven en `/material` hasta que un docente los publica o hasta s
   recordatorios activados. Publicarlo antes con `/publicar` lo adelanta.
 - `/ocultar` hace lo contrario. Un material ocultado a mano ya no se publica solo en su fecha.
 - `/estado` muestra qué se ve (🟢), qué se publica solo más adelante (⏰) y qué está oculto (⚪).
-
-== Avisos a los estudiantes: `/aviso` <avisos>
-
-#tener(titulo: [Hoy están desactivados], color: "acento")[
-  Por ahora `/aviso`, `/programados` y `/historial` no aparecen en el menú. Los avisos que manda el bot al suspender una
-  clase y al publicar un material sí funcionan. Esta sección describe cómo se usan cuando se activen.
-]
-
-Se elige la asignatura y la comisión (o todas; entre paréntesis, cuántos lo van a recibir) y se escribe el mensaje. El bot
-muestra cómo queda, firmado con el nombre del docente, y se elige #boton[✅ Mandar ahora a …] o #boton[⏰ Programar]
-(hoy a las 18, mañana a las 8 o a las 18, u otro día y hora que se escribe, como *25/3 18:30*). Lo manda el bot de la
-asignatura a quienes activaron `/recordatorios` y, si es para una comisión, solo a quienes eligieron esa comisión.
-
-- `/programados`: los avisos programados que todavía no salieron, con un botón para cancelar cada uno.
-- `/historial`: los últimos avisos enviados: quién, a quiénes, cuándo y a cuántos estudiantes les llegó.
 
 = El cronograma en Google Sheets <cronograma>
 

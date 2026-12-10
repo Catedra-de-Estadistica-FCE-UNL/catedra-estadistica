@@ -31,10 +31,10 @@ Preparación del aula física y virtual.
 - Clase de consulta de exámenes (si corresponde).
 
 == Asistencia e ingreso
-- Tomar asistencia en el aula virtual: borrar del grupo correspondiente a los ausentes y matricular manualmente a quienes falten y consten en actas (o en la planilla de cursado).
+- Tomar asistencia en el aula virtual: matricular manualmente a quienes falten y consten en actas o en la planilla de cursado.
 - Los estudiantes muestran su DNI. Se ubican intercalando libres y regulares, al lado y detrás, y según el tema asignado, si corresponde.
 - Los estudiantes deben dejar sus pertenencias al frente; solo pueden conservar hojas borrador.
-- Remarcar que cualquier incumplimiento del protocolo implica la finalización inmediata del examen. Del incumplimiento se deja constancia por escrito, con la firma del docente y del estudiante.
+- Remarcar que cualquier incumplimiento del protocolo implica la finalización inmediata del examen. Del incumplimiento se deja constancia por escrito, con la firma del docente y del estudiante, avisando inmediatamente al titular.
 
 #encargados
 - Cuando todos los estudiantes están en condiciones de comenzar el examen, se hacen visibles las tareas.
@@ -42,7 +42,7 @@ Preparación del aula física y virtual.
 = Durante el examen
 
 #encargados
-- Cotejar la cantidad de estudiantes con los grupos matriculados.
+- Cotejar la cantidad de estudiantes presentes en el aula con los que figuran en la tarea de entrega.
 
 #general
 - Circular por el aula y supervisar el desarrollo del examen.
@@ -50,8 +50,11 @@ Preparación del aula física y virtual.
 = Finalización del examen
 
 #encargados
-- Cuando finaliza el tiempo, se hacen visibles las pestañas ocultas, se oculta la tarea para la corrección y se descargan las entregas, que luego se suben a la carpeta correspondiente; además, se cargan los temarios en el repositorio. De esto se ocupa el encargado designado de la materia.
-- En exámenes finales, los responsables de cada carrera envían un correo a Bedelía informando la clase de consulta y la fecha de entrega de notas (el formato está en la pestaña correspondiente).
+- Cuando finaliza el tiempo, hacer visibles las pestañas ocultas y ocultar la tarea para la corrección.
+- Descargar las entregas y subirlas a la carpeta correspondiente.
+- Cargar los temarios en el repositorio.
+- Publicar en el aula virtual la fecha de entrega de notas y la clase de consulta de exámenes (si corresponde).
+- En exámenes finales, enviar un correo a Bedelía informando la clase de consulta y la fecha de entrega de notas (el formato está en la pestaña correspondiente).
 
 = Control de conexiones (registro de IP)
 

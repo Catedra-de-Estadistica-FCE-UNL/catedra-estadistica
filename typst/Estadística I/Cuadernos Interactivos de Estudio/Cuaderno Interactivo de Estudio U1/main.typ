@@ -4,19 +4,22 @@
 La economía se mide todo el tiempo: precios, salarios, ventas, empleo, exportaciones, tasas de interés. Pero un millón de registros, por sí solos, no dicen nada. En esta unidad van a aprender a ordenarlos, resumirlos y mostrarlos para convertirlos en información, y a demostrar por qué funcionan las medidas que usamos para resumirlos. Es el primer paso del pensamiento estadístico: entender la variabilidad antes de modelizarla.
 
 #resultados(
-  [Formular preguntas económicas que se responden con datos; definir variables en tiempo y espacio, escalas de medición, poblaciones estadísticas y muestras, a partir de fuentes primarias y secundarias.],
-  [Presentar datos económicos en tablas y gráficos elaborados con software, y justificar la elección según la escala y propiedades.],
+  [Formular preguntas económicas que puedan responderse con datos; definir variables estadísticas a partir de fuentes primarias y secundarias, identificar su escala de medición y distinguir población estadística y muestra.],
+  [Presentar datos económicos en tablas y gráficos elaborados con software, con título, encabezados contextualizados, rótulos y fuente.],
   [Calcular e interpretar medidas de tendencia central, posición, dispersión y forma, demostrar sus propiedades y analizar la asociación entre atributos.],
   [Comunicar resultados en informes técnicos con argumentación lógica, uso crítico de la IA y del software, valorando la potencia y las limitaciones del método estadístico.],
-  [Trabajar en equipo en el análisis de problemas económicos con datos y autorregular el propio aprendizaje a partir de la reflexión sobre los errores.],
+  [Trabajar en equipo en el análisis de problemas económicos con datos y autorregular el propio aprendizaje mediante procesos metacognitivos.],
   numeros: (1, 2, 3, 8, 9),
 )
 
 #hoja-de-ruta()
 
-#sec(none, [Sobre los ejemplos y las demostraciones], min: 5, video: 0, oculta: true)
+#sec(none, [Actividad introductoria], min: 5, video: 5, oculta: true)
+#video([Actividad introductoria: Mirar para decidir], "https://www.youtube.com/watch?v=K-4O2y_YFNU&t=25s", dur: [5 min])[Un video para empezar: qué preguntas de la administración se responden con estadística descriptiva, con casos de empresas, del sector público y de organizaciones sociales.]
 
-#tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno recorren distintos ámbitos del trabajo del economista (una consultora, un observatorio de empleo, el área de estudios de una cámara empresaria, un ministerio, una mesa de análisis financiero) y son diferentes del caso Panel Bursátil Litoral que se trabaja en las clases. Salvo que la fuente indique un organismo oficial, los datos son ficticios.]
+
+
+#tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno recorren distintos ámbitos del trabajo del economista (una consultora, un observatorio de empleo, el área de estudios de una cámara empresaria, un ministerio, una mesa de análisis financiero). Salvo que la fuente indique un organismo oficial, los datos son ficticios.]
 
 #tener(titulo: [SOBRE LAS DEMOSTRACIONES])[En esta asignatura las propiedades se demuestran. Cada demostración se presenta como una sucesión de pasos y, al lado de cada uno, su justificación: una definición, una propiedad de la sumatoria o del cálculo, o una propiedad ya demostrada. Los recuadros *Para argumentar* proponen actividades con distintos formatos (completar justificaciones, dar contraejemplos, decidir si un enunciado es verdadero o falso, auditar una demostración hecha por IA). Resuélvanlas antes de la clase y suban las dudas al Espacio Colaborativo.]
 
@@ -24,7 +27,7 @@ La economía se mide todo el tiempo: precios, salarios, ventas, empleo, exportac
 
 #pregunta("En la consultora")[Una consultora debe informar a un cliente si los salarios de una actividad «le ganaron» a la inflación en el último año. Tiene acceso a miles de registros de liquidaciones de sueldos. ¿Por dónde empieza?]
 
-#defi("Estadística")[Es una disciplina científica que se ocupa de la obtención, orden y análisis de un conjunto de datos variables, con el fin de obtener explicaciones y predicciones sobre fenómenos observados bajo situaciones de incertidumbre.]
+#defi("Estadística")[Es una disciplina científica que se ocupa de la obtención, orden y análisis de un conjunto de datos variables, con el fin de obtener explicaciones y estimaciones sobre fenómenos observados bajo situaciones de incertidumbre.]
 
 #defi("Estadística descriptiva e inferencial")[La *estadística descriptiva* es el conjunto de técnicas para organizar, resumir y presentar los datos, con el fin de caracterizarlos de manera informativa.
 
@@ -55,11 +58,11 @@ Los datos de una variable rara vez se analizan uno por uno: se los resume en *in
 
 #defi("Indicador")[Es una medida que resume el comportamiento de una o más variables estadísticas (un porcentaje, un promedio, una tasa, un cociente), también definida en tiempo y espacio, y que se utiliza para evaluar, monitorear o comparar una situación.]
 
-#tabla(([Variable estadística], [Indicador construido a partir de ella], [Para qué sirve]), ([Condición de actividad de cada persona del aglomerado (tercer trimestre de 2026)], [Tasa de desocupación: desocupados / población económicamente activa · 100], [Seguir el mercado de trabajo]),
+#tabla(([Variable estadística], [Indicador construido a partir de ella], [Ejemplo de uso]), ([Condición de actividad de cada persona del aglomerado (tercer trimestre de 2026)], [Tasa de desocupación: desocupados / población económicamente activa · 100], [Seguir el mercado de trabajo]),
     ([Precio de cada producto de una canasta (mes a mes)], [Variación mensual del índice de precios], [Medir la inflación]),
     ([Ingreso per cápita de cada hogar (trimestre)], [Coeficiente de Gini, cociente entre deciles], [Medir la desigualdad]),
     ([Ventas de cada empresa de un sector (año)], [Participación de las cuatro mayores empresas en las ventas], [Medir la concentración de un mercado]),
-  titulo: [Relación entre variables estadísticas e indicadores económicos], fuente: [Elaboración propia de la cátedra.], alinear: (left, left, left), columnas: (1fr, 1fr, 0.8fr))
+  titulo: [Relación entre variables estadísticas e indicadores económicos], )
 
 #subsec[Fuentes de datos económicos]
 #defi("Datos primarios y secundarios")[Los datos son *primarios* cuando quien investiga los releva directamente para su estudio (una encuesta propia, un relevamiento de precios). Son *secundarios* cuando provienen de registros o publicaciones elaborados por otros con otros fines.]
@@ -68,7 +71,7 @@ Buena parte del trabajo del economista se apoya en fuentes secundarias: el Insti
 
 #defi("Datos transversales, longitudinales y de panel")[Los datos son *transversales* cuando se observan muchas unidades en un mismo momento (las empresas de un sector en 2025); *longitudinales*, cuando se observa una unidad a lo largo del tiempo (la inflación mensual de la Argentina desde 2017); y *de panel*, cuando se observan las mismas unidades en varios momentos (las mismas empresas entre 2019 y 2025). En esta asignatura trabajamos con datos transversales; las series de tiempo se analizan en Econometría.]
 
-#tener[Un indicador es tan bueno como la variable en la que se apoya. Antes de usar un dato secundario hay que leer su metodología: qué se midió, en quiénes, con qué cobertura y desde cuándo. Un cambio de metodología puede parecer un cambio en la economía.]
+#tener[Un indicador proviene del análisis estadístico de una variable. Antes de usar un dato secundario hay que leer su metodología: qué se midió, en quiénes, con qué cobertura y desde cuándo. Un cambio de metodología puede parecer un cambio en la economía.]
 
 #sec("1.3", [Escalas de medición y tipos de datos], min: 10)
 
@@ -107,7 +110,9 @@ Los datos de los hogares efectivamente encuestados forman una *muestra* de cada 
 
 #lectura[Que la tasa de desocupación de la EPH sea confiable depende de que la muestra sea *representativa*: los hogares se seleccionan al azar con un diseño probabilístico, y en cantidad suficiente.]]
 
-#defi("Muestra representativa")[Es aquella que reproduce, de manera aproximada, las características de la población estadística de la que proviene. Para lograrlo, los datos deben seleccionarse al azar y en una cantidad suficiente: muestras distintas de una misma población dan resultados distintos, y esa variabilidad disminuye a medida que aumenta el tamaño de la muestra.]
+#defi("Muestra representativa")[Es aquella que reproduce, de manera aproximada, las características de la población estadística de la que proviene. Para garantizarlo, los datos deben seleccionarse al azar y en una cantidad suficiente: muestras distintas de una misma población pueden dar resultados distintos, y esa variabilidad disminuye a medida que aumenta el tamaño de la muestra.]
+
+#tener[En la clase se explora la representatividad con una simulación. El tema se profundizará en Estadística II.]
 
 #tener[Que un conjunto de datos sea población o muestra depende de la pregunta. Las 50 empresas del Panel Bursátil Litoral son la población si la pregunta es sobre esas empresas, pero no son una muestra representativa de las empresas argentinas: son grandes y cotizan en bolsa. La teoría del muestreo se desarrolla en Estadística II.]
 
@@ -118,7 +123,7 @@ Los datos de los hogares efectivamente encuestados forman una *muestra* de cada 
 Una *tabla de distribución de frecuencias* muestra los valores o categorías de la variable y la cantidad de veces que se observa cada uno. Para que se entienda por sí sola:
 - *Título arriba*, que comience con «Distribución de…» y diga qué se describe, de quiénes, dónde y cuándo.
 - *Encabezados en contexto*: no «frecuencia», sino «Cantidad de hogares», «% de empresas».
-- *Fuente abajo* y, cuando haga falta, una *observación* (una definición, un cambio de criterio).
+- *Fuente abajo* y, cuando haga falta, una *observación* (una definición, un cambio de criterio, valores perdidos).
 - Porcentajes con *un decimal* y fila de *total*.
 
 #defi("Frecuencias")[Sea una variable con $k$ categorías o valores observados en $n$ unidades. La *frecuencia absoluta* $f_i$ es la cantidad de veces que se observa la categoría $i$, de modo que $sum_(i=1)^k f_i = n$. La *frecuencia relativa* es $h_i = f_i \/ n$; multiplicada por 100 se obtiene la frecuencia relativa porcentual. La *frecuencia acumulada* $F_j = sum_(i=1)^j f_i$ indica cuántos datos tienen un valor *menor o igual* que el de la fila $j$; también puede definirse como la cantidad de datos *menores que* ese valor, y el encabezado debe decir cuál se usa. Solo tiene sentido cuando las categorías tienen un orden.]
@@ -146,7 +151,7 @@ Cuando una variable cuantitativa toma muchos valores distintos, los valores se a
 
 donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. Los corchetes simbolizan la parte entera, y la amplitud se elige de modo que los límites sean valores accesibles de leer.
 
-#ejemplo("Observatorio de empleo")[Se registró el salario bruto (en miles de \$) de 150 asalariados registrados de una rama de actividad de la provincia en septiembre de 2026. El menor salario fue de 612 y el mayor, de 2.985. Con la regla de Sturges, $K = 1 + 3,322 dot log_(10) 150 approx 8,2$, es decir, 8 intervalos. Como los datos van de 612 a 2.985, se toman intervalos de amplitud 300 desde 600 hasta 3.000: $(3.000 - 600) \/ 8 = 300$.
+#ejemplo("Observatorio de empleo")[Se registró el salario bruto (en miles de \$) de 150 asalariados registrados de una rama de actividad de la provincia en septiembre de 2026. El menor salario fue de 612 y el mayor, de 2.985. Con la regla de Sturges, $K = [ 1 + 3,322 dot log_(10) 150]$ , es decir, 8 intervalos. Como los datos van de 612 a 2.985, se toman intervalos de amplitud 300 desde 600 hasta 3.000: $(3.000 - 600) \/ 8 = 300$.
 #tabla(([Salario bruto (miles de \$)], [Cantidad de asalariados], [% de asalariados], [Cantidad de asalariados con menor salario]), ([\[600 ; 900)], [9], [6,0], [0]), ([\[900 ; 1.200)], [21], [14,0], [9]), ([\[1.200 ; 1.500)], [34], [22,7], [30]), ([\[1.500 ; 1.800)], [31], [20,7], [64]),
     ([\[1.800 ; 2.100)], [23], [15,3], [95]), ([\[2.100 ; 2.400)], [15], [10,0], [118]), ([\[2.400 ; 2.700)], [10], [6,7], [133]), ([\[2.700 ; 3.000)], [7], [4,7], [143]),
     ([Total], [150], [100,0], []),

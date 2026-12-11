@@ -35,26 +35,25 @@ Los paneles HTML que ven los estudiantes (bienvenida, unidades, enlaces, consult
 
 #enlace("https://github.com/Catedra-de-Estadistica-FCE-UNL/catedra-estadistica-banners")[github.com/Catedra-de-Estadistica-FCE-UNL/catedra-estadistica-banners]
 
-- El repositorio tiene la *versión de trabajo* de cada panel. El aula tiene una copia pegada.
-- `ENLACES.md` es el inventario de todos los enlaces de los paneles, con su número de `ENLACE`.
-
-#tener(titulo: [EL REPOSITORIO MANDA], color: "acento")[
-  Si se cambia un panel directamente en el aula, el cambio se pierde la próxima vez que alguien copie el archivo
-  desde el repositorio. *Todo cambio se hace primero en el archivo.*
-]
+- En el aula, cada panel es un `<iframe>` que muestra *la versión del repositorio*: cuando el archivo cambia, el aula lo muestra sola.
+- Los enlaces están en cada panel, numerados con marcas `ENLACE`. Qué enlaces hay o faltan, se le pregunta a Claude.
+- *El repositorio manda:* nunca se edita un panel en el aula.
+- *Los archivos no se renombran ni se mueven:* de su nombre y su carpeta sale la dirección del `<iframe>`.
 
 == La misma estructura que el aula
 
-Una carpeta por asignatura y, adentro, una carpeta por sección del aula:
+Una carpeta por asignatura y, adentro, una por sección del aula:
 
 #tabla(([Carpeta], [Archivos]), columnas: (5.2cm, 1fr), alinear: left + horizon, ancho: 100%, tam: 8.5pt,
   ([Presentación], [`bienvenida.html`]),
-  ([Unidades temáticas], [`seleccionar-unidad.html`, `unidad-1.html` … `unidad-4.html`]),
+  ([Unidades temáticas], [`seleccionar-unidad.html`, `unidad-1.html`, `unidad-2.html`…]),
   ([Actividades evaluativas], [`aatd-1.html`, `aatd-2.html`, `metacognicion.html`, `seleccionar-unidad.html`]),
+  ([Exámenes finales], [`notas-y-consulta.html`, `examenes-finales-uso-interno.html`]),
   ([Apps y enlaces de utilidad], [`enlaces.html`]),
   ([Espacios de consulta], [`consulta.html`]),
   ([Materiales para evaluaciones], [`banner.html`, `recursos-para-examen.html`]),
-  ([_(en la carpeta de la asignatura)_], [`equipo-docente.html`, `uso-interno.html`]),
+  ([Verificación de matriculación _(LA)_], [`comision-1.html` … `comision-5.html`, `no-cursante.html`]),
+  ([_(en la carpeta de la asignatura)_], [`avisos.html`, `equipo-docente.html`, `uso-interno.html`]),
 )
 
 = Los cuatro pasos
@@ -64,15 +63,15 @@ Una carpeta por asignatura y, adentro, una carpeta por sección del aula:
 #flujo(
   ([Pull], [traer lo último de GitHub]),
   ([Editar], [pedirle el cambio a Claude]),
-  ([Copiar], [el archivo al aula]),
-  ([Push], [guardar el cambio en GitHub]),
+  ([Revisar], [las capturas que muestra Claude]),
+  ([Push], [publicar el cambio]),
 )
 
-Es la misma regla que en typst.app: *pull antes de empezar, push al terminar*. Lo nuevo es el paso 3: pegar el panel en el aula.
+Es la misma regla que en typst.app: *pull antes de empezar, push al terminar*. El push es lo que publica: el aula muestra el cambio sola.
 
-#tener(titulo: [LOS PASOS 1, 2 Y 4 SE LOS PEDIMOS A CLAUDE], color: "primario")[
+#tener(titulo: [TODO SE LO PEDIMOS A CLAUDE], color: "primario")[
   En palabras, sin tocar el código ni GitHub: «hacé un pull», «cambiá el enlace del TP2 en la unidad 2 de LA»,
-  «hacé commit y push». El paso 3 lo hacemos siempre nosotros, en el aula.
+  «hacé commit y push». Nosotros solo revisamos.
 ]
 
 == Paso 1 · Pull
@@ -82,7 +81,7 @@ Antes de pedir cualquier cambio, traer los últimos cambios de GitHub.
 #tener(titulo: [SE LO PEDIMOS A CLAUDE], color: "primario")[«Hacé un pull del repositorio de los banners.»]
 
 #tener(titulo: [SIN PULL], color: "acento")[
-  Claude edita una versión vieja del panel y, al pegarla en el aula, borramos lo que otra persona ya había actualizado.
+  Claude edita una versión vieja del panel y, al publicarla, borramos lo que otra persona ya había actualizado.
 ]
 
 == Paso 2 · Pedirle el cambio a Claude
@@ -100,33 +99,21 @@ Describimos *qué* queremos, no el código. Claude busca el archivo, respeta el 
 
 Si falta algún dato (una dirección, el nombre de un material), Claude lo pregunta antes de inventarlo.
 
-== Paso 2 · Revisar lo que hizo Claude
+== Paso 3 · Revisar lo que hizo Claude
 
-Antes de pegar el panel en el aula, controlar que:
+Claude muestra capturas del panel en computadora y en celular. Controlar que:
 
-- el archivo esté en la carpeta de su asignatura y de su sección (una carpeta nueva solo si el aula tiene una sección nueva, con *el mismo nombre*);
-- un panel nuevo se haya hecho copiando uno existente, así conserva el diseño y las marcas `ENLACE`;
-- si cambió un enlace, también se haya actualizado `ENLACES.md`.
+- el texto, las tildes y el orden de los botones estén bien;
+- los botones nuevos lleven a donde tienen que llevar;
+- el archivo esté en la carpeta de su asignatura y de su sección (una carpeta nueva solo si el aula tiene una sección nueva, con *el mismo nombre*).
 
 #tener(titulo: [SI ALGO NO ESTÁ BIEN], color: "acento")[
   Se lo decimos a Claude en el mismo chat y lo corrige. No hace falta tocar el archivo a mano.
 ]
 
-== Paso 3 · Copiar el panel al aula
-
-+ En VS Code, abrir el archivo, seleccionar todo con #boton[Ctrl + A] y copiar con #boton[Ctrl + C].
-+ En el aula, con la edición activada: menú #boton[⋮] del panel → «Editar ajustes».
-+ Pasar al *modo código* (#boton[</>] o «HTML»), seleccionar todo el código, pegar encima y guardar.
-+ Desactivar la edición y *probar los botones* que cambiaron.
-
-#tener(titulo: [CUIDADOS], color: "acento")[
-  - Nunca editar el panel en modo visual: el editor puede borrar el diseño.
-  - Si algo se rompe, volver a pegar el archivo del repositorio: es la copia buena.
-]
-
 == Paso 4 · Commit y push
 
-El *commit* guarda el cambio con una descripción; el *push* lo sube a GitHub para que lo vea el resto.
+El *commit* guarda el cambio con una descripción; el *push* lo sube a GitHub y lo publica: en uno o dos minutos el aula lo muestra.
 
 #columnas(alinear: top,
   [=== Se lo pedimos a Claude
@@ -137,19 +124,37 @@ El *commit* guarda el cambio con una descripción; el *push* lo sube a GitHub pa
 )
 
 #tener(titulo: [SIN PUSH], color: "acento")[
-  El aula queda con un cambio que GitHub no tiene. El próximo que copie el archivo desde el repositorio lo borra.
+  El cambio queda solo en la compu: el aula sigue mostrando la versión anterior.
 ]
+
+== Cuándo hay que tocar el aula
+
+Solo en dos casos, y Claude avisa en los dos:
+
+#columnas(alinear: top,
+  tener(titulo: [PANEL NUEVO], color: "primario")[
+    Claude da el `<iframe>` listo para pegar. Se pega *una sola vez*.
+  ],
+  tener(titulo: [EL PANEL CAMBIÓ DE ALTO], color: "primario")[
+    Claude da el `<iframe>` nuevo y se reemplaza el anterior.
+  ],
+)
+
++ En el aula, con la edición activada: menú #boton[⋮] del recurso → «Editar ajustes».
++ Pasar al *modo código* (#boton[</>] o «HTML»), pegar el `<iframe>` y guardar.
++ Desactivar la edición y comprobar que el panel se vea.
+
+Todos los `<iframe>`, con su vista previa, están en la portada: #link("https://catedra-estadistica-banners-production.up.railway.app")[catedra-estadistica-banners-production.up.railway.app].
 
 == Para recordar
 
 #flujo(
   ([Pull], [«hacé un pull»]),
-  ([Editar], [pedirlo a Claude y revisar]),
-  ([Copiar], [en modo código y probar los botones]),
+  ([Editar], [pedirlo a Claude]),
+  ([Revisar], [las capturas]),
   ([Push], [«hacé commit y push»]),
 )
 
-#tener(titulo: [SI CAMBIA UN ENLACE], color: "primario")[
-  Además del panel, se actualiza `ENLACES.md`. Para saber de dónde sacar la dirección de cada material,
-  ver el _Protocolo de edición del aula virtual_.
+#tener(titulo: [DE DÓNDE SALEN LAS DIRECCIONES], color: "primario")[
+  Para saber de dónde sacar la dirección de cada material, ver el _Protocolo de edición del aula virtual_.
 ]

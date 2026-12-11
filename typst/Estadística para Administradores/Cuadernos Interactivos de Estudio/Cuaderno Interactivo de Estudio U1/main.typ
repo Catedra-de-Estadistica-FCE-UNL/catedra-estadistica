@@ -4,27 +4,27 @@
 Las organizaciones generan datos todo el tiempo: ventas, turnos, legajos, encuestas, pagos digitales. En esta unidad van a aprender a ordenarlos, resumirlos y mostrarlos para convertirlos en información útil. Es el primer paso del pensamiento estadístico: entender la variabilidad antes de decidir.
 
 #resultados(
-  [Reconocer preguntas de gestión, en distintos tipos de organizaciones, que puedan responderse mediante la descripción de datos.],
-  [Definir variables estadísticas en el tiempo y el espacio, identificar sus escalas de medición y vincularlas con indicadores de gestión a partir de fuentes primarias y secundarias.],
-  [Distinguir el concepto estadístico de población frente al conjunto de personas o elementos, y reconocer los criterios para definir una muestra representativa.],
-  [Presentar datos mediante tablas y gráficos adecuados elaborados con software, incorporando título, encabezados contextualizados, rótulos y fuente.],
+    [Reconocer preguntas de gestión, en distintos tipos de organizaciones, que puedan responderse mediante la descripción de datos.],
+  [Definir variables estadísticas a partir de fuentes primarias y secundarias, identificar su escala de medición y el tipo de datos que generan, y vincularlas con indicadores de gestión.],
+  [Distinguir el concepto estadístico de población de su uso cotidiano y reconocer los criterios que hacen representativa una muestra.],
+  [Presentar datos en tablas y gráficos adecuados elaborados con software, con título, encabezados contextualizados, rótulos y fuente.],
   [Calcular con software e interpretar medidas de tendencia central, posición y dispersión, justificando cuál describe mejor cada situación.],
-  [Interpretar diagramas de caja (_boxplots_), detectar valores atípicos y extremos, analizar la simetría de la distribución y comunicar conclusiones para la toma de decisiones.],
-  [Diseñar tableros de control (_dashboards_) mediante software y comunicar conclusiones orientadas a la toma de decisiones.],
+  [Interpretar diagramas de caja, detectar valores atípicos y extremos, analizar la simetría de la distribución y comunicar conclusiones para la toma de decisiones.],
+  [Diseñar tableros de control (_dashboards_) mediante software e inteligencia artificial y comunicar conclusiones orientadas a la toma de decisiones.],
+  [Trabajar en equipo en el análisis de problemas de gestión con datos y autorregular el propio aprendizaje mediante procesos metacognitivos.],
 )
-
 #hoja-de-ruta()
 
-#sec(none, [Video introductorio y sobre los ejemplos], min: 10, video: 5, oculta: true)
-#video([Mirar para decidir], "https://youtu.be/uHEkJwdsBMM", dur: [5 min])[Un video para empezar: qué preguntas de la administración se responden con estadística descriptiva, con casos de empresas, del sector público y de organizaciones sociales.]
+#sec(none, [Actividad introductoria], min: 5, video: 5, oculta: true)
+#video([Actividad introductoria: Mirar para decidir], "https://youtu.be/uHEkJwdsBMM", dur: [5 min])[Un video para empezar: qué preguntas de la administración se responden con estadística descriptiva, con casos de empresas, del sector público y de organizaciones sociales.]
 
-#tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno se construyeron con fines didácticos a partir de situaciones habituales en distintas organizaciones, y son diferentes de los del caso Grano Litoral que se trabaja en las clases. Salvo que la fuente indique un organismo oficial, los datos son ficticios.]
+#tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno se construyeron con fines didácticos a partir de situaciones habituales en distintas organizaciones. Salvo que la fuente indique un organismo oficial, los datos son ficticios.]
 
 #sec([¿Qué es la estadística y para qué sirve en la gestión?], min: 5)<s-estadistica>
 
 #pregunta("En la gestión")[Una tienda online registra miles de pedidos por mes; un hospital, miles de atenciones en la guardia; un municipio, miles de trámites. ¿Qué tendría que mirar quien administra para decidir mejor?]
 
-#defi("Estadística")[Es una disciplina científica que se ocupa de la obtención, orden y análisis de un conjunto de datos variables, con el fin de obtener explicaciones y predicciones sobre fenómenos observados bajo situaciones de incertidumbre.]
+#defi("Estadística")[Es una disciplina científica que se ocupa de la obtención, orden y análisis de un conjunto de datos variables, con el fin de obtener explicaciones y estimaciones sobre fenómenos observados bajo situaciones de incertidumbre.]
 
 La estadística suele dividirse en dos grandes ramas:
 
@@ -57,13 +57,14 @@ En la gestión, los datos de una variable rara vez se miran uno por uno. Se los 
 
 #defi("Indicador")[Es una medida que resume el comportamiento de una o más variables estadísticas (un porcentaje, un promedio, una tasa, un cociente), también definida en tiempo y espacio, y que se utiliza para evaluar, monitorear o comparar una situación.]
 
-#tabla(([Variable estadística], [Indicador construido a partir de ella], [Para qué sirve]), ([Tiempo de espera de cada paciente en la guardia (octubre 2026)], [Porcentaje de pacientes atendidos en menos de 30 minutos], [Evaluar la calidad del servicio]),
+#tabla(([Variable estadística], [Indicador construido a partir de ella], [Ejemplo de uso]), ([Tiempo de espera de cada paciente en la guardia (octubre 2026)], [Porcentaje de pacientes atendidos en menos de 30 minutos], [Evaluar la calidad del servicio]),
     ([Nivel de satisfacción de cada asociado de la cooperativa (2025)], [Porcentaje de asociados satisfechos o muy satisfechos], [Comparar sucursales]),
     ([Condición de cada empleado al cierre del año (sigue o dejó la empresa)], [Tasa anual de rotación del personal], [Monitorear la retención]),
     ([Monto de cada pedido de la tienda online (octubre 2026)], [Ticket promedio mensual], [Seguir la evolución de las ventas]),
-  titulo: [Relación entre variables estadísticas e indicadores de gestión], fuente: [Elaboración propia de la cátedra.], alinear: (left, left, left), columnas: (1fr, 1fr, 0.8fr))
+  titulo: [Relación entre variables estadísticas e indicadores de gestión], 
+)
 
-#tener[Un indicador es tan bueno como la variable en la que se apoya. Si la variable no está bien definida en tiempo y espacio, el indicador no se puede comparar ni interpretar.]
+#tener[Si la variable no está bien definida en tiempo y espacio, el indicador tampoco lo estará, por lo que no se podrá interpretar, comparar ni brindar información para la toma de decisiones.]
 
 #sec([Escalas de medición y tipos de datos], min: 5)<s-escalas>
 
@@ -99,11 +100,11 @@ En el lenguaje cotidiano, y en demografía, _población_ es el conjunto de perso
 - los 320 niveles de formación alcanzados por el personal del hospital en 2026.
 Si se seleccionan 40 legajos y se registra la antigüedad de esas personas, las 40 antigüedades observadas forman una *muestra*.
 
-#lectura[Para que la muestra sirva para conocer a toda la población, tiene que ser *representativa*.]]
+#lectura[Para que la muestra sirva para estimar las características de toda la población, tiene que ser *representativa*.]]
 
-#defi("Muestra representativa")[Es aquella que reproduce, de manera aproximada, las características de la población estadística de la que proviene. Para lograrlo, los datos deben seleccionarse al azar y en una cantidad suficiente: muestras distintas de una misma población dan resultados distintos, y esa variabilidad disminuye a medida que aumenta el tamaño de la muestra.]
+#defi("Muestra representativa")[Es aquella que reproduce, de manera aproximada, las características de la población estadística de la que proviene. Para garantizarlo, los datos deben seleccionarse al azar y en una cantidad suficiente: muestras distintas de una misma población pueden dar resultados distintos, y esa variabilidad disminuye a medida que aumenta el tamaño de la muestra.]
 
-#tener[En la clase se explora la representatividad con una simulación. El tema se profundiza en Inferencia Estadística.]
+#tener[En la clase se explora la representatividad con una simulación. El tema se profundiza en el desarrollo de la unidad 6.]
 
 #sec([Presentación de datos: tablas], min: 20, video: 4)<s-tablas>
 
@@ -112,7 +113,7 @@ Si se seleccionan 40 legajos y se registra la antigüedad de esas personas, las 
 Una *tabla de distribución de frecuencias* muestra los valores o categorías de la variable y la cantidad de veces que se observa cada uno. Para que la tabla se entienda por sí sola, es necesario respetar estos criterios:
 - *Título arriba*, que comience con «Distribución de…» y diga qué se describe, de quiénes, dónde y cuándo. Por ejemplo: «Distribución de los hogares que asisten a un comedor comunitario de la ciudad de Santa Fe según la cantidad de integrantes. Septiembre de 2026».
 - *Encabezados en contexto*: no «frecuencia», sino «Cantidad de personas», «% de hogares», «Cantidad de pedidos».
-- *Fuente abajo*, indicando de dónde provienen los datos; y una *observación*, cuando haga falta aclarar algo (una definición, un cambio de criterio, un valor estimado).
+- *Fuente abajo*, indicando de dónde provienen los datos; y una *observación*, cuando haga falta aclarar algo (una definición, un cambio de criterio, valores perdidos).
 - Porcentajes con *un decimal* y fila de *total*.
 
 #defi("Frecuencias")[La *frecuencia absoluta* ($f_i$) es la cantidad de veces que se observa el valor o la categoría $i$ de la variable. La *frecuencia relativa* es el cociente $f_i \/ n$ entre la frecuencia absoluta y la cantidad total de datos; multiplicada por 100 se obtiene la *frecuencia relativa porcentual*. La *frecuencia acumulada* indica cuántos datos tienen un valor *menor que* el de la fila o, según se defina, *menor o igual que* (es decir, «a lo sumo») ese valor; por eso el encabezado debe decir cuál de las dos se usa («Cantidad de hogares con menos integrantes», «Cantidad de pymes con a lo sumo esa cantidad»). Solo tiene sentido cuando las categorías tienen un orden.]
@@ -129,7 +130,7 @@ Una *tabla de distribución de frecuencias* muestra los valores o categorías de
 #lectura[Casi una de cada cinco personas activas de Santa Fe trabajaba en el sector público, y casi la mitad en el sector privado como obrero o empleado.]]
 
 #subsec[Tablas con frecuencias acumuladas]
-Cuando la variable es cuantitativa, se puede agregar una columna que acumule las cantidades.
+Cuando la variable tiene como mínimo una escala de medición ordinal, se puede agregar una columna que acumule las cantidades.
 
 #ejemplo("Organización social")[
 #tabla(([Cantidad de integrantes del hogar], [Cantidad de hogares], [% de hogares], [Cantidad de hogares con menos integrantes]), ([1], [3], [6,0], [0]), ([2], [8], [16,0], [3]), ([3], [12], [24,0], [11]), ([4], [15], [30,0], [23]),
@@ -140,20 +141,20 @@ Cuando la variable es cuantitativa, se puede agregar una columna que acumule las
 #subsec[Datos agrupados en intervalos de clase]
 Cuando una variable cuantitativa toma muchos valores distintos (edades, montos, tiempos), una tabla dato a dato resulta demasiado larga. En ese caso, los valores se agrupan en *intervalos de clase*. Cada intervalo $\[L_i ; L_(i+1))$ incluye su límite inferior y excluye el superior; su *amplitud* es $A_i = L_(i+1) - L_i$, y su punto medio se llama *marca de clase* ($m_i$). Cuando todos los intervalos tienen la misma amplitud, las clases son *homogéneas*.
 
-Si no hay un criterio previo (por ejemplo, franjas de edad fijadas por una norma), una regla empírica para decidir cuántos intervalos usar es la *regla de Sturges*:
+Si no hay un criterio previo (por ejemplo, franjas de edad fijadas por una norma), una regla empírica para decidir cuántos intervalos usar es la *regla de Sturges* es:
 
 #formula([Regla de Sturges], $K = [1 + 3,322 dot log_(10) n]$ )
 
 donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. Los corchetes simbolizan la parte entera, y la amplitud se elige de modo que los límites sean valores accesibles de leer.
 
-#ejemplo("Mutual")[Se registró la edad de los 120 asociados activos de una mutual de la ciudad de Santa Fe al 30 de septiembre de 2026. La menor edad es 30 años y la mayor, 77. Con la regla de Sturges, $K = 1 + 3,322 dot log_(10) 120 = 1 + 3,322 dot 2,079 approx 7,9$, es decir, 8 intervalos. Como los datos van de 30 a 77 años, se toman intervalos de amplitud 6, desde 30 hasta 78: $(78 - 30) \/ 8 = 6$.
+#ejemplo("Mutual")[Se registró la edad de los 120 asociados activos de una mutual de la ciudad de Santa Fe al 30 de septiembre de 2026. La menor edad es 30 años y la mayor, 77. Con la regla de Sturges, $K = [1 + 3,322 dot log_(10) 120] = [ 1 + 3,322 dot 2,079]$ , es decir, 8 intervalos. Como los datos van de 30 a 77 años, se toman intervalos de amplitud 6, desde 30 hasta 78: $(78 - 30) \/ 8 = 6$.
 #tabla(([Edad (en años cumplidos)], [Cantidad de asociados], [% de asociados], [Cantidad de asociados de menor edad]), ([\[30 ; 36)], [6], [5,0], [0]), ([\[36 ; 42)], [11], [9,2], [6]), ([\[42 ; 48)], [18], [15,0], [17]), ([\[48 ; 54)], [24], [20,0], [35]),
     ([\[54 ; 60)], [22], [18,3], [59]), ([\[60 ; 66)], [17], [14,2], [81]), ([\[66 ; 72)], [13], [10,8], [98]), ([\[72 ; 78)], [9], [7,5], [111]),
     ([Total], [120], [100,0], []),
   titulo: [Distribución de los asociados activos de una mutual de la ciudad de Santa Fe según edad. 30 de septiembre de 2026], fuente: [Padrón de asociados de la mutual.], total: true, alinear: (center, center, center, center), columnas: (2.7cm, 2.5cm, 2.3cm, 3.4cm))
 #lectura[Uno de cada tres asociados activos (39 de 120, es decir, el 32,5 %) tiene 60 años o más, y solo el 14,2 % es menor de 42 años. La mutual puede usar esta información para orientar sus servicios hacia los asociados de mayor edad y diseñar estrategias para incorporar asociados jóvenes.]]
 
-#video([Regla de Sturges], "https://youtu.be/FoUuLmJL_zY", dur: 4.5)[Tratamiento de datos agrupados en intervalos de clase: cuándo agrupar, con criterio previo o con reglas empíricas, y cómo se aplica la regla de Sturges.]
+#video([Regla de Sturges], "https://www.youtube.com/watch?v=FoUuLmJL_zY&t=5s", dur: 4.5)[Tratamiento de datos agrupados en intervalos de clase: cuándo agrupar, con criterio previo o con reglas empíricas, y cómo se aplica la regla de Sturges.]
 
 #sec([Presentación de datos: gráficos], min: 30, video: 15)<s-graficos>
 
@@ -167,13 +168,10 @@ El gráfico adecuado depende del tipo de dato. Como en las tablas, todo gráfico
 
 #tabla(([Tipo de datos], [Gráfico], [Qué representa]), ([Cualitativos], [De sectores (circular)], [El ángulo central (y el área del sector) es proporcional a la frecuencia de cada categoría]),
     ([Cualitativos], [De barras simples, comparadas (agrupadas), segmentadas o bidireccionales], [El área de cada barra es proporcional a la frecuencia; como el ancho es constante, la longitud de la barra, vertical u horizontal, refleja la frecuencia]),
-    ([Cuantitativos dato a dato], [De bastones], [Frecuencias sin acumular]),
-    ([Cuantitativos dato a dato], [Escalonado], [Frecuencias acumuladas]),
-    ([Cuantitativos agrupados en intervalos de clase], [Histograma y polígono de frecuencias], [El área es proporcional a la frecuencia (sin acumular)]),
+    ([Cuantitativos dato a dato], [De bastones], [La altura es proporcional a la frecuencia de cada dato]),
+    ([Cuantitativos agrupados en intervalos de clase], [Histograma y polígono de frecuencias], [El área es proporcional a la cantidad de datos]),
     ([Cuantitativos agrupados en intervalos de clase], [Ojiva], [Frecuencias acumuladas]),
-    ([Dos variables cuantitativas], [De puntos (dispersión)], [Relación entre variables]),
-    ([Observaciones en el tiempo], [De líneas], [Evolución a través del tiempo]),
-  titulo: [Gráficos adecuados según el tipo de datos], fuente: [Cátedra de Estadística, FCE-UNL.], alinear: (left, left, left), columnas: (3.4cm, 4.4cm, 1fr))
+    )
 
 #ejemplo("Cooperativa: barras comparadas con leyenda")[
 #figura([Distribución de los asociados de una cooperativa de servicios públicos según nivel de satisfacción con el servicio, por sucursal. Año 2025],
@@ -197,9 +195,9 @@ El gráfico adecuado depende del tipo de dato. Como en las tablas, todo gráfico
   fuente: [Padrón de asociados de la mutual.], obs: [El eje horizontal se cortó entre 0 y 30 años, porque no hay asociados menores de 30.])
 #lectura[Los rectángulos están unidos porque la edad se agrupó en intervalos contiguos. Como las clases son homogéneas, la altura de cada rectángulo refleja la cantidad de asociados de cada intervalo: la franja de 48 a 54 años es la de mayor frecuencia.]]
 
-#tener[*El eje de las frecuencias nunca se corta*: siempre empieza en cero, tanto en un gráfico de barras vertical como en uno horizontal o en un histograma. Si se corta, la comparación entre barras o rectángulos se distorsiona. En cambio, *el eje de la variable cuantitativa sí puede cortarse* cuando los datos están lejos del cero, como en el histograma de las edades.
+#tener[*El eje de las frecuencias nunca se corta*: siempre empieza en cero. Si se corta, la comparación se distorsiona. En cambio, *el eje de la variable cuantitativa sí puede cortarse* cuando los datos están lejos del cero, como en el histograma de las edades.
 
-*Cómo se simboliza.* El corte se marca sobre el eje con *dos trazos oblicuos paralelos* (\/\/) o con una pequeña *línea en zigzag*, ubicados entre el origen y el primer valor representado. Además, conviene aclararlo en una observación al pie del gráfico.]
+*Cómo se simboliza.* El corte se marca sobre el eje con *dos trazos oblicuos paralelos* (\/\/), ubicados entre el origen y el primer valor representado. Además, conviene aclararlo en una observación al pie del gráfico.]
 
 #video([Cómo mentir con estadísticas… en Ciencias Económicas], "https://youtu.be/Qr6ID9hgeIw", dur: [2 min])[Cuatro trampas habituales al presentar datos, entre ellas cortar el eje de las frecuencias, y las buenas prácticas para no caer en ellas.]
 
@@ -373,7 +371,11 @@ Cuando la posición no es un número entero, el valor se obtiene interpolando en
 Una distribución es *simétrica* cuando sus dos mitades son aproximadamente iguales alrededor del centro; en ese caso, media y mediana coinciden o están muy cerca, como en las edades de los asociados de la mutual. Es *asimétrica a la derecha* (positiva) cuando tiene una cola hacia los valores altos, como los sueldos de la fundación o la duración de las llamadas; allí la media queda por encima de la mediana. Es *asimétrica a la izquierda* (negativa) cuando la cola se extiende hacia los valores bajos.
 
 #subsec[Resumen de cinco números]
-#defi("Resumen de cinco números")[Está formado por el mínimo, el primer cuartil, la mediana, el tercer cuartil y el máximo del lote, en orden ascendente: $x_((1)) quad Q_1 quad Me quad Q_3 quad x_((n))$. Como cada tramo entre valores adyacentes contiene aproximadamente el 25 % de los datos, comparar sus amplitudes permite ver dónde los datos están más dispersos.]
+#defi("Resumen de cinco números")[Está formado por el mínimo, el primer cuartil, la mediana, el tercer cuartil y el máximo del lote, en orden ascendente: 
+
+$ x_((1)) quad Q_1 quad Me quad Q_3 quad x_((n)) $
+
+Como cada tramo entre valores adyacentes contiene aproximadamente el 25 % de los datos, comparar sus amplitudes permite ver dónde los datos están más dispersos.]
 
 #subsec[Diagrama de caja y valores alejados]
 #defi("Diagrama de caja")[Es un gráfico que muestra el 50 % central de los datos en una caja que va de $Q_1$ a $Q_3$, dividida por la mediana. Desde la caja salen dos segmentos, las *colas*, que llegan hasta el menor y el mayor valor del lote que no son atípicos. Los valores atípicos se marcan individualmente.]

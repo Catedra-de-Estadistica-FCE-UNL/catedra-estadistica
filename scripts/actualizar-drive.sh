@@ -54,6 +54,10 @@ $EI/Resumen de Fórmulas|$LE/Resumen de Fórmulas.pdf|
 $EI/Cuadernos Interactivos de Estudio/Cuaderno Interactivo de Estudio U1|$LE/Cuadernos interactivos de estudio/Cuaderno Interactivo de Estudio_U1.pdf|
 $EI/TP y Resoluciones/TP1|$LE/TP y resoluciones/TP1.pdf|false
 $EI/TP y Resoluciones/TP1|$LE/TP y resoluciones/Resoluciones TP1.pdf|true
+$EI/Cuadernos Interactivos de Estudio/Cuaderno Interactivo de Estudio U2|$LE/Cuadernos interactivos de estudio/Cuaderno Interactivo de Estudio_U2.pdf|
+$EI/TP y Resoluciones/TP2|$LE/TP y resoluciones/TP2.pdf|false
+$EI/TP y Resoluciones/TP2|$LE/TP y resoluciones/Resoluciones TP2.pdf|true
+$CAT/Manual del BOT para docentes|$GEN/Manual del BOT para docentes.pdf|
 "
 
 # 1) Compilar todo en una carpeta temporal. Si algo falla o falta un destino, no se toca el Drive.

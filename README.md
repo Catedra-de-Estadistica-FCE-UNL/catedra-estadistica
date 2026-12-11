@@ -1,7 +1,7 @@
 # catedra-estadistica
 
 Materiales de la Cátedra de Estadística (FCE-UNL) escritos en Typst. Los PDF se suben al Drive
-con `scripts/actualizar-drive.sh`.
+con `scripts/actualizar-drive.sh` (instrucciones en `CLAUDE.md`), y sus enlaces están en [`ENLACES.md`](ENLACES.md).
 
 ## Organización
 

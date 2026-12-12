@@ -65,11 +65,15 @@ Los datos de una variable rara vez se analizan uno por uno: se los resume en *in
   titulo: [Relación entre variables estadísticas e indicadores económicos], )
 
 #subsec[Fuentes de datos económicos]
-#defi("Datos primarios y secundarios")[Los datos son *primarios* cuando quien investiga los releva directamente para su estudio (una encuesta propia, un relevamiento de precios). Son *secundarios* cuando provienen de registros o publicaciones elaborados por otros con otros fines.]
+#defi("Datos primarios y secundarios")[Los datos son *primarios* cuando quien investiga los releva directamente para su estudio. Son *secundarios* cuando provienen de registros o publicaciones elaborados por otros con otros fines.]
+
+Una encuesta propia o un relevamiento de precios hecho por la consultora generan datos primarios.
 
 Buena parte del trabajo del economista se apoya en fuentes secundarias: el Instituto Nacional de Estadística y Censos (INDEC: precios, Encuesta Permanente de Hogares, cuentas nacionales, comercio exterior), el Instituto Provincial de Estadística y Censos de Santa Fe (IPEC), el Banco Central de la República Argentina (tasas, agregados monetarios, tipo de cambio), el Ministerio de Economía (finanzas públicas), la Comisión Nacional de Valores (estados contables de las empresas que cotizan) y organismos internacionales (Banco Mundial, CEPAL, FMI).
 
-#defi("Datos transversales, longitudinales y de panel")[Los datos son *transversales* cuando se observan muchas unidades en un mismo momento (las empresas de un sector en 2025); *longitudinales*, cuando se observa una unidad a lo largo del tiempo (la inflación mensual de la Argentina desde 2017); y *de panel*, cuando se observan las mismas unidades en varios momentos (las mismas empresas entre 2019 y 2025). En esta asignatura trabajamos con datos transversales; las series de tiempo se analizan en Econometría.]
+#defi("Datos transversales, longitudinales y de panel")[Los datos son *transversales* cuando se observan muchas unidades en un mismo momento; *longitudinales*, cuando se observa una unidad a lo largo del tiempo; y *de panel*, cuando se observan las mismas unidades en varios momentos.]
+
+Las ventas de las empresas de un sector en 2025 son datos transversales; la inflación mensual de la Argentina desde 2017, datos longitudinales; y las ventas de las mismas empresas entre 2019 y 2025, datos de panel. En esta asignatura trabajamos con datos transversales; las series de tiempo se analizan en Econometría.
 
 #tener[Un indicador proviene del análisis estadístico de una variable. Antes de usar un dato secundario hay que leer su metodología: qué se midió, en quiénes, con qué cobertura y desde cuándo. Un cambio de metodología puede parecer un cambio en la economía.]
 
@@ -79,11 +83,17 @@ Buena parte del trabajo del economista se apoya en fuentes secundarias: el Insti
 
 Las escalas de medición se presentan en *orden de inclusión*: cada una cumple las propiedades de la anterior y agrega una nueva.
 
-#defi("Escala nominal")[Los valores son etiquetas o nombres de los atributos de la variable. Las categorías son mutuamente excluyentes y exhaustivas. \ _Ejemplos:_ rama de actividad de una empresa; provincia de residencia; régimen de tenencia de la vivienda.]
+#defi("Escala nominal")[Los valores son etiquetas o nombres de los atributos de la variable. Las categorías son mutuamente excluyentes y exhaustivas.]
 
-#defi("Escala ordinal")[Cumple la propiedad de la escala nominal y, además, permite establecer un orden o jerarquía entre las categorías. \ _Ejemplos:_ calificación crediticia de un bono; nivel educativo alcanzado; expectativa de ventas de una pyme (caerán, se mantendrán, crecerán).]
+La rama de actividad de una empresa, la provincia de residencia o el régimen de tenencia de la vivienda se miden en escala nominal: cada unidad pertenece a una sola categoría, y las categorías no tienen un orden.
 
-#defi("Escala numérica")[Cumple las propiedades de la escala ordinal y, además, la distancia entre valores se expresa en términos de una unidad de medición fija, que tiene un significado. \ _Ejemplos:_ salario en pesos; tasa de interés en puntos porcentuales; cantidad de empleados.]
+#defi("Escala ordinal")[Cumple la propiedad de la escala nominal y, además, permite establecer un orden o jerarquía entre las categorías.]
+
+La calificación crediticia de un bono, el nivel educativo alcanzado o la expectativa de ventas de una pyme (caerán, se mantendrán, crecerán) se miden en escala ordinal: AAA está por encima de AA, pero no se puede decir cuánto.
+
+#defi("Escala numérica")[Cumple las propiedades de la escala ordinal y, además, la distancia entre valores se expresa en términos de una unidad de medición fija, que tiene un significado.]
+
+El salario en pesos, la tasa de interés en puntos porcentuales o la cantidad de empleados se miden en escala numérica: la diferencia entre una tasa del 30 % y una del 32 % es la misma que entre una del 40 % y una del 42 %.
 
 #tabla(([Tipo de dato], [Escala de medición], [Ejemplo económico]), ([Cualitativo], [Nominal u ordinal], [Rama de actividad; nivel educativo]),
     ([Cuantitativo discreto], [Numérica], [Cantidad de perceptores de ingreso del hogar; cantidad de empleados]),
@@ -126,7 +136,17 @@ Una *tabla de distribución de frecuencias* muestra los valores o categorías de
 - *Fuente abajo* y, cuando haga falta, una *observación* (una definición, un cambio de criterio, valores perdidos).
 - Porcentajes con *un decimal* y fila de *total*.
 
-#defi("Frecuencias")[Sea una variable con $k$ categorías o valores observados en $n$ unidades. La *frecuencia absoluta* $f_i$ es la cantidad de veces que se observa la categoría $i$, de modo que $sum_(i=1)^k f_i = n$. La *frecuencia relativa* es $h_i = f_i \/ n$; multiplicada por 100 se obtiene la frecuencia relativa porcentual. La *frecuencia acumulada* $F_j = sum_(i=1)^j f_i$ indica cuántos datos tienen un valor *menor o igual* que el de la fila $j$; también puede definirse como la cantidad de datos *menores que* ese valor, y el encabezado debe decir cuál se usa. Solo tiene sentido cuando las categorías tienen un orden.]
+Sea una variable con $k$ categorías o valores observados en $n$ unidades.
+
+#defi("Frecuencia absoluta")[Es la cantidad de veces que se observa la categoría $i$. Se simboliza $f_i$.]
+
+Como cada unidad pertenece a una sola categoría, $sum_(i=1)^k f_i = n$.
+
+#defi("Frecuencia relativa")[Es el cociente entre la frecuencia absoluta y la cantidad total de datos: $h_i = f_i \/ n$. Multiplicada por 100 se obtiene la *frecuencia relativa porcentual*.]
+
+#defi("Frecuencia acumulada creciente")[Es la cantidad de datos que tienen un valor *menor o igual* que el de la fila $j$: $F_j = sum_(i=1)^j f_i$.]
+
+También puede definirse como la cantidad de datos *menores que* el valor de la fila, por lo que el encabezado debe decir cuál se usa. Si se acumula en el otro sentido (cuántos datos tienen un valor *mayor que* el de la fila, o *al menos* ese valor), la frecuencia acumulada es *decreciente*. Acumular solo tiene sentido cuando las categorías tienen un orden.
 
 #prop("Las frecuencias relativas suman 1", [Para cualquier tabla con $k$ categorías y $n$ datos, $sum_(i=1)^k h_i = 1$.],
   (
@@ -149,7 +169,7 @@ Cuando una variable cuantitativa toma muchos valores distintos, los valores se a
 
 #formula([Regla de Sturges], $K = [1 + 3,322 dot log_(10) n]$ )
 
-donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. Los corchetes simbolizan la parte entera, y la amplitud se elige de modo que los límites sean valores accesibles de leer.
+donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. Los corchetes simbolizan la parte entera, y la amplitud se elige de modo que los límites sean valores accesibles de leer. La expresión es equivalente a $K = [1 + log_2 n]$: como $3,322 approx 1 \/ log_(10) 2$, por la propiedad de cambio de base $3,322 dot log_(10) n approx log_(10) n \/ log_(10) 2 = log_2 n$, que también puede calcularse como $ln n \/ ln 2$.
 
 #ejemplo("Observatorio de empleo")[Se registró el salario bruto (en miles de \$) de 150 asalariados registrados de una rama de actividad de la provincia en septiembre de 2026. El menor salario fue de 612 y el mayor, de 2.985. Con la regla de Sturges, $K = [ 1 + 3,322 dot log_(10) 150]$ , es decir, 8 intervalos. Como los datos van de 612 a 2.985, se toman intervalos de amplitud 300 desde 600 hasta 3.000: $(3.000 - 600) \/ 8 = 300$.
 #tabla(([Salario bruto (miles de \$)], [Cantidad de asalariados], [% de asalariados], [Cantidad de asalariados con menor salario]), ([\[600 ; 900)], [9], [6,0], [0]), ([\[900 ; 1.200)], [21], [14,0], [9]), ([\[1.200 ; 1.500)], [34], [22,7], [30]), ([\[1.500 ; 1.800)], [31], [20,7], [64]),
@@ -173,6 +193,17 @@ El gráfico adecuado depende del tipo de dato. Como las tablas, todo gráfico de
     ([Cuantitativos agrupados], [Histograma y polígono / ojiva], [El área es proporcional a la frecuencia / frecuencias acumuladas]),
   titulo: [Gráficos adecuados según el tipo de datos], fuente: [Cátedra de Estadística, FCE-UNL.], alinear: (left, left, left), columnas: (3.4cm, 4.4cm, 1fr))
 
+#ejemplo("Cámara empresaria: sectores y barras simples")[
+#figura([Distribución de las pymes industriales asociadas a una cámara empresaria santafesina según expectativa de ventas para el próximo trimestre. Septiembre de 2026],
+  columnas(
+    torta((("Caerán", 35), ("Se mantendrán", 40), ("Crecerán", 25))),
+    barras(([Caerán], [Se mantendrán], [Crecerán]), (35, 40, 25),
+      ylab: [% de pymes], max: 50, paso: 10, ancho: 6.4cm, alto: 3.8cm, dec: 1),
+    anchos: (1fr, 1fr), alinear: horizon),
+  fuente: [Encuesta de coyuntura de la cámara (datos ficticios).])
+
+#lectura[Los dos gráficos muestran la misma distribución de las 60 pymes industriales. En el de sectores, el ángulo de cada porción es proporcional al porcentaje de pymes; en el de barras, la altura. Las barras permiten comparar mejor categorías con porcentajes parecidos (35 % y 40 %) y respetan el orden de la variable ordinal.]]
+
 #ejemplo("Cámara empresaria: barras comparadas")[
 #figura([Distribución de las pymes asociadas a una cámara empresaria santafesina según expectativa de ventas para el próximo trimestre, por sector. Septiembre de 2026],
   barras(("Caerán", "Se mantendrán", "Crecerán"), (35, 40, 25), (20, 45, 35),
@@ -193,11 +224,11 @@ El gráfico adecuado depende del tipo de dato. Como las tablas, todo gráfico de
 #subsec[Histograma con clases heterogéneas: la densidad]
 En un histograma, *el área de cada rectángulo es proporcional a la frecuencia*. Si las clases son homogéneas, la altura puede ser la frecuencia (o el porcentaje), porque todas las bases son iguales. Si no lo son, la altura debe ser la *densidad de clase*.
 
-#formula([Densidad de clase], $d_i = f_i / A_i quad "o, en porcentaje," quad d_i = (100 dot h_i) / A_i$)
+#formula([Densidad de clase], $d_i = f_i / A_i quad "o, en porcentaje," quad d_i = (100 dot h_i) / A_i$)<f-densidad>
 
 #prop("Propiedad del área", [En un histograma construido con la densidad porcentual, el área total es 100 y el área de cada rectángulo es el porcentaje de datos de su clase, cualesquiera sean las amplitudes.],
   (
-    ($"Área"_i = d_i dot A_i = (100 dot h_i) / A_i dot A_i$, [Área de un rectángulo; definición de densidad (1-2)]),
+    ($"Área"_i = d_i dot A_i = (100 dot h_i) / A_i dot A_i$, [Área de un rectángulo; definición de densidad @f-densidad]),
     ($= 100 dot h_i$, [Simplificación ($A_i > 0$)]),
     ($sum_(i=1)^K "Área"_i = 100 sum_(i=1)^K h_i = 100 quad square$, [Linealidad de la sumatoria; las frecuencias relativas suman 1]),
   ))
@@ -234,7 +265,7 @@ Con inflación, un mismo peso compra menos a medida que pasa el tiempo. Un monto
   ), cierre: [De aquí, $r = (n - pi) \/ (1 + pi)$: la resta $n - pi$ es una buena aproximación de $r$ solo cuando la inflación es baja.])
 
 #ejemplo("Consultora")[El salario varió $n = 1.380 \/ 1.100 - 1 approx 0,2545$ (25,5 %). Los precios al consumidor subieron un 31,5 % entre diciembre de 2024 y diciembre de 2025 (INDEC), de modo que
-$ r = 1,2545 / 1,315 - 1 approx -0,046 . $
+$ r = ("1,2545") / ("1,315") - 1 approx -0,046 . $
 
 #lectura[El salario real cayó un 4,6 %. La resta $25,5 - 31,5 = -6$ puntos exagera la caída, porque con una inflación del 31,5 % la aproximación $r approx n - pi$ deja de ser buena.]]
 
@@ -246,14 +277,19 @@ $ r = 1,2545 / 1,315 - 1 approx -0,046 . $
 
 En lo que sigue, $x_1, dots, x_n$ son los datos observados y $x_((1)) <= x_((2)) <= dots <= x_((n))$, el lote ordenado (estadísticos de orden).
 
-#defi("Modo (Mo)")[Es el valor de la variable que se presenta con mayor frecuencia. Puede haber más de uno, se puede calcular en cualquier escala de medición y puede no ser representativo.]
+#defi("Moda (Mo)")[Es el valor de la variable que se presenta con mayor frecuencia.]
 
-#defi("Mediana (Me)")[Es el valor que ocupa la posición central del lote ordenado. Se puede calcular desde la escala ordinal y no se ve afectada por valores extremos.]
+Puede haber más de una moda o ser única. Se puede calcular en cualquier escala de medición, y puede no ser representativa del lote.
 
-#defi("Media aritmética")[Es el promedio aritmético de los datos. Requiere escala numérica y es afectada por valores extremos.]
+#defi("Mediana (Me)")[Es el valor que ocupa la posición central del lote ordenado:
+#formula([Posición de la mediana], $Pos Me = (n + 1) / 2$)<f-pos-me>]
 
-#formula([Media aritmética], $overline(x) = 1/n sum_(i=1)^n x_i$)
-#formula([Posición de la mediana], $Pos Me = (n + 1) / 2$)
+Si $n$ es impar, la posición es un número entero y la mediana es el dato que ocupa esa posición: con $n = 9$, $Me = x_((5))$. Si $n$ es par, la posición cae entre dos datos y la mediana es el promedio de los dos valores centrales: con $n = 10$, $Pos Me = 5,5$ y $Me = (x_((5)) + x_((6))) \/ 2$. Es la misma interpolación que se usa para los percentiles (sección 1.9). La mediana se puede calcular desde la escala ordinal y no se ve afectada por valores extremos.
+
+#defi("Media aritmética")[Es el promedio aritmético de los datos: la suma de todos los datos dividida por la cantidad de datos.
+#formula([Media aritmética], $overline(x) = 1/n sum_(i=1)^n x_i$)<f-media>]
+
+La media requiere escala numérica y es afectada por valores extremos.
 
 #ejemplo("Cámara empresaria")[Facturación anual (en millones de \$) de las nueve pymes metalúrgicas asociadas a una cámara en 2025, ya ordenadas:
 #lote(120, 135, 150, 160, 170, 185, 210, 690, 1450)
@@ -267,7 +303,7 @@ La media es $overline(x) = 3.270 \/ 9 approx 363,3$ millones. La posición de la
   (
     ($sum_(i=1)^n (x_i - overline(x)) = sum_(i=1)^n x_i - sum_(i=1)^n overline(x)$, [Linealidad de la sumatoria]),
     ($= sum_(i=1)^n x_i - n dot overline(x)$, [$overline(x)$ es constante: se suma $n$ veces]),
-    ($= sum_(i=1)^n x_i - n dot 1/n sum_(i=1)^n x_i = 0 quad square$, [Definición de media (1-3)]),
+    ($= sum_(i=1)^n x_i - n dot 1/n sum_(i=1)^n x_i = 0 quad square$, [Definición de media @f-media]),
   ), cierre: [La media es el *punto de equilibrio* del lote. Consecuencia: salvo que todos los datos sean iguales, siempre hay datos por debajo de la media.])
 
 #prop("La media minimiza la suma de los desvíos cuadráticos", [La función $g(c) = sum_(i=1)^n (x_i - c)^2$ alcanza su mínimo absoluto en $c = overline(x)$.],
@@ -294,9 +330,9 @@ $ overline(x) = 1.200 / 2.000 dot 950 + 800 / 2.000 dot 1.240 = 570 + 496 = 1.06
 Con la tabla agrupada, cada intervalo se trata como un grupo cuyos datos se resumen en su marca de clase: por la proposición anterior, la media es el promedio ponderado de las marcas de clase. El resultado es una *aproximación*.
 
 #formula([Media], caso: [datos agrupados], $overline(x) approx 1/n sum_(i=1)^K m_i f_i = sum_(i=1)^K m_i h_i$)
-#formula([Mediana], caso: [datos agrupados], $Me approx L_i + (n\/2 - F_(i-1)) / f_i dot A_i$)
+#formula([Mediana], caso: [datos agrupados], $Me approx L_i + (n\/2 - F_(i-1)) / f_i dot A_i$)<f-mediana-agrupados>
 
-En (1-6), $\[L_i ; L_(i+1))$ es el intervalo que contiene la posición central, $F_(i-1)$ la cantidad de datos menores que $L_i$, $f_i$ su frecuencia y $A_i$ su amplitud. La fórmula supone que los datos se reparten uniformemente dentro del intervalo.
+En @f-mediana-agrupados, $\[L_i ; L_(i+1))$ es el intervalo que contiene la posición central, $F_(i-1)$ la cantidad de datos menores que $L_i$, $f_i$ su frecuencia y $A_i$ su amplitud. La fórmula supone que los datos se reparten uniformemente dentro del intervalo.
 
 #ejemplo("Observatorio de empleo")[Con la tabla de salarios de la sección 1.5 (marcas de clase 750, 1.050, …, 2.850):
 $ sum_(i=1)^8 m_i f_i &= 750 dot 9 + 1.050 dot 21 + 1.350 dot 34 + 1.650 dot 31 \
@@ -316,6 +352,10 @@ y $overline(x) approx 249.900 \/ 150 = 1.666$ miles de pesos. Para la mediana, $
 #defi("Medida de posición")[Es aquella que caracteriza al lote de datos en cuanto a la proporción de datos que queda por debajo y por encima de ella. Son medidas de posición los percentiles, los cuartiles, los deciles y la mediana.]
 
 #defi("Percentiles, cuartiles y deciles")[Los *percentiles* son 99 valores que dividen al lote ordenado en 100 partes con aproximadamente el 1 % de los datos cada una: $P_i$ deja por debajo aproximadamente el $i$ % de los datos. Los *cuartiles* son $Q_1 = P_25$, $Q_2 = Me = P_50$ y $Q_3 = P_75$; los *deciles*, $D_j = P_(10 j)$.]
+
+#figura(none,
+  particion((25, 25, 25, 25), cortes: ($Q_1 = P_25$, $Me = P_50$, $Q_3 = P_75$), extremos: ($x_((1))$, $x_((n))$)),
+  epigrafe: [Los cuartiles dividen el lote ordenado, del menor dato $x_((1))$ al mayor $x_((n))$, en cuatro partes con aproximadamente la misma cantidad de datos.])
 
 #formula([Posición de un percentil], $Pos P_i = ((n + 1) dot i) / 100$)
 
@@ -338,12 +378,19 @@ Como $n + 1 = 20$:
 
 #pregunta("Mesa de análisis financiero")[Un bono y una acción rindieron, en promedio, un 2 % mensual durante el último año. ¿Da lo mismo invertir en cualquiera de los dos?]
 
-#defi("Rango")[Es la distancia entre el mayor y el menor valor del lote: $x_((n)) - x_((1))$. Solo usa dos datos.]
+#defi("Rango")[Es la distancia entre el mayor y el menor valor del lote: $x_((n)) - x_((1))$.]
 
-#defi("Varianza, desviación estándar y coeficiente de variación")[La *varianza* es el promedio de los cuadrados de los desvíos respecto de la media; se expresa en la unidad de la variable al cuadrado. La *desviación estándar* es su raíz cuadrada, en la unidad de la variable. El *coeficiente de variación* expresa la desviación estándar como porcentaje de la media; no tiene unidad.]
+El rango solo usa dos datos.
 
-#formula([Varianza], $s^2 = 1/n sum_(i=1)^n (x_i - overline(x))^2$)
-#formula([Desviación estándar y CV], $s = sqrt(s^2) quad quad CV = s / overline(x) dot 100 quad (overline(x) > 0)$)
+#defi("Varianza")[Es el promedio de los cuadrados de los desvíos respecto de la media:
+#formula([Varianza], $s^2 = 1/n sum_(i=1)^n (x_i - overline(x))^2$)<f-varianza>]
+
+La varianza se expresa en la unidad de la variable al cuadrado.
+
+#defi("Desviación estándar y coeficiente de variación")[La *desviación estándar* es la raíz cuadrada de la varianza; el *coeficiente de variación* expresa la desviación estándar como porcentaje de la media:
+#formula([Desviación estándar y CV], $s = sqrt(s^2) quad quad CV = s / overline(x) dot 100 quad (overline(x) > 0)$)]
+
+La desviación estándar se expresa en la unidad de la variable; el coeficiente de variación no tiene unidad.
 
 #tener[Si los datos son una muestra y la varianza se usa para estimar la de la población, se divide por $n - 1$ en lugar de $n$: $s'^2 = n \/ (n-1) dot s^2$. Por qué conviene hacerlo se demuestra en Estadística II. InfoStat informa por defecto la versión con $n - 1$; con muchos datos, la diferencia es pequeña.]
 
@@ -351,7 +398,7 @@ Como $n + 1 = 20$:
   (
     ($s^2 = 1/n sum_(i=1)^n (x_i^2 - 2 x_i overline(x) + overline(x)^2)$, [Desarrollo del cuadrado de un binomio]),
     ($= 1/n sum_(i=1)^n x_i^2 - 2 overline(x) dot 1/n sum_(i=1)^n x_i + 1/n dot n overline(x)^2$, [Linealidad de la sumatoria; constantes fuera de ella]),
-    ($= 1/n sum_(i=1)^n x_i^2 - 2 overline(x)^2 + overline(x)^2 = 1/n sum_(i=1)^n x_i^2 - overline(x)^2 quad square$, [Definición de media (1-3)]),
+    ($= 1/n sum_(i=1)^n x_i^2 - 2 overline(x)^2 + overline(x)^2 = 1/n sum_(i=1)^n x_i^2 - overline(x)^2 quad square$, [Definición de media @f-media]),
   ), cierre: [Como $s^2 >= 0$, de aquí resulta una desigualdad útil: la media de los cuadrados nunca es menor que el cuadrado de la media.])
 
 #ejemplo("Mesa de análisis financiero")[Rendimientos mensuales (%) de un bono y de una acción entre octubre de 2025 y septiembre de 2026:
@@ -389,6 +436,12 @@ Pasar de pesos a dólares, de miles a millones, o sumar un monto fijo a todos lo
 #subsec[Asimetría]
 Una distribución es *simétrica* cuando sus dos mitades son aproximadamente iguales alrededor del centro; media y mediana coinciden o están muy cerca. Es *asimétrica a la derecha* (positiva) cuando tiene una cola hacia los valores altos, como el ingreso de los hogares o la facturación de las empresas; la media queda por encima de la mediana. Es *asimétrica a la izquierda* (negativa) cuando la cola se extiende hacia los valores bajos.
 
+#columnas(
+  figura(none, histograma((0, 1, 2, 3, 4, 5, 6, 7), (2, 5, 9, 12, 9, 5, 2), ancho: 4.2cm, alto: 2.4cm, max: 12, paso: 4), epigrafe: [Simétrica]),
+  figura(none, histograma((0, 1, 2, 3, 4, 5, 6, 7), (6, 12, 9, 6, 4, 2, 1), ancho: 4.2cm, alto: 2.4cm, max: 12, paso: 4), epigrafe: [Asimétrica a la derecha]),
+  figura(none, histograma((0, 1, 2, 3, 4, 5, 6, 7), (1, 2, 4, 6, 9, 12, 6), ancho: 4.2cm, alto: 2.4cm, max: 12, paso: 4), epigrafe: [Asimétrica a la izquierda]),
+  anchos: (1fr, 1fr, 1fr))
+
 #defi("Momentos centrados")[El momento centrado de orden $r$ es $mu_r = 1/n sum_(i=1)^n (x_i - overline(x))^r$. Así, $mu_1 = 0$ (primera proposición de la sección 1.8) y $mu_2 = s^2$.]
 
 #formula([Coeficiente de asimetría], $g_1 = mu_3 / s^3 quad quad "(de Pearson:" A_P = (3 (overline(x) - Me)) / s ")"$)
@@ -407,6 +460,10 @@ La *curtosis* mide cuánto pesan las colas de la distribución (los valores alej
 
 #defi("Diagrama de caja y valores atípicos")[El diagrama de caja muestra el 50 % central de los datos en una caja de $Q_1$ a $Q_3$, dividida por la mediana. Las *colas* llegan hasta el menor y el mayor valor que no son atípicos. Un valor es *atípico* si queda fuera de $\[Q_1 - 1,5 dot RIC ; Q_3 + 1,5 dot RIC\]$: es *alejado* si está entre $1,5 dot RIC$ y $3 dot RIC$ más allá del cuartil, y *muy alejado* si está a más de $3 dot RIC$.]
 
+#figura(none,
+  caja-bigotes(4, 11, 15, 21, 29, atipicos: (37,), extremos: (46,), desde: 0, hasta: 48, rotulos: true, eje: false),
+  epigrafe: [Partes de un diagrama de caja. La caja va de $Q_1$ a $Q_3$ y la divide la mediana; cada cola llega hasta el menor o el mayor valor que no es atípico. El círculo vacío marca un valor alejado y la cruz, un valor muy alejado.])
+
 #ejemplo("Consultora de precios")[Se retoman las variaciones de los 19 rubros de la sección 1.9: $Q_1 = 1,6$, $Me = 2,2$, $Q_3 = 3,0$, mínimo 0,8 y máximo 9,8. La media es $overline(x) = 52,6 \/ 19 approx 2,77$ % y la desviación estándar, $s approx 2,04$ %.
 
 *Zonas de valores atípicos.* $RIC = 3,0 - 1,6 = 1,4$. A la izquierda, $1,6 - 1,5 dot 1,4 = -0,5$: no hay atípicos. A la derecha, los valores alejados están entre $3,0 + 1,5 dot 1,4 = 5,1$ y $3,0 + 3 dot 1,4 = 7,2$: *6,4 es alejado*; por encima de 7,2, *9,8 es muy alejado*. La cola derecha llega hasta 3,6, el mayor valor no atípico.
@@ -416,7 +473,7 @@ La *curtosis* mide cuánto pesan las colas de la distribución (los valores alej
 #figura([Distribución de la variación mensual de precios de los rubros de una canasta relevada por una consultora. Septiembre de 2026],
   caja-bigotes(0.8, 1.6, 2.2, 3.0, 3.6, atipicos: (6.4,), extremos: (9.8,), desde: 0, hasta: 10, paso: 1,
     color-mediana: "acento", xlab: [Variación mensual de precios (%)]),
-  fuente: [Relevamiento de la consultora (datos ficticios).], obs: [○ valor alejado · ● valor muy alejado.])
+  fuente: [Relevamiento de la consultora (datos ficticios).])
 
 #lectura[La mitad central de los rubros aumentó entre 1,6 % y 3,0 %. La distribución es fuertemente asimétrica a la derecha ($g_1 > 0$, media mayor que la mediana) y leptocúrtica ($g_2 > 0$): dos rubros con aumentos muy por encima del resto concentran la cola. Antes de concluir, hay que volver a la fuente: si los aumentos son reales (por ejemplo, una actualización de tarifas), indican un cambio de precios relativos que el promedio por sí solo no muestra.]]
 
@@ -501,9 +558,9 @@ Como $C$ nunca alcanza el valor 1, conviene compararlo con su máximo posible: e
 #subsec[Asociación entre variables ordinales: coeficiente de Spearman]
 Cuando las dos variables son al menos ordinales, se puede analizar si los *órdenes* coinciden: si a mayor rango en una variable corresponde mayor rango en la otra.
 
-#formula([Coeficiente de correlación por rangos de Spearman], $r_s = 1 - (6 sum_(i=1)^n d_i^2) / (n (n^2 - 1)) quad "con" quad d_i = "rango"(x_i) - "rango"(y_i)$)
+#formula([Coeficiente de correlación por rangos de Spearman], $r_s = 1 - (6 sum_(i=1)^n d_i^2) / (n (n^2 - 1)) quad "con" quad d_i = "rango"(x_i) - "rango"(y_i)$)<f-spearman>
 
-$r_s$ va de −1 (órdenes exactamente inversos) a 1 (órdenes idénticos); cerca de 0 indica que no hay asociación monótona. La fórmula (1-15) vale cuando no hay empates.
+$r_s$ va de −1 (órdenes exactamente inversos) a 1 (órdenes idénticos); cerca de 0 indica que no hay asociación monótona. La fórmula @f-spearman vale cuando no hay empates.
 
 #ejemplo("Ministerio de economía provincial")[Ranking de ocho departamentos de una provincia (A a H) según el salario medio del empleo registrado y según la tasa de empleo registrado, en 2025 (1 = mayor valor):
 #tabla(([Departamento], [A], [B], [C], [D], [E], [F], [G], [H]), ([Rango por salario medio], [3], [2], [5], [4], [6], [1], [7], [8]), ([Rango por tasa de empleo registrado], [3], [1], [6], [2], [4], [5], [8], [7]), ([$d_i$], [0], [1], [−1], [2], [2], [−4], [−1], [1]), ([$d_i^2$], [0], [1], [1], [4], [4], [16], [1], [1]),

@@ -128,7 +128,7 @@
 En la unidad anterior, el análisis se centró en una variable por vez. Sin embargo, la mayoría de las preguntas que se plantean en la gestión de una organización involucran al menos dos variables: ¿se relaciona el tiempo de entrega con la distancia recorrida?, ¿se asocian los resultados de una capacitación con las ventas posteriores?, ¿varía el medio de pago elegido según la zona de residencia? En esta unidad se estudian herramientas para describir y medir la relación entre dos variables y para estimar los valores de una a partir de los de la otra. También se analizan los alcances y los límites de esas herramientas, en particular la distinción entre una relación estadística y una relación de causalidad.
 
 #resultados(
-  [Distinguir relaciones determinísticas (causa- efecto) y estadísticas, e identificar la variable explicativa y la explicada en problemas de gestión de distintas organizaciones.],
+  [Distinguir relaciones determinísticas (causa-efecto) y estadísticas, e identificar la variable explicativa y la explicada en problemas de gestión de distintas organizaciones.],
   [Interpretar diagramas de dispersión y estimar con software la recta de regresión por el método de mínimos cuadrados.],
   [Interpretar en contexto la pendiente, la ordenada al origen y las estimaciones, reconociendo los límites de la extrapolación.],
   [Evaluar la bondad del ajuste con el error estándar de estimación, el coeficiente de determinación y el coeficiente de correlación, y analizar los supuestos del modelo con gráficos de residuos.],
@@ -147,9 +147,11 @@ En la unidad anterior, el análisis se centró en una variable por vez. Sin emba
 
 #pregunta("Empresa de logística")[Una empresa de logística quiere informar a sus clientes cuánto va a tardar un envío según la distancia. ¿Puede saberlo con certeza?]
 
-Algunas relaciones entre variables pueden expresarse mediante una función. Si la empresa cobra un cargo fijo de \$ 1.500 más \$ 300 por kilómetro, el costo $C$ de un envío queda completamente determinado por la distancia $X$: $C = 1.500 + 300 X$, y un envío de 10 km cuesta siempre \$ 4.500. El tiempo de entrega, en cambio, no queda determinado por la distancia: dos envíos de 10 km pueden demorar tiempos distintos según el tránsito, el horario, las condiciones climáticas o la demora en la recepción.
+Algunas relaciones entre variables pueden expresarse mediante una función. Si la empresa cobra un cargo fijo de \$ 1.500 más \$ 300 por kilómetro, el costo $C$ de un envío queda completamente determinado por la distancia $X$: 
+$  C = 1.500 + 300 X, $ 
+y un envío de 10 km cuesta siempre \$ 4.500. El tiempo de entrega, en cambio, no queda determinado por la distancia: dos envíos de 10 km pueden demorar tiempos distintos según el tránsito, el horario, las condiciones climáticas o la demora en la recepción.
 
-#concepto("Relación determinística y relación estadística")[Entre dos variables $X$ e $Y$ existe una *relación determinística* (o funcional) cuando puede expresarse como $Y = f(X)$: a cada valor de $X$ le corresponde un único valor de $Y$. Existe una *relación estadística* cuando, para un mismo valor de $X$, la variable $Y$ puede tomar distintos valores. En ese caso, la relación describe el comportamiento promedio de $Y$ para cada valor de $X$, y puede expresarse como $Y = f(X) + epsilon$, donde $epsilon$ representa la variabilidad de $Y$ que no se explica por $X$.]
+#defi("Relación determinística y relación estadística")[Entre dos variables $X$ e $Y$ existe una *relación determinística* (o funcional) cuando puede expresarse como $Y = f(X)$: a cada valor de $X$ le corresponde un único valor de $Y$. Existe una *relación estadística* cuando, para un mismo valor de $X$, la variable $Y$ puede tomar distintos valores. En ese caso, la relación describe el comportamiento promedio de $Y$ para cada valor de $X$, y puede expresarse como $Y = f(X) + epsilon$, donde $epsilon$ representa la variabilidad de $Y$ que no se explica por $X$.]
 
 Esa variabilidad es la que hace que el problema requiera un tratamiento estadístico y no solo matemático. La recta que se estimará no proporciona el tiempo de entrega de un envío en particular, sino una estimación del tiempo promedio para cada distancia, que debe acompañarse de una medida de su error.
 
@@ -161,7 +163,7 @@ Esa variabilidad es la que hace que el problema requiera un tratamiento estadís
 
 #pregunta("Gestión pública")[Un municipio registra cada mes la cantidad de inspectores en la calle y la cantidad de reclamos por obras sin habilitación. ¿Cuál de las dos variables explica a la otra?]
 
-#defi("Variable explicativa y variable explicada")[La *variable explicativa* ($X$), también llamada independiente, es la que se conoce o se fija primero y se usa para estimar. La *variable explicada* ($Y$), también llamada dependiente, es la que interesa anticipar.]
+#defi("Variable explicativa y variable explicada")[La *variable explicativa*, también llamada independiente, es la que se conoce o se fija primero y se usa para estimar; comúnmente se denota mediante $X$. La *variable explicada*, también llamada dependiente, es la que interesa anticipar; comúnmente se denota mediante $Y$.]
 
 #tabla(([Organización], [Variable explicativa (X)], [Variable explicada (Y)]), ([Empresa de logística], [Distancia del envío (km)], [Tiempo de entrega (min)]),
     ([Hospital público], [Temperatura máxima del día (°C)], [Consultas en la guardia]),
@@ -174,9 +176,13 @@ Cuando sobre cada unidad experimental se observan dos variables, cada observaci�
 
 #defi("Población y muestra bivariada")[La *población estadística bivariada* es el conjunto de todos los pares de valores $(x ; y)$ de dos variables, observadas sobre cada una de las unidades experimentales de la población en estudio, definidas en tiempo y espacio. Una *muestra bivariada* de tamaño $n$ es un subconjunto de esos pares: $(x_1 ; y_1), (x_2 ; y_2), dots, (x_n ; y_n)$.]
 
-#defi("Diagrama de dispersión")[Es la representación gráfica, en un sistema de ejes cartesianos, de los pares de valores $(x_i ; y_i)$ de una muestra o población bivariada. La variable explicativa se ubica en el eje horizontal y la variable explicada, en el eje vertical; cada punto representa una unidad experimental.]
+#defi("Diagrama de dispersión")[Es un gráfico en un sistema de ejes cartesianos en el que cada unidad experimental de una muestra o población bivariada se representa con un punto. La variable explicativa se ubica en el eje horizontal y la variable explicada, en el eje vertical: el punto de la unidad $i$ tiene abscisa $x_i$ y ordenada $y_i$. El conjunto de los $n$ puntos forma una *nube* que muestra cómo se comportan los valores de $Y$ a medida que cambian los de $X$.]
 
 El diagrama de dispersión es el primer paso del análisis: permite explorar si existe una relación entre las variables, cuál es su sentido y su forma, qué tan dispersos están los puntos alrededor de esa tendencia y si hay valores que se apartan del resto. A partir de esa exploración se decide qué modelo conviene ajustar.
+
+#defi("Relación directa e inversa")[Una relación es *directa* cuando, al aumentar los valores de $X$, los de $Y$ tienden a aumentar, e *inversa* cuando, al aumentar los valores de $X$, los de $Y$ tienden a disminuir.]
+
+En una relación directa, la nube de puntos sube de izquierda a derecha; en una inversa, baja. El precio de un producto y la cantidad vendida, por ejemplo, suelen tener una relación inversa.
 
 #ejemplo("Empresa de logística")[Una empresa de logística de la ciudad de Santa Fe registró la distancia y el tiempo de entrega de 10 envíos realizados el 12 de octubre de 2026.
 
@@ -191,31 +197,42 @@ El diagrama de dispersión es el primer paso del análisis: permite explorar si 
 
 #lectura[A mayores distancias corresponden, en general, mayores tiempos de entrega: la relación es *directa*. Sin embargo, envíos de distancias similares registran tiempos distintos (por ejemplo, el envío de 8 km demoró menos que el de 7 km), lo que pone de manifiesto la variabilidad propia de una relación estadística.]]
 
-#tener[Una relación es *directa* cuando, al aumentar los valores de $X$, los de $Y$ tienden a aumentar (como en la logística), e *inversa* cuando los valores de $Y$ tienden a disminuir (por ejemplo, el precio de un producto y la cantidad vendida).]
-
 #sec("2.3", [La recta de regresión: el método de mínimos cuadrados], min: 25)
 
 #pregunta("Empresa de logística")[Cada persona que traza «a ojo» una recta sobre la nube obtiene una distinta. ¿Cómo decidir cuál es la mejor?]
 
+//poner enlace
 #recurso([Mi recta, a ojo], "https://aula-virtual/pegar-enlace-mi-recta-a-ojo", etiqueta: ([ACTIVIDAD], [PREVIA \ INDIVIDUAL]))[Antes de la clase 1: ubicar a ojo la mejor recta para los datos de Grano Litoral, anotar el criterio y el error de una estimación, y subir el registro al Espacio Colaborativo.]
 
+//poner enlace
 #recurso([¿Dónde va la recta?], "https://aula-virtual/pegar-enlace-donde-va-la-recta", etiqueta: ([AULA VIRTUAL], [PÁGINA \ INTERACTIVA]))[Se trabaja en grupos en la clase 1: comparar las rectas a ojo, probar distintas formas de medir el error y encontrar la recta de menor error cuadrático.]
 
 Para comparar rectas es necesario medir el error que comete cada una. Para cada unidad experimental, la recta proporciona un valor estimado $hat(y)_i$; la diferencia entre el valor observado y el estimado es el error.
 
 #defi("Error o residuo")[Es la diferencia entre el valor observado de la variable explicada y el valor que estima la recta: $e_i = y_i - hat(y)_i$. Es positivo cuando la recta estima de menos y negativo cuando estima de más.]
 
+#figura([Errores de una recta trazada a ojo, $hat(Y) = 18 + 1,7 X$, para 10 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
+  dispersion(LP, recta: (18, 1.7), residuos: true, xmin: 0, xmax: 20, xpaso: 2, ymin: 0, ymax: 60, ypaso: 10,
+    ancho: 10cm, alto: 4.6cm, xlab: [X: distancia del envío (km)], ylab: [Y: tiempo de entrega (min)], radio: 3pt),
+  fuente: [Sistema de seguimiento de envíos de la empresa (datos ficticios).],
+  obs: [Cada segmento vertical es el error $e_i$ de un envío: por encima de la recta, el error es positivo; por debajo, negativo.])
+
 La suma de los errores no constituye un criterio adecuado: los errores positivos y negativos se compensan, y toda recta que pase por el punto $(overline(X) ; overline(Y))$ tiene suma de errores igual a cero, aun cuando ajuste mal a los datos. Por esta razón, se consideran los errores elevados al cuadrado.
 
 #defi("Método de mínimos cuadrados ordinarios")[Es el método que elige, entre todas las rectas posibles, la que hace mínima la suma de los errores al cuadrado, $sum_(i=1)^n e_i^2$. Esa recta es única y se llama *recta de regresión muestral*.]
 
 #formula([Recta de regresión muestral], $hat(Y) = a + b X$)
-#formula([Pendiente], $b = (sum_(i=1)^n (x_i - overline(X))(y_i - overline(Y))) / (sum_(i=1)^n (x_i - overline(X))^2) = (sum_(i=1)^n x_i y_i - n overline(X) thin overline(Y)) / (sum_(i=1)^n x_i^2 - n overline(X)^2)$)
-#formula([Ordenada al origen], $a = overline(Y) - b overline(X)$)
+#formula([Pendiente], $b = (sum_(i=1)^n (x_i - overline(X))(y_i - overline(Y))) / (sum_(i=1)^n (x_i - overline(X))^2) = (sum_(i=1)^n x_i y_i - n overline(X) thin overline(Y)) / (sum_(i=1)^n x_i^2 - n overline(X)^2)$)<f-pendiente>
+#formula([Ordenada al origen], $a = overline(Y) - b overline(X)$)<f-ordenada>
 
-Las fórmulas (2-2) y (2-3) se obtienen al derivar $sum_(i=1)^n e_i^2$ con respecto a $a$ y a $b$, e igualar a cero (las *ecuaciones normales*). De (2-3) se deduce que la recta de mínimos cuadrados pasa siempre por el punto $(overline(X) ; overline(Y))$.
+Las fórmulas @f-pendiente y @f-ordenada se obtienen al derivar $sum_(i=1)^n e_i^2$ con respecto a $a$ y a $b$, e igualar a cero. De @f-ordenada se deduce que la recta de mínimos cuadrados pasa siempre por el punto $(overline(X) ; overline(Y))$.
 
-#ejemplo("Empresa de logística")[Con los 10 envíos: $n = 10$, $sum_(i=1)^n x_i = 94$, $sum_(i=1)^n y_i = 334$, $sum_(i=1)^n x_i y_i = 3.566$ y $sum_(i=1)^n x_i^2 = 1.120$. Entonces $overline(X) = 9,4$ km y $overline(Y) = 33,4$ min.
+#ejemplo("Empresa de logística")[Con los 10 envíos: 
+$ 
+n = 10,quad sum_(i=1)^n x_i = 94,quad sum_(i=1)^n y_i = 334,quad sum_(i=1)^n x_i y_i = 3.566 quad "y" quad sum_(i=1)^n x_i^2 = 1.120
+$
+
+Entonces $overline(X) = 9,4$ km y $overline(Y) = 33,4$ min.
 $ b = (3.566 - 10 dot 9,4 dot 33,4) / (1.120 - 10 dot 9,4^2) = (426,4) / (236,4) approx 1,804 $
 $ a = 33,4 - 1,804 dot 9,4 approx 16,45 $
 La recta de regresión muestral es $hat(Y) = 16,45 + 1,80 X$.
@@ -260,14 +277,15 @@ La recta de regresión muestral es $hat(Y) = 16,45 + 1,80 X$.
 
 La suma de los errores al cuadrado, $sum_(i=1)^n e_i^2$, se expresa en unidades al cuadrado (minutos al cuadrado) y crece con la cantidad de datos, por lo que no resulta adecuada para comunicar ni para comparar. Para expresar el error en las unidades de $Y$ se calcula el error estándar de estimación.
 
-#defi("Error estándar de estimación")[Mide la dispersión de los valores observados alrededor de la recta de regresión. Está en las unidades de la variable explicada.]
+#defi("Error estándar de estimación")[Es la raíz cuadrada de la suma de los errores al cuadrado dividida por $n - 2$:
+#formula([Error estándar de estimación], $S_e = sqrt((sum_(i=1)^n e_i^2) / (n - 2))$)]
 
-#formula([Error estándar de estimación], $S_e = sqrt((sum_(i=1)^n e_i^2) / (n - 2))$)
+El error estándar de estimación mide la dispersión de los valores observados alrededor de la recta de regresión, y está en las unidades de la variable explicada. Se divide por $n - 2$ porque, para calcular los residuos, se estimaron dos parámetros ($a$ y $b$) con los mismos datos: con solo dos puntos, la recta pasa por ambos y no queda información disponible para medir el error.
 
-Se divide por $n - 2$ porque, para calcular los residuos, se estimaron dos parámetros ($a$ y $b$) con los mismos datos: con solo dos puntos, la recta pasa por ambos y no queda información disponible para medir el error.
-
-#ejemplo("Empresa de logística")[$S_e = sqrt(129\,29 \/ 8) approx 4,02$ minutos.
-
+#ejemplo("Empresa de logística")[
+$ 
+S_e = sqrt(129\,29 \/ 8) approx 4,02 "minutos."
+$
 #lectura[Los tiempos de entrega observados se apartan de los estimados por la recta, en promedio, alrededor de 4 minutos. Al informar un tiempo estimado, la empresa debe considerar ese margen, que resulta moderado en relación con tiempos de entrega de entre 20 y 52 minutos.]]
 
 #tener[Usamos la notación $S_e$ para no confundir el error estándar de estimación con la covarianza. Excel lo informa como «Error típico» y lo calcula con la función ERROR.TIPICO.XY.]
@@ -278,13 +296,15 @@ Se divide por $n - 2$ porque, para calcular los residuos, se estimaron dos pará
 
 Se requiere una medida relativa, sin unidades. La idea consiste en comparar el error de la recta con el que se cometería sin utilizar $X$: si para estimar el tiempo de entrega se prescindiera de la distancia, la mejor estimación sería el promedio $overline(Y)$.
 
-#defi("Variación total, explicada y no explicada")[La *variación total* (SST) mide cuánto varían los valores observados alrededor de su media. La *variación explicada* (SSR) es la parte debida a la relación con $X$. La *variación no explicada* (SSE) es la parte debida a otros factores.]
+#defi("Variación total, explicada y no explicada")[La *variación total* (SST) es la suma de los cuadrados de los desvíos de los valores observados respecto de su media. La *variación explicada* (SSR) es la suma de los cuadrados de los desvíos de los valores estimados por la recta respecto de esa media. La *variación no explicada* (SSE) es la suma de los errores al cuadrado. La variación total es la suma de las otras dos:
+#formula([Descomposición de la variación], $underbrace(sum_(i=1)^n (y_i - overline(Y))^2, "SST") = underbrace(sum_(i=1)^n (hat(y)_i - overline(Y))^2, "SSR") + underbrace(sum_(i=1)^n (y_i - hat(y)_i)^2, "SSE")$)]
 
-#formula([Descomposición de la variación], $underbrace(sum_(i=1)^n (y_i - overline(Y))^2, "SST") = underbrace(sum_(i=1)^n (hat(y)_i - overline(Y))^2, "SSR") + underbrace(sum_(i=1)^n (y_i - hat(y)_i)^2, "SSE")$)
+La variación total mide cuánto varían los valores observados alrededor de su media; la explicada es la parte debida a la relación con $X$, y la no explicada, la parte debida a otros factores.
 
-#defi("Coeficiente de determinación")[Mide la proporción de la variación total de la variable explicada que es explicada por la variación de la variable explicativa, en el modelo lineal. Toma valores entre 0 y 1 (o entre 0 % y 100 %).]
+#defi("Coeficiente de determinación")[Es el cociente entre la variación explicada y la variación total:
+#formula([Coeficiente de determinación], $r^2 = "SSR" / "SST" = 1 - "SSE" / "SST"$)]
 
-#formula([Coeficiente de determinación], $r^2 = "SSR" / "SST" = 1 - "SSE" / "SST"$)
+El coeficiente de determinación mide la proporción de la variación total de la variable explicada que es explicada por la variación de la variable explicativa, en el modelo lineal. Toma valores entre 0 y 1 (o entre 0 % y 100 %).
 
 #ejemplo("Empresa de logística y cooperativa textil")[En la logística, SST $= 898,4$ y SSE $= 129,29$, de modo que $r^2 = 1 - 129,29 \/ 898,4 approx 0,856$. En la cooperativa textil, con 10 asociados, SST $= 410,9$ y SSE $= 346,3$: $r^2 approx 0,157$.
 
@@ -296,9 +316,10 @@ Se requiere una medida relativa, sin unidades. La idea consiste en comparar el e
 
 #pregunta("Tienda online")[La inversión en publicidad digital y los pedidos de una tienda online, ¿qué tan fuerte es su relación? ¿Y en qué sentido?]
 
-#defi("Coeficiente de correlación lineal")[Mide la intensidad y el sentido de la relación lineal entre dos variables numéricas. Toma valores entre $-1$ y $1$: los valores $-1$ y $1$ indican correlación perfecta; los cercanos a 0, correlación débil; los negativos, relación inversa; los positivos, relación directa.]
+#defi("Coeficiente de correlación lineal")[Es el cociente entre la suma de los productos de los desvíos de $X$ y de $Y$ respecto de sus medias y la raíz cuadrada del producto de las sumas de sus desvíos al cuadrado:
+#formula([Coeficiente de correlación lineal], $r = (sum_(i=1)^n (x_i - overline(X))(y_i - overline(Y))) / sqrt(sum_(i=1)^n (x_i - overline(X))^2 dot sum_(i=1)^n (y_i - overline(Y))^2)$)]
 
-#formula([Coeficiente de correlación lineal], $r = (sum_(i=1)^n (x_i - overline(X))(y_i - overline(Y))) / sqrt(sum_(i=1)^n (x_i - overline(X))^2 dot sum_(i=1)^n (y_i - overline(Y))^2)$)
+El coeficiente de correlación lineal mide la intensidad y el sentido de la relación lineal entre dos variables numéricas. Toma valores entre $-1$ y $1$: los valores $-1$ y $1$ indican correlación perfecta; los cercanos a 0, correlación débil; los negativos, relación inversa; los positivos, relación directa.
 
 En la regresión lineal simple, el valor absoluto de $r$ es la raíz cuadrada de $r^2$, y su signo es el mismo que el de la pendiente $b$.
 
@@ -403,11 +424,11 @@ $ C = sqrt((123\,97) / (123\,97 + 400)) approx 0,49 wide C_"máx" = sqrt(2 \/ 3)
 
 Cuando las dos variables están medidas en escala ordinal, o una es ordinal y la otra numérica, interesa únicamente el orden. Los valores se reemplazan por sus *rangos* (el lugar que ocupan en el ordenamiento) y se mide la concordancia entre ambos ordenamientos.
 
-#defi("Coeficiente de correlación por rangos de Spearman")[Mide la intensidad y el sentido de la concordancia entre los órdenes de dos variables. Es el coeficiente de correlación lineal aplicado a los rangos y toma valores entre $-1$ (discordancia perfecta) y $1$ (concordancia perfecta).]
+#defi("Coeficiente de correlación por rangos de Spearman")[Es el coeficiente de correlación lineal aplicado a los rangos. Cuando no hay empates, se calcula como
+#formula([Coeficiente de Spearman], $r_s = 1 - (6 sum_(i=1)^n d_i^2) / (n (n^2 - 1))$)<f-spearman>
+donde $d_i$ es la diferencia entre los rangos de la unidad $i$ en las dos variables.]
 
-#formula([Coeficiente de Spearman], $r_s = 1 - (6 sum_(i=1)^n d_i^2) / (n (n^2 - 1))$)
-
-donde $d_i$ es la diferencia entre los rangos de la unidad $i$ en las dos variables.
+El coeficiente de Spearman mide la intensidad y el sentido de la concordancia entre los órdenes de dos variables, y toma valores entre $-1$ (discordancia perfecta) y $1$ (concordancia perfecta).
 
 #ejemplo("Fundación")[
 #tabla(([Proyecto], [Evaluadora 1], [Evaluador 2], [$d_i$], [$d_i^2$]), ([A], [1], [2], [−1], [1]), ([B], [2], [1], [1], [1]), ([C], [3], [4], [−1], [1]), ([D], [4], [3], [1], [1]),
@@ -419,7 +440,7 @@ $ r_s = 1 - (6 dot 14) / (8 (64 - 1)) = 1 - 84 / 504 approx 0,83 $
 
 #lectura[Existe una concordancia alta entre los dos evaluadores: ordenan los proyectos de manera similar. La fundación cuenta con evidencia de que los criterios de evaluación se aplican de forma consistente.]]
 
-#tener[Cuando hay empates, a cada valor empatado se le asigna el promedio de los rangos que ocupan (si dos valores comparten los lugares 2 y 3, a ambos les corresponde 2,5). Con empates la fórmula (2-13) es aproximada; el valor exacto se obtiene calculando $r$ entre los rangos. En Excel: JERARQUIA.MEDIA para los rangos y COEF.DE.CORREL entre ellos.]
+#tener[Cuando hay empates, a cada valor empatado se le asigna el promedio de los rangos que ocupan (si dos valores comparten los lugares 2 y 3, a ambos les corresponde 2,5). Con empates la fórmula @f-spearman es aproximada; el valor exacto se obtiene calculando $r$ entre los rangos. En Excel: JERARQUIA.MEDIA para los rangos y COEF.DE.CORREL entre ellos.]
 
 #video([Asociación de atributos], "https://youtu.be/b18Q8vzyzbo", dur: [3 min])[Paso a paso para armar una tabla de contingencia con una tabla dinámica, calcular las frecuencias esperadas y obtener los valores de $chi^2$ y $C$]
 

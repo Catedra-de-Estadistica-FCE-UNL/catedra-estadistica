@@ -9,7 +9,7 @@
 
 #tener(titulo: none)[Si sus datos constituyen una muestra al azar, utilice «$n$» para simbolizar el tamaño muestral en las expresiones; si sus datos constituyen una población estadística, utilice «$N$» en lugar de «$n$» para simbolizar el tamaño de la población en las fórmulas.]
 
-#formula([Regla empírica de Sturges], $k = [1 + 3,322 log_10 n]$)
+#formula([Regla empírica de Sturges], $k = [1 + 3,322 log_10 n] approx [1 + log_2 n]$)
 #formula([Media aritmética], $overline(x) = 1/n sum_(i=1)^n x_i$)
 #formula([Cuartiles], caso: [si los datos son agrupados se toma $n$ en vez de $n+1$],
   $"Posición" Q_i = (i (n+1))/4 quad "con" i = 1, 2 "y" 3$)

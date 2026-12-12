@@ -244,9 +244,11 @@ Cuando los datos son trimestrales, cuatrimestrales, mensuales o de cualquier per
 
 Para medir la variación estacional, primero hay que estimar la parte de la serie que no depende de la estación. Eso se logra con una media móvil de orden $L$: como promedia exactamente un año, cada estación aparece una sola vez y su efecto se compensa.
 
-#defi("Media móvil centrada")[Es el promedio de $L$ valores consecutivos de la serie, ubicado en el centro de esos períodos. Elimina la variación estacional y gran parte de la irregularidad, y estima la tendencia-ciclo ($T dot C$). Si $L$ es impar, el promedio ya queda centrado en un período; si $L$ es par, queda ubicado entre dos períodos y se centra promediando dos medias móviles consecutivas.]
+#defi("Media móvil centrada")[Es el promedio de $L$ valores consecutivos de la serie, ubicado en el centro de esos períodos. Si $L$ es impar, el promedio ya queda centrado en un período; si $L$ es par, queda ubicado entre dos períodos y se centra promediando dos medias móviles consecutivas. Con datos trimestrales ($L = 4$):
+#formula([Media móvil centrada (L = 4)], $"MMC"_t = ("MM"_(t - 1\/2) + "MM"_(t + 1\/2)) / 2 , quad "MM"_(t - 1\/2) = (y_(t-2) + y_(t-1) + y_t + y_(t+1)) / 4$)]
 
-#formula([Media móvil centrada (L = 4)], $"MMC"_t = ("MM"_(t - 1\/2) + "MM"_(t + 1\/2)) / 2 , quad "MM"_(t - 1\/2) = (y_(t-2) + y_(t-1) + y_t + y_(t+1)) / 4$)
+La media móvil centrada elimina la variación estacional y gran parte de la irregularidad, y estima la tendencia-ciclo ($T dot C$).
+
 #formula([Razón a la media móvil], $r_t = y_t / "MMC"_t dot 100$)
 
 Como $"MMC"_t$ estima $T dot C$, la razón $r_t$ conserva la variación estacional y la irregularidad. Para eliminar la irregularidad, se promedian las razones de una misma estación en los distintos años. Los $L$ promedios obtenidos deberían sumar $100 L$ (es decir, promediar 100 %), porque a lo largo de un año los efectos estacionales se compensan; como en general no lo hacen exactamente, se *ajustan*:
@@ -294,11 +296,11 @@ Los promedios suman 399,47 y no 400: el factor de ajuste es $400 \/ 399,47 appro
 
 #pregunta("Terminal de ómnibus")[En el segundo trimestre de 2025 salieron 192 mil pasajeros, muchos menos que en el primero. ¿Fue un mal trimestre para la terminal?]
 
-#defi("Serie desestacionalizada")[Es la serie que resulta de eliminar la variación estacional. Muestra cómo habría evolucionado la variable si no existiera el efecto de la estación, y permite comparar períodos consecutivos.]
-
+#defi("Serie desestacionalizada")[Es la serie que resulta de eliminar la variación estacional, dividiendo cada valor por el índice estacional de su estación:
 #formula([Serie desestacionalizada], $y_t^d = y_t / "IE"_j dot 100$)
+donde $"IE"_j$ es el índice estacional de la estación a la que pertenece el período $t$.]
 
-donde $"IE"_j$ es el índice estacional de la estación a la que pertenece el período $t$.
+La serie desestacionalizada muestra cómo habría evolucionado la variable si no existiera el efecto de la estación, y permite comparar períodos consecutivos.
 
 #ejemplo("Terminal de ómnibus")[Para el segundo trimestre de 2025: $y_(13)^d = 192,0 \/ 87,94 dot 100 approx 218,34$ miles de pasajeros. Para el primero: $y_(12)^d = 252,3 \/ 117,16 dot 100 approx 215,35$.
 
@@ -314,9 +316,11 @@ donde $"IE"_j$ es el índice estacional de la estación a la que pertenece el pe
 
 #pregunta("Terminal de ómnibus")[La terminal tiene que negociar los contratos de las empresas de transporte para 2026. ¿Cuántos pasajeros cabe esperar en cada trimestre?]
 
-#defi("Tendencia neta")[Es la recta de mínimos cuadrados ajustada a la serie desestacionalizada. Se llama *neta* porque se estima una vez eliminado el efecto estacional, que de otro modo distorsionaría la recta según la estación en la que comienza y termina la serie.]
+#defi("Tendencia neta")[Es la recta de mínimos cuadrados ajustada a la serie desestacionalizada:
+#formula([Tendencia neta], $hat(T) = a + b t$)]
 
-#formula([Tendencia neta], $hat(T) = a + b t$)
+Se llama *neta* porque se estima una vez eliminado el efecto estacional, que de otro modo distorsionaría la recta según la estación en la que comienza y termina la serie.
+
 #formula([Pronóstico], $hat(y)_t = hat(T)_t dot "IE"_j / 100$)
 
 La recta se calcula con las fórmulas (3-3) y (3-4), reemplazando $y_t$ por $y_t^d$. Para pronosticar, se prolonga la tendencia neta y se le devuelve el efecto de la estación multiplicando por el índice estacional correspondiente.

@@ -130,7 +130,7 @@ Gráfico adecuado: barras (horizontales o verticales) con las variaciones porcen
 + Definí la variable, su escala de medición y el tipo de dato. Respondé: ¿los datos son de una muestra o de una población? ¿De cuál?
 + Respondé: ¿qué gráfico corresponde a esta distribución?
 + Interpretá el 63 de la última columna.
-+ Obtené el modo y la mediana e interpretalos. El promedio es 1,49 créditos: respondé qué significa un valor que no es entero.
++ Obtené la moda y la mediana e interpretalas. El promedio es 1,49 créditos: respondé qué significa un valor que no es entero.
 + El director de la agencia afirma: «La mayoría de las pymes de la región nunca recibió un crédito». Señalá los dos errores de la afirmación.
 
 #solucion[
@@ -140,7 +140,7 @@ Gráfico adecuado: barras (horizontales o verticales) con las variaciones porcen
 
 #inc[c] 63 pymes (78,75 %) recibieron a lo sumo dos créditos en los últimos cuatro años.
 
-#inc[d] Modo: 1 crédito (25 pymes). Mediana: $Pos Me = 81 \/ 2 = 40,5$; los datos 40.º y 41.º valen 1, así que $Me = 1$: al menos la mitad de las pymes recibió un crédito o ninguno. El promedio de 1,49 es un valor de resumen: si los 119 créditos se repartieran por igual, a cada pyme le tocarían 1,49. Que sea mayor que la mediana refleja una leve asimetría a la derecha.
+#inc[d] Moda: 1 crédito (25 pymes). Mediana: $Pos Me = 81 \/ 2 = 40,5$; los datos 40.º y 41.º valen 1, así que $Me = 1$: al menos la mitad de las pymes recibió un crédito o ninguno. El promedio de 1,49 es un valor de resumen: si los 119 créditos se repartieran por igual, a cada pyme le tocarían 1,49. Que sea mayor que la mediana refleja una leve asimetría a la derecha.
 
 #inc[e] 1) No es «la mayoría»: el 27,5 % (22 de 80) no recibió créditos. 2) Los datos son de las pymes que se presentaron a la convocatoria, no de todas las de la región (autoselección).
 ]
@@ -178,13 +178,13 @@ Un empleado graficó la tabla así:
 #actividad(titulo: [Dos propuestas para un aumento], tiempo: [1 h], ra: (5,), ia: "rojo")
 #contexto(para: [Una cooperativa de trabajo gráfica de 60 asociados debe decidir en asamblea cómo aumentar los retiros mensuales. El consejo de administración analiza dos propuestas.])[
 #ttl[Medidas descriptivas del retiro mensual (\$) de los asociados. Octubre de 2026]
-#tabla(([Medida], [Valor (\$)]), ([Media aritmética], [1.200.000]), ([Mediana], [1.050.000]), ([Modo], [950.000]), ([Desviación estándar], [380.000]), ([Mínimo], [750.000]), ([Máximo], [2.600.000]),
+#tabla(([Medida], [Valor (\$)]), ([Media aritmética], [1.200.000]), ([Mediana], [1.050.000]), ([Moda], [950.000]), ([Desviación estándar], [380.000]), ([Mínimo], [750.000]), ([Máximo], [2.600.000]),
   filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left, right), columnas: (1fr, 3.5cm))
 #fuente[Registro contable de la cooperativa.] \
 *Propuesta A:* sumar \$ 150.000 al retiro de cada asociado. \
 *Propuesta B:* aumentar un 12,5 % el retiro de cada asociado.
 ]
-+ Sin los datos individuales, completá una tabla con el valor de cada medida (media, mediana, modo, desviación estándar, rango y coeficiente de variación) en la situación actual y con cada propuesta. Explicá qué propiedad usaste en cada caso.
++ Sin los datos individuales, completá una tabla con el valor de cada medida (media, mediana, moda, desviación estándar, rango y coeficiente de variación) en la situación actual y con cada propuesta. Explicá qué propiedad usaste en cada caso.
 + El tesorero dice: «Las dos propuestas le cuestan lo mismo a la cooperativa». Respondé: ¿tiene razón? ¿Qué medida te permite verificarlo?
 + Respondé: ¿qué propuesta reduce la desigualdad relativa entre los retiros? ¿Con qué medida lo justificás y por qué no alcanza con la desviación estándar?
 + Respondé: ¿qué propuesta preferirían los asociados que retiran menos? ¿Y los que retiran más? Argumentá qué criterio, además del estadístico, debería considerar la asamblea.
@@ -193,7 +193,7 @@ Un empleado graficó la tabla así:
 #inc[a]
 #tabla(([Medida], [Actual], [Propuesta A (+ \$ 150.000)], [Propuesta B (+ 12,5 %)]), ([Media aritmética], [1.200.000], [1.350.000], [1.350.000]),
   ([Mediana], [1.050.000], [1.200.000], [1.181.250]),
-  ([Modo], [950.000], [1.100.000], [1.068.750]),
+  ([Moda], [950.000], [1.100.000], [1.068.750]),
   ([Desviación estándar], [380.000], [380.000], [427.500]),
   ([Rango], [1.850.000], [1.850.000], [2.081.250]),
   ([Coeficiente de variación], [31,7 %], [28,1 %], [31,7 %]),

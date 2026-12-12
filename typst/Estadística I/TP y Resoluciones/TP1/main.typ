@@ -109,14 +109,14 @@ Gráfico de barras bidireccional con las variaciones reales, el cero marcado, t�
 ]
 + Definí la variable, su escala y el tipo de dato. ¿Qué gráfico corresponde?
 + Interpretá el 82 de la última columna.
-+ Calculá el modo, la mediana y la media e interpretalos. ¿Qué significa una media que no es un número entero?
++ Calculá la moda, la mediana y la media e interpretalas. ¿Qué significa una media que no es un número entero?
 + El gerente dice: «La mayoría de nuestros clientes tiene dos productos o menos». ¿Es correcto? ¿Y para todos los clientes de la cooperativa?
 #solucion[
 #inc[a] Cantidad de productos financieros contratados por los clientes de la cooperativa en septiembre de 2026; escala numérica; cuantitativo discreto. Corresponde un gráfico de bastones.
 
 #inc[b] 82 clientes (68,3 %) tienen a lo sumo tres productos.
 
-#inc[c] Modo: 2 productos (34 clientes). Mediana: $Pos Me = 121 \/ 2 = 60,5$; los datos 60.º y 61.º valen 3 (hay 52 clientes con a lo sumo 2 y 82 con a lo sumo 3), así que $Me = 3$. Media: $(1 dot 18 + 2 dot 34 + 3 dot 30 + 4 dot 20 + 5 dot 12 + 6 dot 6) \/ 120 = 352 \/ 120 approx 2,93$ productos. La media no tiene por qué ser un valor posible de la variable: si los 352 productos se repartieran por igual, cada cliente tendría 2,93.
+#inc[c] Moda: 2 productos (34 clientes). Mediana: $Pos Me = 121 \/ 2 = 60,5$; los datos 60.º y 61.º valen 3 (hay 52 clientes con a lo sumo 2 y 82 con a lo sumo 3), así que $Me = 3$. Media: $(1 dot 18 + 2 dot 34 + 3 dot 30 + 4 dot 20 + 5 dot 12 + 6 dot 6) \/ 120 = 352 \/ 120 approx 2,93$ productos. La media no tiene por qué ser un valor posible de la variable: si los 352 productos se repartieran por igual, cada cliente tendría 2,93.
 
 #inc[d] No: 52 de 120 (43,3 %) tienen dos productos o menos, que no es la mayoría. Además, los datos son de una muestra aleatoria: la proporción en todos los clientes puede diferir algo.
 ]
@@ -186,13 +186,13 @@ Un observatorio informa el ingreso medio por hogar de tres regiones: Norte (400 
 #actividad(titulo: [Suma fija o porcentaje: la paritaria], tiempo: [1,5 h], ra: (3,), ia: "rojo")
 #contexto(para: [En una paritaria, el sindicato y la cámara empresaria discuten cómo aumentar los salarios de los 400 trabajadores de una rama. El equipo económico del sindicato debe evaluar dos propuestas.])[
 #ttl[Medidas descriptivas del salario bruto mensual (\$) de los trabajadores de la rama. Octubre de 2026]
-#tabla(([Medida], [Valor (\$)]), ([Media aritmética], [1.400.000]), ([Mediana], [1.250.000]), ([Modo], [1.100.000]), ([Desviación estándar], [420.000]), ([Mínimo], [900.000]), ([Máximo], [3.200.000]),
+#tabla(([Medida], [Valor (\$)]), ([Media aritmética], [1.400.000]), ([Mediana], [1.250.000]), ([Moda], [1.100.000]), ([Desviación estándar], [420.000]), ([Mínimo], [900.000]), ([Máximo], [3.200.000]),
   filetes: true, cebra: false, inset: (x: 7pt, y: 3.6pt), alinear: (left, right), columnas: (1fr, 3.5cm))
 #fuente[Registros de la rama (datos ficticios).] \
 *Propuesta A (sindicato):* una suma fija de \$ 200.000 para cada trabajador. \
 *Propuesta B (cámara):* un aumento del 15 % para cada trabajador.
 ]
-+ Sin los datos individuales, completá una tabla con la media, la mediana, el modo, la desviación estándar, el rango y el coeficiente de variación actuales y con cada propuesta. Indicá la propiedad que usaste.
++ Sin los datos individuales, completá una tabla con la media, la mediana, la moda, la desviación estándar, el rango y el coeficiente de variación actuales y con cada propuesta. Indicá la propiedad que usaste.
 + Justificá cada paso de la demostración siguiente, para una transformación $y_i = a + b x_i$ con $b > 0$ y $a + b overline(x) > 0$.
 #pasos((
   $overline(y) = a + b overline(x) quad "y" quad s_y = |b| s_x = b s_x$,
@@ -206,7 +206,7 @@ Un observatorio informa el ingreso medio por hogar de tres regiones: Norte (400 
 #inc[a]
 #tabla(([Medida], [Actual], [A (+ \$ 200.000)], [B (+ 15 %)]), ([Media aritmética], [1.400.000], [1.600.000], [1.610.000]),
   ([Mediana], [1.250.000], [1.450.000], [1.437.500]),
-  ([Modo], [1.100.000], [1.300.000], [1.265.000]),
+  ([Moda], [1.100.000], [1.300.000], [1.265.000]),
   ([Desviación estándar], [420.000], [420.000], [483.000]),
   ([Rango], [2.300.000], [2.300.000], [2.645.000]),
   ([Coeficiente de variación], [30,0 %], [26,3 %], [30,0 %]),

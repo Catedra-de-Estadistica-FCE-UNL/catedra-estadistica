@@ -15,7 +15,6 @@
 
 #recurso([Regresión y asociación: relacionar variables para decidir], "https://aula-virtual/pegar-enlace-cuaderno-unidad-2", etiqueta: ([AULA VIRTUAL], [MATERIAL DE \ LA UNIDAD]))[Antes de empezar, repasar en el Cuaderno Interactivo de Estudio las secciones sobre la recta de mínimos cuadrados, el coeficiente de determinación, los gráficos de residuos y las medidas de asociación.]
 
-// ======================= ACTIVIDAD 1 =======================
 #actividad(titulo: [Capacitación y ventas en una aseguradora], ra: (1, 2, 3, 4), ia: "rojo")
 #contexto[Una compañía de seguros con sede en Santa Fe toma una prueba de capacitación a sus productores asesores antes de que empiecen a vender. La gerencia comercial quiere saber si la calificación de la prueba sirve para anticipar las ventas. Para eso, eligió al azar a 10 productores que ingresaron en 2025 y registró la calificación de la prueba (en puntos, de 0 a 5) y la cantidad de pólizas que vendió cada uno en su primer año de trabajo. Con esos datos obtuvo:
 
@@ -50,7 +49,6 @@ f) $sum_(i=1)^n (y_i - overline(Y))^2 = 201.121 - 10 dot 137,1^2 = 13.156,9$. $r
 g) No: correlación no implica causalidad. Puede haber terceras variables (experiencia previa, red de contactos, zona asignada) que influyan en la calificación y en las ventas. La calificación sirve como indicador para anticipar ventas, pero una calificación mínima debería evaluarse con otros datos y no solo con 10 productores.
 ]
 
-// ======================= ACTIVIDAD 2 =======================
 #actividad(titulo: [Agentes de tránsito y siniestros viales], ra: (2, 3, 4, 6), ia: "verde-claro")
 #contexto[El Concejo Municipal de una ciudad santafesina evalúa aumentar la cantidad de agentes de tránsito para reducir los siniestros viales. Antes de decidir, pidió a la Secretaría de Movilidad que relevara, en ocho ciudades de tamaño similar, la cantidad promedio de agentes por turno y la cantidad de siniestros con personas lesionadas en septiembre de 2026.
 
@@ -82,7 +80,6 @@ f) Con 8 ciudades es difícil concluir; no se ve un patrón claro de abanico en 
 g) La relación sugiere que más agentes se asocian con menos siniestros, pero no prueba que sean la causa: influyen el estado de las calles, la semaforización, el control de alcoholemia, el flujo de motos o la iluminación. Conviene combinar el aumento de agentes con otras medidas y evaluar el resultado con datos de la propia ciudad.
 ]
 
-// ======================= ACTIVIDAD 3 =======================
 #actividad(titulo: [Distancia y ausentismo en una empresa alimenticia], ra: (2, 3, 4), ia: "verde")
 #contexto[Una empresa alimenticia del Parque Industrial de Sauce Viejo contrató una consultora para estudiar la relación entre la distancia del hogar al trabajo y los días de ausencia sin permiso de sus empleados. Se eligió al azar una muestra de 10 empleados y se registraron los datos de 2025.
 
@@ -105,7 +102,6 @@ c) $r approx -0,84$; $r^2 approx 0,711$; $S_e approx 1,29$ días. El ajuste es a
 d) Se espera que la crítica advierta si la IA concluye que vivir lejos «hace» faltar menos: puede haber terceras variables (puesto, turno, transporte de la empresa, antigüedad). La muestra es chica (10 empleados) y la recta no debe usarse fuera del rango de 1 a 18 km.
 ]
 
-// ======================= ACTIVIDAD 4 =======================
 #actividad(titulo: [Motivo de elección y nivel socioeconómico], ra: (5, 6), ia: "verde-claro")
 #contexto[Una cooperativa de consumo de la provincia de Santa Fe evalúa lanzar una campaña publicitaria, que tiene un costo alto. Antes de decidir, quiere saber cuál es el principal motivo por el que sus clientes eligen sus productos y si ese motivo se asocia con el nivel socioeconómico. En octubre de 2026 encuestó a 535 clientes de sus supermercados.
 
@@ -133,7 +129,6 @@ d) Con la tabla agrupada (3 × 3): $chi^2 approx 198,8$; $C = sqrt(198\,8 \/ (19
 e) La publicidad pesa en los niveles alto y medio alto; para los niveles medio bajo y bajo, que son la mayoría de los clientes, el precio es lo decisivo. Una campaña publicitaria general no parece la mejor inversión: conviene orientarla a los segmentos de nivel más alto y, para el resto, trabajar sobre precios y promociones.
 ]
 
-// ======================= ACTIVIDAD 5 =======================
 #actividad(titulo: [Indicadores de marketing en dos países], ra: (5,), ia: "rojo")
 #contexto[Una empresa de electrodomésticos con sedes en Argentina y Uruguay pidió a sus clientes que ordenaran nueve aspectos de la empresa según su importancia (1 = el más importante). La tabla muestra el orden que resultó en cada país en febrero de 2026.
 
@@ -157,7 +152,6 @@ c) $sum_(i=1)^n d_i^2 = 4 + 0 + 4 + 0 + 0 + 0 + 1 + 0 + 1 = 10$; $r_s = 1 - 6 do
 d) La gerencia puede diseñar una estrategia de marketing común para ambos países, con ajustes menores en calidad del producto y servicio de posventa, que es donde aparecen las diferencias.
 ]
 
-// ======================= ACTIVIDAD 6 =======================
 #actividad(titulo: [¿Verdadero o falso?], ra: (3, 4, 5, 6), ia: "rojo")
 #contexto[Argumentar la verdad o falsedad de cada afirmación. En las afirmaciones a) y b), se usó el método de mínimos cuadrados y se obtuvo la recta $hat(Y) = 20 - 7,5 X$, con un coeficiente de determinación de 0,8464.]
 

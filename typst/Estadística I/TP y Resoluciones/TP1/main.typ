@@ -14,7 +14,6 @@
 
 #aviso-resoluciones()
 
-// =================== ACTIVIDAD 1 ===================
 #actividad(titulo: [Antes de medir: ¿qué queremos saber?], tiempo: [1 h], ra: (1,), ia: "rojo")
 #contexto(para: [Tres equipos de economistas necesitan datos para responder una pregunta. Antes de mirar un número, hay que tener claro qué se mide, en quiénes y si los datos sirven para la pregunta.])[
 #sit("i")[*Banco Central.* Para analizar la competencia entre bancos, el área de estudios registró el 1 de octubre de 2026 la tasa nominal anual (%) que ofrecía para plazos fijos a 30 días cada uno de los bancos que operan en el país.]
@@ -39,7 +38,6 @@
 #inc[d] Los tres son transversales: muchas unidades en un mismo momento. Si la tasa de cada banco se registrara todos los días durante un año, serían datos de panel (las mismas unidades en muchos momentos); la tasa de un solo banco a lo largo del año sería una serie de tiempo (longitudinal).
 ]
 
-// =================== ACTIVIDAD 2 ===================
 #actividad(titulo: [El informe de coyuntura], tiempo: [1 h], ra: (1, 2), ia: "rojo")
 #contexto(para: [El área de estudios de una cámara empresaria prepara su informe trimestral de coyuntura. Con él, la comisión directiva va a decidir qué reclamos llevar al gobierno provincial.])[
 Para el informe, un pasante cargó en una IA la columna «principal problema» de la encuesta a las pymes asociadas (tercer trimestre de 2026) y obtuvo esta tabla:
@@ -67,7 +65,6 @@ El informe incluye, además, estos tres gráficos:
 #inc[d] Si el eje vertical del índice no empieza en cero (por ejemplo, en 90), una caída de 97,2 a 92,6 (−4,7 %) se vería como un derrumbe. En un gráfico de barras, el eje de los valores representados por las barras debe empezar en cero; para mostrar la evolución con un eje recortado corresponde un gráfico de líneas, aclarándolo.
 ]
 
-// =================== ACTIVIDAD 3 ===================
 #actividad(titulo: [¿Creció la recaudación?], tiempo: [1,5 h], ra: (2, 3), ia: "verde-claro")
 #contexto(para: [El ministerio de economía de un municipio santafesino debe informar al Concejo si la recaudación propia acompañó la inflación, antes de discutir la ordenanza tributaria de 2027.])[
 #ttl[Recaudación propia del municipio (millones de \$ corrientes), por tributo. Años 2024 y 2025]
@@ -99,7 +96,6 @@ Gráfico de barras bidireccional con las variaciones reales, el cero marcado, t�
 #inc[c] La diferencia entre $n - pi$ y $r$ es proporcional a $pi \/ (1 + pi)$: la aproximación es buena cuando la inflación es baja (con $pi = 0,02$ el error es de un 2 % de la brecha). Con inflaciones del 30 % o del 200 % anual, el error es grande y puede cambiar las conclusiones.
 ]
 
-// =================== ACTIVIDAD 4 ===================
 #actividad(titulo: [Productos financieros por cliente], tiempo: [1 h], ra: (2, 3), ia: "rojo")
 #contexto(para: [Una cooperativa de crédito quiere diseñar un paquete de productos para los clientes que hoy usan pocos servicios.])[
 #ttl[Clientes de la cooperativa según cantidad de productos financieros contratados (cuenta, tarjeta, préstamo, seguro, inversión, otros). Septiembre de 2026]
@@ -121,7 +117,6 @@ Gráfico de barras bidireccional con las variaciones reales, el cero marcado, t�
 #inc[d] No: 52 de 120 (43,3 %) tienen dos productos o menos, que no es la mayoría. Además, los datos son de una muestra aleatoria: la proporción en todos los clientes puede diferir algo.
 ]
 
-// =================== ACTIVIDAD 5 ===================
 #actividad(titulo: [¿Cuánto deben los deudores?], tiempo: [2 h], ra: (2, 3), ia: "verde-claro")
 #contexto(para: [Un equipo de investigación económica analiza el endeudamiento de las familias con el sistema financiero para proponer una política de refinanciación.])[
 #ttl[Deudores de una entidad financiera según monto de la deuda (miles de \$). Septiembre de 2026]
@@ -152,7 +147,6 @@ Un integrante del equipo graficó la tabla así:
 #inc[d] Son 110 deudores, el 9,2 %. Con las marcas de clase, deben aproximadamente $750 dot 80 + 2.000 dot 30 = 120.000$ miles de pesos, el 41,1 % de la deuda total estimada (292.000). Se supuso que cada deudor de una clase debe la marca de clase. Menos de uno de cada diez deudores concentra cuatro de cada diez pesos de deuda.
 ]
 
-// =================== ACTIVIDAD 6 ===================
 #actividad(titulo: [Demostraciones sobre la media], tiempo: [2 h], ra: (3,), ia: "rojo")
 #contexto(para: [Las propiedades de la media que se usan todo el tiempo en economía (agregar regiones, comparar promedios) tienen que estar demostradas.])[
 Un observatorio informa el ingreso medio por hogar de tres regiones: Norte (400 hogares encuestados, 920 mil pesos), Centro (250 hogares, 1.150 mil pesos) y Sur (350 hogares, 780 mil pesos).
@@ -182,7 +176,6 @@ Un observatorio informa el ingreso medio por hogar de tres regiones: Norte (400 
 #inc[e]#vf("V") Media: $(n overline(x) + overline(x)) \/ (n + 1) = overline(x)$. Varianza: la suma de cuadrados de los desvíos no cambia, porque el nuevo dato tiene desvío 0, pero se divide por $n + 1$: $s_"nueva"^2 = (n s^2) \/ (n + 1) < s^2$, siempre que $s^2 > 0$. (Si todos los datos eran iguales, la varianza sigue siendo 0.)
 ]
 
-// =================== ACTIVIDAD 7 ===================
 #actividad(titulo: [Suma fija o porcentaje: la paritaria], tiempo: [1,5 h], ra: (3,), ia: "rojo")
 #contexto(para: [En una paritaria, el sindicato y la cámara empresaria discuten cómo aumentar los salarios de los 400 trabajadores de una rama. El equipo económico del sindicato debe evaluar dos propuestas.])[
 #ttl[Medidas descriptivas del salario bruto mensual (\$) de los trabajadores de la rama. Octubre de 2026]
@@ -220,7 +213,6 @@ Propiedades: con $y = a + b x$, las medidas de posición se transforman como los
 #inc[d] B da más que A cuando $0,15 x > 200.000$, es decir, para salarios mayores que \$ 1.333.333: los trabajadores por encima de ese salario prefieren B. A reduce la desigualdad relativa (el CV baja de 30,0 % a 26,3 %); B la mantiene. Otros criterios: el poder adquisitivo de los salarios más bajos, la estructura de categorías del convenio (una suma fija achata las diferencias por calificación), la productividad y la situación de las empresas.
 ]
 
-// =================== ACTIVIDAD 8 ===================
 #actividad(titulo: [La varianza de la inflación], tiempo: [1,5 h], ra: (3, 8), ia: "verde-claro")
 #contexto(para: [Para comparar la estabilidad de precios entre países, un equipo de investigación calcula la dispersión de la inflación mensual.])[
 #ttl[Inflación mensual (%) de un país de la región. Enero a diciembre de 2025]
@@ -245,7 +237,6 @@ Una IA respondió así cuando le pidieron que demostrara la fórmula de trabajo 
 #inc[c] $sum x_i = 27,6$ y $overline(x) = 2,3$ %. Por definición, $sum (x_i - overline(x))^2 = 3,82$ y $s^2 = 3,82 \/ 12 approx 0,318$. Con la fórmula de trabajo, $sum x_i^2 = 67,30$ y $s^2 = 67,30 \/ 12 - 2,3^2 = 5,608 - 5,29 approx 0,318$. $s approx 0,564$ puntos porcentuales y $CV approx 24,5$ %. InfoStat informa por defecto $s'^2 = 3,82 \/ 11 approx 0,347$ ($s' approx 0,589$), porque divide por $n - 1$: $s'^2 = 12 \/ 11 dot 0,318$.
 ]
 
-// =================== ACTIVIDAD 9 ===================
 #actividad(titulo: [Alquileres en dos ciudades], tiempo: [2 h], ra: (2, 3), ia: "verde-claro")
 #contexto(para: [Un equipo que asesora al gobierno provincial sobre política de vivienda compara el mercado de alquileres de dos ciudades.])[
 #ttl[Alquiler mensual (miles de \$) de departamentos de dos ambientes publicados en portales inmobiliarios, por ciudad. Octubre de 2026]
@@ -276,7 +267,6 @@ Los dos diagramas se dibujan sobre una misma escala, con símbolos distintos par
 #inc[e] La mediana (430 mil pesos), porque no se ve afectada por los alquileres muy altos, que tiran la media hacia arriba. Limitaciones: los avisos son precios pedidos, no los efectivamente pactados; no incluyen los alquileres que se cierran sin publicar y pueden repetirse avisos de un mismo departamento.
 ]
 
-// =================== ACTIVIDAD 10 ===================
 #actividad(titulo: [¿Cuán concentrado está el mercado?], tiempo: [2 h], ra: (2, 3), ia: "rojo")
 #contexto(para: [La autoridad de defensa de la competencia analiza el mercado de un insumo industrial, en el que operan cinco empresas, antes de autorizar una fusión.])[
 #ttl[Ventas de las empresas del mercado (millones de \$). Año 2025]
@@ -304,7 +294,6 @@ Los dos diagramas se dibujan sobre una misma escala, con símbolos distintos par
 #inc[d] Con A + B = 100: ventas 100, 100, 300 y 500; $L = (0,1; 0,2; 0,5; 1)$ y $G = 1 - (0,1 + 0,3 + 0,7 + 1,5) \/ 4 = 0,35$. El Gini baja, aunque el mercado pasa a tener una empresa menos y es más concentrado. El Gini mide la desigualdad entre las empresas que están, no la cantidad de competidores; para evaluar una fusión se usan medidas de concentración como la participación de las mayores empresas o el índice de Herfindahl-Hirschman.
 ]
 
-// =================== ACTIVIDAD 11 ===================
 #actividad(titulo: [¿Quién accede al crédito?], tiempo: [2 h], ra: (2, 3), ia: "verde-claro")
 #contexto(para: [Un ministerio de producción quiere saber si el acceso al crédito bancario de las pymes depende del sector, para diseñar una línea de garantías.])[
 #ttl[Pymes según sector y acceso a crédito bancario en el último año. Septiembre de 2026]
@@ -336,7 +325,6 @@ Los dos diagramas se dibujan sobre una misma escala, con símbolos distintos par
 #inc[e] $d = (0; 0; 0; 0; 0; -2; 2)$, $sum d_i^2 = 8$ y $r_s = 1 - 6 dot 8 \/ (7 dot 48) approx 0,86$. Asociación positiva fuerte: las ramas más productivas tienden a pagar mejores salarios; solo las ramas 6 y 7 invierten su orden.
 ]
 
-// =================== ACTIVIDAD 12 ===================
 #actividad(titulo: [Verdadero o falso con el Panel Bursátil Litoral], tiempo: [2 h], ra: (2, 3), ia: "rojo")
 #contexto(para: [Volvemos al caso de las clases: el comité del fondo de inversión recibe afirmaciones sobre las empresas del panel y necesita saber cuáles son correctas antes de decidir.])[
 Indicá si cada afirmación es verdadera o falsa y justificá con los datos de la base o con las propiedades de la unidad. Si es falsa, reescribila para que sea verdadera. Salvo aclaración, los datos son del ejercicio 2025.

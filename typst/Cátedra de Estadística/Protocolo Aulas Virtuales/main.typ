@@ -4,7 +4,6 @@
   subtitulo: [Para todas las asignaturas de la cátedra],
   sup: [Cátedra de Estadística · FCE-UNL],
 )
-// hola
  
 Este protocolo vale para todas las asignaturas de la cátedra. Su objetivo es que el aula se mantenga actualizada y coherente, y que cualquier integrante del equipo pueda modificar un material sin perder la versión de trabajo ni romper los enlaces.
 

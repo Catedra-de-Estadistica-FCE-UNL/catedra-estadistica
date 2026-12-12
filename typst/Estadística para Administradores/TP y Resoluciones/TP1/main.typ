@@ -13,7 +13,6 @@
 
 #aviso-resoluciones()
 
-// =================== ACTIVIDAD 1 ===================
 #actividad(titulo: [Antes de medir: ¿qué queremos saber?], tiempo: [1 h], ra: (1, 2, 3), ia: "rojo")
 #contexto(para: [Tres organizaciones necesitan datos para decidir. Antes de mirar un solo número, hay que tener claro qué se mide, en quiénes y si los datos sirven para la decisión.])[
 #sit("i")[*Hospital público de Santa Fe.* La Dirección quiere reorganizar los turnos del personal de la guardia. Durante marzo de 2026 registró, en cada atención de la guardia, la categoría de triaje asignada (rojo: emergencia; naranja: muy urgente; amarillo: urgente; verde: poco urgente; azul: no urgente).]
@@ -42,7 +41,6 @@
 #inc[e] Ejemplos: i) tiempo de espera hasta la atención, en minutos (numérica); ii) frecuencia de uso del buffet: nunca, a veces, siempre (ordinal); iii) días hasta la resolución del reclamo (numérica) o grado de urgencia (ordinal). Cada una agrega información que la variable original no da.
 ]
 
-// =================== ACTIVIDAD 2 ===================
 #actividad(titulo: [La memoria anual del Banco de Alimentos], tiempo: [1 h], ra: (2, 4), ia: "rojo")
 #contexto(para: [El Banco de Alimentos de Santa Fe presenta su memoria anual 2025 en la asamblea de asociados. Con ese informe, la comisión directiva quiere decidir una campaña para que más donantes se sumen a la donación mensual.])[
 Para el informe, una voluntaria cargó en una IA la columna «frecuencia de donación» del registro de donantes de 2025 y obtuvo esta tabla:
@@ -68,7 +66,6 @@ El informe incluye, además, estos tres gráficos:
 - *Gráfico C.* Variable: cantidad de alimentos recibidos (miles de kg) en cada trimestre. Unidad experimental: el trimestre. No es una distribución de frecuencias: es una serie de tiempo; la altura de cada barra es la cantidad de alimentos, no una cantidad de casos. Le falta además el eje con la escala.
 ]
 
-// =================== ACTIVIDAD 3 ===================
 #actividad(titulo: [Dos sucursales, dos tamaños], tiempo: [1 h], ra: (2, 3, 4), ia: "verde-claro")
 #contexto(para: [Una cadena santafesina de electrodomésticos quiere decidir qué capacitación dar al personal de atención al cliente de cada una de sus dos sucursales.])[
 El área de atención al cliente tomó una muestra aleatoria de los reclamos registrados en el sistema de gestión de clientes (CRM) durante el primer semestre de 2026 y registró el motivo principal de cada uno.
@@ -95,7 +92,6 @@ El área de atención al cliente tomó una muestra aleatoria de los reclamos reg
 #inc[e] Sí, con cautela, porque los reclamos se eligieron al azar. Una muestra más grande reduce la variabilidad entre muestras y da más confianza en los porcentajes.
 ]
 
-// =================== ACTIVIDAD 4 ===================
 #actividad(titulo: [¿Facturamos más o menos que el año pasado?], tiempo: [1 h], ra: (2, 4), ia: "verde-claro")
 #contexto(para: [El consejo de administración de una cooperativa de agua potable quiere saber si la actualización de las tarifas acompañó la inflación, antes de decidir un nuevo aumento.])[
 #ttl[Facturación de la cooperativa (millones de \$ corrientes), por categoría de usuario. Septiembre de 2025 y septiembre de 2026]
@@ -119,7 +115,6 @@ El área de atención al cliente tomó una muestra aleatoria de los reclamos reg
 Gráfico adecuado: barras (horizontales o verticales) con las variaciones porcentuales a precios constantes, con el cero marcado y barras hacia ambos lados (positivas y negativas), título, leyenda en los ejes y fuente. Solo la categoría comercial creció en términos reales; la residencial y, sobre todo, la industrial cayeron, aunque en pesos corrientes todas aumentaron. Las tarifas no acompañaron la inflación en esas dos categorías.
 ]
 
-// =================== ACTIVIDAD 5 ===================
 #actividad(titulo: [¿Quién recibe crédito?], tiempo: [1 h], ra: (2, 3, 4, 5), ia: "rojo")
 #contexto(para: [Una agencia de desarrollo regional abre una línea de crédito y quiere priorizar a las pymes que nunca accedieron al financiamiento.])[
 #ttl[Pymes que se presentaron a la convocatoria según cantidad de créditos recibidos en los últimos cuatro años. Agosto de 2026]
@@ -145,7 +140,6 @@ Gráfico adecuado: barras (horizontales o verticales) con las variaciones porcen
 #inc[e] 1) No es «la mayoría»: el 27,5 % (22 de 80) no recibió créditos. 2) Los datos son de las pymes que se presentaron a la convocatoria, no de todas las de la región (autoselección).
 ]
 
-// =================== ACTIVIDAD 6 ===================
 #actividad(titulo: [Facturas de montos muy distintos], tiempo: [1,5 h], ra: (4, 5, 6), ia: "verde-claro")
 #contexto(para: [El dueño de una distribuidora mayorista de alimentos quiere conocer cómo se distribuyen los montos de sus facturas para lanzar un programa de beneficios para clientes grandes.])[
 #ttl[Facturas emitidas según monto (miles de \$). Tercer trimestre de 2026]
@@ -174,7 +168,6 @@ Un empleado graficó la tabla así:
 #inc[e] Son 90 + 40 = 130 facturas, el 10,0 %. Con las marcas de clase, representan unos $150 dot 90 + 350 dot 40 = 27.500$ miles de pesos, aproximadamente el 41 % del total facturado. Una de cada diez facturas concentra cerca de dos quintos de la facturación: el programa apunta a pocos clientes, pero de mucho peso.
 ]
 
-// =================== ACTIVIDAD 7 ===================
 #actividad(titulo: [Dos propuestas para un aumento], tiempo: [1 h], ra: (5,), ia: "rojo")
 #contexto(para: [Una cooperativa de trabajo gráfica de 60 asociados debe decidir en asamblea cómo aumentar los retiros mensuales. El consejo de administración analiza dos propuestas.])[
 #ttl[Medidas descriptivas del retiro mensual (\$) de los asociados. Octubre de 2026]
@@ -207,7 +200,6 @@ Propiedades: al sumar una constante a todos los datos, las medidas de posición 
 #inc[d] Quien retira menos de \$ 1.200.000 recibe con B menos de \$ 150.000, así que prefiere A; quien retira más de \$ 1.200.000 prefiere B. Además del criterio estadístico, la asamblea puede considerar la equidad y los principios cooperativos, el costo de vida de quienes retiran menos y el reconocimiento de tareas o responsabilidades distintas.
 ]
 
-// =================== ACTIVIDAD 8 ===================
 #actividad(titulo: [Esperas en dos sedes], tiempo: [1,5 h], ra: (3, 5, 6), ia: "verde-claro")
 #contexto(para: [Una obra social tiene dos centros de atención al afiliado y quiere decidir en cuál reforzar el personal administrativo.])[
 El sistema de turnos registra, para cada afiliado, el tiempo entre que saca el número y que lo llaman. Se analizaron todas las atenciones de un día hábil de octubre de 2026.
@@ -241,7 +233,6 @@ Los dos diagramas se dibujan sobre una misma escala, con símbolos distintos par
 #inc[f] No. Un solo día puede no ser representativo: hay días de la semana, épocas del mes o del año con más demanda. Conviene relevar varias semanas, por día y franja horaria, junto con la cantidad de personal disponible y el tipo de trámite.
 ]
 
-// =================== ACTIVIDAD 9 ===================
 #actividad(titulo: [Un tablero para el club], tiempo: [2,5 h], ra: (2, 3, 7), ia: "verde")
 #contexto(para: [Un club social y deportivo de barrio quiere un tablero de indicadores para tomar mejores decisiones en cada nivel de la organización.])[
 Estos son los indicadores candidatos:
@@ -269,7 +260,6 @@ Estos son los indicadores candidatos:
 #inc[d] Respuesta abierta. Se espera que verifiquen si cada indicador está definido en tiempo y espacio (período, población, unidad de medida y fuente), que detecten indicadores que pueden inducir a error (montos en moneda corriente, porcentajes sin base, ejes de frecuencia cortados, promedios donde convendría la mediana) y que señalen lo que falta según los niveles de decisión. Deben indicar qué IA usaron.
 ]
 
-// =================== ACTIVIDAD 10 ===================
 #actividad(titulo: [Verdadero o falso], tiempo: [2 h], ra: (2, 3, 4, 5, 6), ia: "rojo")
 #contexto(para: [Volvemos a Grano Litoral: la dueña recibe todos los meses estadísticas automáticas de las plataformas y necesita leerlas bien. Además, repasamos lo trabajado en clase con otras hojas de la base.])[
 Indicá si cada afirmación es verdadera o falsa y justificá. Si es falsa, reescribila para que sea verdadera. Las afirmaciones a) a e) usan la hoja *Plataformas* (septiembre de 2026); las afirmaciones f) a j), las hojas *Tickets* y *Encuesta* y lo trabajado en el guion de clase.

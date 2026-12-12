@@ -2,7 +2,6 @@
 #show: cuaderno.with(asignatura: "ea", unidad: 3, titulo: [Series de tiempo: anticipar el comportamiento de variables de gestión], guiones: false, formulas-con-unidad: true)
 #let p = colores("ea")
 
-// Datos y figuras propias de este cuaderno
 #let AN = range(2015, 2026).map(str)
 #let AY = (4343, 4186, 4559, 4655, 4828, 5010, 5049, 5339, 5459, 5918, 5866)
 #let QL = ("22-T1", "T2", "T3", "T4", "23-T1", "T2", "T3", "T4", "24-T1", "T2", "T3", "T4", "25-T1", "T2", "T3", "T4")

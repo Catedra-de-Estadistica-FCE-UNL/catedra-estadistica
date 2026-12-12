@@ -13,11 +13,9 @@
 
   #aviso-resoluciones()
 
-// ======================= ACTIVIDAD 1 =======================
 
 #recurso([Datos del TP Nº 3 en planilla], "https://docs.google.com/spreadsheets/d/10X4HECrB9mIGwnTSyldonbuvrXOz1yYPK-d20wCDgx4/edit?usp=sharing", etiqueta: ([AULA VIRTUAL], [BASE DE DATOS]))[Las series de las actividades 1 a 5, listas para trabajar en Excel o para cargar en la herramienta «Índice estacional, tendencia neta y pronóstico, paso a paso».]
 
-// ======================= ACTIVIDAD 1 =======================
 #actividad(titulo: [Consultas en la guardia de un hospital], ra: (1,), ia: "rojo")
 
 #contexto[El Departamento de Estadística de un hospital público de la ciudad de Santa Fe registró la cantidad de consultas mensuales en la guardia entre enero de 2023 y diciembre de 2025.]
@@ -48,7 +46,6 @@ e) Es una irregularidad: un hecho aislado e imprevisible, como un brote epidémi
 f) Junio y agosto no son comparables sin considerar la estación, y además la diferencia corresponde a un pico invernal que se repite todos los años. Una comparación adecuada sería contra el mismo mes del año anterior, o con la serie desestacionalizada. La ventana elegida conduce a una conclusión engañosa.
 ]
 
-// ======================= ACTIVIDAD 2 =======================
 #actividad(titulo: [La recaudación de una comuna], ra: (2, 6), ia: "verde-claro")
 
 #contexto[El área de Rentas de una comuna santafesina informó la recaudación anual de la tasa de servicios a precios corrientes. En la sesión del Concejo, un concejal destacó que «la recaudación se multiplicó por 38 en siete años» y otro, que «en el último año creció un 33 %».]
@@ -74,7 +71,6 @@ d) Gráfico de líneas con los valores del inciso a), título, leyenda de los ej
 e) Por ejemplo: «Descontada la inflación, la recaudación de la tasa de servicios es hoy alrededor de un 15 % menor que en 2019. Después de una caída marcada en 2023 y 2024, en 2025 se recuperó levemente (3 %).»
 ]
 
-// ======================= ACTIVIDAD 3 =======================
 #actividad(titulo: [Socios de un club], ra: (3, 5), ia: "verde-claro")
 
 #contexto[La comisión directiva de un club social y deportivo de Rafaela evalúa ampliar el gimnasio y necesita estimar cuántos socios tendrá en los próximos años.]
@@ -106,7 +102,6 @@ f) La pendiente no cambia; la ordenada al origen pasa a corresponder a 2012 ($a'
 g) No: sería una extrapolación muy alejada del período observado. La recta supone que el ritmo de crecimiento se mantiene, y en quince años pueden cambiar la población, la oferta de otros clubes o la capacidad de las instalaciones.
 ]
 
-// ======================= ACTIVIDAD 4 =======================
 #actividad(titulo: [Energía distribuida por una cooperativa eléctrica], ra: (1, 4), ia: "ambar-claro")
 
 #contexto[Una cooperativa eléctrica del centro de la provincia de Santa Fe necesita planificar las compras de energía de cada trimestre. Registró la energía distribuida a sus asociados entre 2022 y 2025.]
@@ -138,7 +133,6 @@ f) 2025 desestacionalizada (MWh): T1: 931,77, T2: 919,86, T3: 942,05, T4: 962,71
 g) No en la misma medida: la serie desestacionalizada pasa de 907,26 en 2024-T4 a 931,77 en 2025-T1, un aumento de alrededor del 2,7 %. La mayor parte del 29 % se explica por el efecto estacional del verano.
 ]
 
-// ======================= ACTIVIDAD 5 =======================
 #actividad(titulo: [Ventas de una librería universitaria], ra: (4, 5, 6), ia: "verde-claro")
 
 #contexto[Una librería ubicada frente a una facultad de la ciudad de Santa Fe organiza sus compras por cuatrimestre: C1 (enero a abril), C2 (mayo a agosto) y C3 (septiembre a diciembre). Sus ventas, deflactadas con el IPC de Santa Fe, están en la planilla del TP.]
@@ -167,7 +161,6 @@ e) Verificación con PROMEDIO para las medias móviles, PENDIENTE e INTERSECCION
 f) Concentrar la compra en el primer cuatrimestre (alrededor de 73,8 millones de \$), con reposiciones menores en el segundo y el tercero. Supuestos: se mantienen la tendencia y el patrón estacional, no cambia la matrícula de la facultad ni la oferta de apuntes digitales; el pronóstico vale para el corto plazo.
 ]
 
-// ======================= ACTIVIDAD 6 =======================
 #actividad(titulo: [Verdadero o falso], ra: (1, 2, 4, 5, 6), ia: "rojo")
 
 #contexto[Argumentar la verdad o falsedad de cada afirmación.]

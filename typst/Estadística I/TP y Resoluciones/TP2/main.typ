@@ -14,7 +14,6 @@
 
 #aviso-resoluciones()
 
-// =================== ACTIVIDAD 1 ===================
 #actividad(titulo: [¿Cuánto aumentó la máquina?], tiempo: [1 h], ra: (4,), ia: "rojo")
 #contexto(para: [Una pyme textil de Esperanza evalúa si conviene comprar ahora una tejedora importada o esperar. Antes de decidir, el contador quiere saber cuánto y a qué ritmo aumentó su precio.])[
 #ttl[Precio de lista de una tejedora circular importada (millones de \$ corrientes). Diciembre de cada año]
@@ -44,7 +43,6 @@ En diciembre de 2025 la tejedora costaba \$ 156 millones más que en diciembre d
 #inc[e] (i) Siempre 100 (o 1, si no se multiplica por 100), sea de precios, de cantidades o de valor, ponderado o no: es el cociente del período base consigo mismo. No vale 0. (ii) No: cada índice compara un bien consigo mismo. La tejedora aumentó más que el auto desde 2020 (14 veces contra 11 veces), pero el índice no dice nada sobre el nivel de los precios.
 ]
 
-// =================== ACTIVIDAD 2 ===================
 #actividad(titulo: [Tres bases para una misma serie], tiempo: [1,5 h], ra: (4, 5), ia: "rojo")
 #contexto(para: [Una cámara de la construcción publica un índice del costo de los materiales. Cada vez que actualizó la base empezó una serie nueva, y un estudio de arquitectura necesita la serie completa para revisar un contrato.])[
 #ttl[Índice del costo de los materiales de construcción, según la base de cada serie. Años 2016 a 2024]
@@ -83,7 +81,6 @@ En diciembre de 2025 la tejedora costaba \$ 156 millones más que en diciembre d
 #inc[e] No necesariamente. Para un índice simple, el cambio de base es exacto. Para un Laspeyres con canastas distintas se trata de un *empalme*: supone que entre dos períodos las dos canastas varían en la misma proporción que en el período de enlace. Como Laspeyres no cumple la circularidad, el resultado es una aproximación; recalcularlo exigiría los precios de todos los años con una sola canasta.
 ]
 
-// =================== ACTIVIDAD 3 ===================
 #actividad(titulo: [El desayuno del comedor universitario], tiempo: [1,5 h], ra: (4,), ia: "rojo")
 #contexto(para: [El comedor universitario debe justificar ante el Consejo cuánto aumentar el precio del desayuno de 2026. El área de compras propone un índice con cuatro insumos.])[
 #ttl[Precio promedio y cantidad mensual comprada de los insumos del desayuno. Diciembre de 2024 y de 2025]
@@ -110,7 +107,6 @@ En diciembre de 2025 la tejedora costaba \$ 156 millones más que en diciembre d
 #inc[e] El de Laspeyres: pondera cada insumo por lo que el comedor gasta en él, no depende de las unidades y usa cantidades que ya se conocen. El costo de los insumos del desayuno aumentó aproximadamente 24,9 %. Sauerbeck le da al café el mismo peso que a las medialunas, aunque en ellas se gasta el doble.
 ]
 
-// =================== ACTIVIDAD 4 ===================
 #actividad(titulo: [Las exportaciones de una cooperativa agrícola], tiempo: [2 h], ra: (4,), ia: "verde-claro")
 #contexto(para: [Una cooperativa agrícola del centro-norte santafesino debe explicar a sus asociados por qué el valor exportado cayó en 2024 y 2025, si cosecharon y vendieron más.])[
 #ttl[Precio FOB (US\$ por tonelada) y cantidad exportada (miles de toneladas) por la cooperativa, según grano. Años 2023 a 2025]
@@ -142,7 +138,6 @@ En diciembre de 2025 la tejedora costaba \$ 156 millones más que en diciembre d
 #inc[e] Ejemplo: «En 2025 la cooperativa exportó cerca de un 10 % más de toneladas que en 2023, pero los precios internacionales de los granos cayeron alrededor de 19 %, sobre todo el de la soja. Por eso el valor exportado, en dólares, fue 11,5 % menor. El aumento del volumen, impulsado por el trigo y el girasol, amortiguó la caída». El gráfico: barras agrupadas por año o líneas para los índices de precio, cantidad y valor, con la base marcada.
 ]
 
-// =================== ACTIVIDAD 5 ===================
 #actividad(titulo: [Demostraciones sobre los índices ponderados], tiempo: [2 h], ra: (4,), ia: "rojo")
 #contexto(para: [Las propiedades de los índices ponderados explican por qué se eligen en la práctica (el IPC es un Laspeyres) y qué errores hay que evitar al usarlos.])[
 Notación: $p_(i 0)$ y $q_(i 0)$ son el precio y la cantidad del bien $i$ en el período base; $p_(i t)$ y $q_(i t)$, en el período $t$; $I_i = p_(i t) \/ p_(i 0) dot 100$ es su índice simple de precio.
@@ -176,7 +171,6 @@ Notación: $p_(i 0)$ y $q_(i 0)$ son el precio y la cantidad del bien $i$ en el 
 #inc[e]#vf("V") Si el bien $i$ se mide en otra unidad, su precio pasa a ser $c p_(i)$ y su cantidad $q_(i) \/ c$ (con $c > 0$) en todos los períodos. Los productos $c p_(i t) dot q_(i 0) \/ c = p_(i t) q_(i 0)$ y $c p_(i 0) dot q_(i 0) \/ c = p_(i 0) q_(i 0)$ no cambian, y el índice tampoco: cada término es un gasto, que no depende de la unidad.
 ]
 
-// =================== ACTIVIDAD 6 ===================
 #actividad(titulo: [¿Sumar o multiplicar las inflaciones?], tiempo: [1,5 h], ra: (5,), ia: "rojo")
 #contexto(para: [Un sindicato prepara la paritaria de 2026 y necesita la inflación acumulada de los últimos años para comparar con los aumentos salariales.])[
 #ttl[IPC nacional, nivel general (base diciembre 2016 = 100) e inflación anual (%). Diciembre de cada año]
@@ -208,7 +202,6 @@ Notación: $p_(i 0)$ y $q_(i 0)$ son el precio y la cantidad del bien $i$ en el 
 #inc[e] Nueva serie (dividiendo por 283,3 y multiplicando por 100): 100; 136,1; 205,4; 400,1; 1.245,9; 2.713,4; 3.568,2. El poder adquisitivo de \$ 1 de diciembre de 2025 es $100 \/ 3.568,2 approx 0,028$ pesos de diciembre de 2019: con un peso de 2025 se compra el 2,8 % de lo que se compraba con un peso de 2019 (el poder adquisitivo del peso cayó 97,2 %). Es la inversa del índice de precios.
 ]
 
-// =================== ACTIVIDAD 7 ===================
 #actividad(titulo: [¿Le ganó el salario a la inflación?], tiempo: [1,5 h], ra: (5,), ia: "verde-claro")
 #contexto(para: [El mismo sindicato quiere mostrar en la mesa paritaria qué pasó con el poder adquisitivo del salario básico de convenio desde 2019.])[
 #ttl[Salario básico de convenio de un empleado administrativo (\$ corrientes). Diciembre de cada año]
@@ -241,7 +234,6 @@ El salario perdió poder adquisitivo en casi todo el período: la caída más fu
 #inc[d] No. Expresar en pesos de 2019 en lugar de pesos de 2025 es multiplicar toda la serie real por la constante $283,3 \/ 10.108,7$: los cocientes entre años, y por lo tanto las variaciones reales y el índice real, no cambian. Solo cambia la unidad de medida (pesos de qué fecha).
 ]
 
-// =================== ACTIVIDAD 8 ===================
 #actividad(titulo: [Actualizar montos en un estudio contable], tiempo: [1,5 h], ra: (5,), ia: "rojo")
 #contexto(para: [Un estudio contable de Rafaela prepara los estados contables de 2025 de sus clientes y tiene que expresar montos de distintas fechas en moneda de cierre.])[
 Usá el IPC de la Actividad 6 y, cuando haga falta, el IPC promedio de cada año: 5.208,8 en 2024 y 8.815,2 en 2025 (hoja Macro del Panel Bursátil Litoral).
@@ -260,7 +252,6 @@ Usá el IPC de la Actividad 6 y, cuando haga falta, el IPC promedio de cada año
 #inc[d] $800.000 dot 1,315 = 1.052.000$ pesos. En pesos de diciembre de 2024 vale $1.052.000 \/ 1,315 = 800.000$: actualizar por IPC mantiene el poder adquisitivo del alquiler (su variación real es cero).
 ]
 
-// =================== ACTIVIDAD 9 ===================
 #actividad(titulo: [El sector de telecomunicaciones del panel], tiempo: [2,5 h], ra: (4, 5, 8), ia: "verde-claro")
 #contexto(para: [Volvemos al caso de las clases: el comité del fondo regional le pide a Litoral Inversiones que evalúe el sector de telecomunicaciones y tecnología antes de decidir si lo incluye en la cartera.])[
 #ttl[Ventas (millones de \$ corrientes) y empleados de las empresas del sector 7 del panel. Años 2019, 2023 y 2025]
@@ -300,7 +291,6 @@ Sector: $6.516.285,0 \/ 165.165,9 dot 100 approx 3.945,3 = 0,154 dot 6.072,6 + 0
 #inc[e] Errores: (1) compara variaciones absolutas en pesos corrientes: Software del Plata aumentó más pesos porque es la más grande, no porque haya crecido más (en relativo, la que más creció fue Cablevisión Setúbal); (2) la variación del sector es 3.845,3 % (índice 3.945,3; confunde puntos con variación), y no es el promedio simple de las empresas, sino el ponderado por las ventas de 2019; (3) no descuenta la inflación: en términos reales el sector creció 2,2 % y Software del Plata cayó 8,6 %. Reescritura posible: «Entre 2019 y 2025 las ventas del sector crecieron 2,2 % en términos reales. Las de Cablevisión Setúbal y Telecom Austral le ganaron a la inflación (+57,3 % y +19,8 %), y las de Software del Plata, que vende el 62 % del sector, cayeron 8,6 %, aunque se recuperaron 10,4 % desde 2023 y aumentaron mucho sus ventas por empleado».
 ]
 
-// =================== ACTIVIDAD 10 ===================
 #actividad(titulo: [La aceitera después de la sequía], tiempo: [2,5 h], ra: (4, 5), ia: "verde-claro")
 #contexto(para: [En las clases se analizó Aceitera Esperanza S.A. con base 2019. El comité quiere saber cómo le fue desde 2023, el año de la sequía, para decidir si la incorpora a la cartera.])[
 #ttl[Precio promedio de venta (\$ por tonelada) y cantidad vendida (toneladas) de Aceitera Esperanza S.A., por producto. Años 2023 y 2025]
@@ -330,7 +320,6 @@ El valor vendido se multiplicó por 4,31: los precios, por 3,09 (Fisher), y el v
 #inc[d] No: $4.416,9 \/ 1.409,5 dot 100 approx 313,4$, distinto de 310,1. Los dos Laspeyres de la clase usan la canasta de 2019; el de a), la de 2023. Laspeyres no cumple la circularidad: el cambio de base por cociente conserva la canasta vieja y es un empalme, no un índice con canasta 2023.
 ]
 
-// =================== ACTIVIDAD 11 ===================
 #actividad(titulo: [Verdadero o falso con el Panel Bursátil Litoral], tiempo: [2 h], ra: (4, 5), ia: "rojo")
 #contexto(para: [Antes de presentar el informe, el comité revisa afirmaciones que circularon sobre las empresas del panel y necesita saber cuáles son correctas.])[
 Indicá si cada afirmación es verdadera o falsa y justificá con los datos de la base (hojas Empresas, Macro y Productos) o con las propiedades de la unidad. Si es falsa, reescribila para que sea verdadera.

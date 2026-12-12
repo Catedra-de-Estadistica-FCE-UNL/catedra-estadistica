@@ -2,7 +2,6 @@
 #show: cuaderno.with(asignatura: "ea", unidad: 2, titulo: [Regresión y asociación: relacionar variables para decidir], guiones: false, formulas-con-unidad: true)
 #let p = colores("ea")
 
-// Datos y figuras propias de este cuaderno
 #let LX = (2, 4, 5, 7, 8, 10, 12, 13, 15, 18)
 #let LY = (22, 20, 29, 33, 26, 31, 43, 37, 41, 52)
 #let LP = LX.zip(LY)

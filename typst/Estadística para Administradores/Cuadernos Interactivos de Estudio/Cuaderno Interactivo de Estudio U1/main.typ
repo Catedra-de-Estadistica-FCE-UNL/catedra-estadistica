@@ -332,7 +332,7 @@ La media es $overline(x) = 14.350 \/ 9 approx 1.594,4$ miles de pesos. La posici
 Cuando solo se dispone de la tabla agrupada, se supone que todos los datos de un intervalo toman el valor de su marca de clase. El resultado es una *aproximación*.
 
 #formula([Media aritmética], caso: [datos agrupados], $overline(x) approx (sum_(i=1)^k m_i dot f_i) / n$)
-#formula([Mediana], caso: [datos agrupados], $Me approx L_i$)<f-mediana-agrupados>
+#formula([Mediana], caso: [datos agrupados], $Me approx m_i$)<f-mediana-agrupados>
 
 En la fórmula @f-mediana-agrupados, el intervalo $i$ es el que tiene una frecuencia acumulada porcentual de al menos 50%.
 

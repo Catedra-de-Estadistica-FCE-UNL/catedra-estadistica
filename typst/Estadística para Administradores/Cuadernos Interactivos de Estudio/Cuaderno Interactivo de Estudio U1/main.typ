@@ -217,7 +217,7 @@ El gráfico adecuado depende del tipo de dato. Como en las tablas, todo gráfico
   bastones((1, 2, 3, 4, 5, 6, 7), (3, 8, 12, 15, 8, 3, 1), max: 16, paso: 2, ancho: 10cm,
     ylab: [Cantidad de hogares], xlab: [Cantidad de integrantes del hogar]),
   fuente: [Registro de asistencia del comedor comunitario.])
-#lectura[Los bastones finos y separados indican que la variable solo toma valores discretos ( en este caso enteros): no hay hogares de 2,5 integrantes. La cantidad de integrantes más frecuente es 4.]]
+#lectura[Los bastones finos y separados indican que la variable solo toma valores discretos (en este caso enteros): no hay hogares de 2,5 integrantes. La cantidad de integrantes más frecuente es 4.]]
 
 #ejemplo("Mutual: histograma con corte en el eje de la variable")[
 #figura([Distribución de los asociados activos de una mutual de la ciudad de Santa Fe según edad. 30 de septiembre de 2026],
@@ -453,8 +453,6 @@ Como cada tramo entre valores adyacentes contiene aproximadamente el 25 % de los
 - *alejado*, si está entre $1,5 dot "RIC"$ y $3 dot "RIC"$ más allá del cuartil correspondiente;
 - *muy alejado*, si está a más de $3 dot "RIC"$ del cuartil correspondiente.
 En cada caso se indica si está a la izquierda o a la derecha de la distribución, y se usan símbolos distintos para alejados y muy alejados.]
-
-En el diagrama anterior, el círculo vacío marca un valor alejado y la cruz, un valor muy alejado.
 
 #ejemplo("Centro de atención al cliente")[Se retoman las 23 llamadas de la @s-posicion, cuyos cuartiles ya se calcularon. La media es $overline(x) = 214 \/ 23 approx 9,3$ minutos.
 

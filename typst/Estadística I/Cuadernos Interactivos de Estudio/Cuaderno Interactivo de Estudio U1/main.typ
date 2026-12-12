@@ -470,7 +470,7 @@ La *curtosis* mide cuánto pesan las colas de la distribución (los valores alej
 
 #figura(none,
   caja-bigotes(4, 11, 15, 21, 29, atipicos: (37,), extremos: (46,), desde: 0, hasta: 48, rotulos: true, eje: false),
-  epigrafe: [Partes de un diagrama de caja. La caja va de $Q_1$ a $Q_3$ y la divide la mediana; cada cola llega hasta el menor o el mayor valor que no es atípico. El círculo vacío marca un valor alejado y la cruz, un valor muy alejado.])
+  epigrafe: [Partes de un diagrama de caja. La caja va de $Q_1$ a $Q_3$ y la divide la mediana; cada cola llega hasta el menor o el mayor valor que no es atípico.])
 
 #ejemplo("Consultora de precios")[Se retoman las variaciones de los 19 rubros de la sección 1.9: $Q_1 = 1,6$, $Me = 2,2$, $Q_3 = 3,0$, mínimo 0,8 y máximo 9,8. La media es $overline(x) = 52,6 \/ 19 approx 2,77$ % y la desviación estándar, $s approx 2,09$ %.
 

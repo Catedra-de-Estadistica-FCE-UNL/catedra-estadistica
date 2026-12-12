@@ -55,7 +55,7 @@ Definir una variable en tiempo y espacio significa precisar _qué_ se observa, _
 #subsec[De la variable al indicador]
 En la gestión, los datos de una variable rara vez se miran uno por uno. Se los resume en *indicadores*, que permiten seguir una situación a lo largo del tiempo, compararla con una meta o con otras organizaciones.
 
-#defi("Indicador")[Es una medida que resume el comportamiento de una o más variables estadísticas (un porcentaje, un promedio, una tasa, un cociente), también definida en tiempo y espacio, y que se utiliza para evaluar, monitorear o comparar una situación.]
+#defi("Indicador")[Es una medida que resume el comportamiento de una o más variables estadísticas (un porcentaje, un promedio, una tasa, un coeficiente), también definida en tiempo y espacio, y que se utiliza para evaluar, monitorear o comparar una situación.]
 
 #tabla(([Variable estadística], [Indicador construido a partir de ella], [Ejemplo de uso]), ([Tiempo de espera de cada paciente en la guardia (octubre 2026)], [Porcentaje de pacientes atendidos en menos de 30 minutos], [Evaluar la calidad del servicio]),
     ([Nivel de satisfacción de cada asociado de la cooperativa (2025)], [Porcentaje de asociados satisfechos o muy satisfechos], [Comparar sucursales]),
@@ -108,7 +108,7 @@ Si se seleccionan 40 legajos y se registra la antigüedad de esas personas, las 
 
 #lectura[Para que la muestra sirva para estimar las características de toda la población, tiene que ser *representativa*.]]
 
-#defi("Muestra representativa")[Es aquella que reproduce, de manera aproximada, las características de la población estadística de la que proviene. Para garantizarlo, los datos deben seleccionarse al azar y en una cantidad suficiente: muestras distintas de una misma población pueden dar resultados distintos, y esa variabilidad disminuye a medida que aumenta el tamaño de la muestra.]
+#defi("Muestra representativa")[Es aquella que reproduce, de manera aproximada, las características de la población estadística de la que proviene. Para evitar sesgos, los datos deben seleccionarse al azar; además, la cantidad debe ser suficiente, porque muestras distintas de una misma población pueden dar resultados distintos, y esa variabilidad disminuye a medida que aumenta el tamaño de la muestra.]
 
 #tener[En la clase se explora la representatividad con una simulación. El tema se profundiza en el desarrollo de la unidad 6.]
 
@@ -126,7 +126,7 @@ Una *tabla de distribución de frecuencias* muestra los valores o categorías de
 
 #defi("Frecuencia relativa")[Es el cociente $f_i \/ n$ entre la frecuencia absoluta y la cantidad total de datos. Multiplicada por 100 se obtiene la *frecuencia relativa porcentual*.]
 
-#defi("Frecuencia acumulada creciente")[Es la cantidad de datos que tienen un valor *menor que* el de la fila o, según se defina, *menor o igual que* (es decir, «a lo sumo») ese valor.]
+#defi("Frecuencia acumulada creciente")[Es la cantidad de datos que tienen un valor *menor que* el de la fila o, según se defina, *menor o igual que* (es decir, «a lo sumo») ese valor. ]
 
 Como hay dos formas de acumular, el encabezado de la columna debe decir cuál se usa: «Cantidad de hogares con menos integrantes», «Cantidad de pymes con a lo sumo esa cantidad». Si se acumula en el otro sentido (cuántos datos tienen un valor *mayor que* el de la fila, o *al menos* ese valor), la frecuencia acumulada es *decreciente*. En cualquier caso, acumular solo tiene sentido cuando las categorías tienen un orden.
 
@@ -151,7 +151,7 @@ Cuando la variable tiene como mínimo una escala de medición ordinal, se puede 
 #lectura[El 76 % de los hogares tiene cuatro integrantes o menos (38 de 50, según la última columna de la fila de 5 integrantes), y casi uno de cada cuatro tiene cinco o más. Esta información ayuda a planificar las raciones y los insumos del comedor.]]
 
 #subsec[Datos agrupados en intervalos de clase]
-Cuando una variable cuantitativa toma muchos valores distintos (edades, montos, tiempos), una tabla dato a dato resulta demasiado larga. En ese caso, los valores se agrupan en *intervalos de clase*. Cada intervalo $\[L_i ; L_(i+1))$ incluye su límite inferior y excluye el superior; su *amplitud* es $A_i = L_(i+1) - L_i$, y su punto medio se llama *marca de clase* ($m_i$). Cuando todos los intervalos tienen la misma amplitud, las clases son *homogéneas*.
+Cuando una variable cuantitativa toma muchos valores distintos (edades, montos, tiempos), una tabla dato a dato resulta demasiado larga para cumplir su objetivo: brindar información. En ese caso, los valores se agrupan en *intervalos de clase*. Cada intervalo $\[L_i ; L_(i+1))$ incluye su límite inferior y excluye el superior; su *amplitud* es $A_i = L_(i+1) - L_i$, y su punto medio se llama *marca de clase* ($m_i$). Cuando todos los intervalos tienen la misma amplitud, las clases son *homogéneas*.
 
 Si no hay un criterio previo (por ejemplo, franjas de edad fijadas por una norma), una regla empírica para decidir cuántos intervalos usar es la *regla de Sturges*:
 
@@ -160,9 +160,16 @@ Si no hay un criterio previo (por ejemplo, franjas de edad fijadas por una norma
 donde $K$ es la cantidad de intervalos de clase y $n$, la cantidad de datos. Los corchetes simbolizan la parte entera, y la amplitud se elige de modo que los límites sean valores accesibles de leer. La expresión es equivalente a $K = [1 + log_2 n]$: como $3,322 approx 1 \/ log_(10) 2$, por la propiedad de cambio de base $3,322 dot log_(10) n approx log_(10) n \/ log_(10) 2 = log_2 n$, que también puede calcularse como $ln n \/ ln 2$.
 
 #ejemplo("Mutual")[Se registró la edad de los 120 asociados activos de una mutual de la ciudad de Santa Fe al 30 de septiembre de 2026. La menor edad es 30 años y la mayor, 77. Con la regla de Sturges, $K = [1 + 3,322 dot log_(10) 120] = [ 1 + 3,322 dot 2,079]$ , es decir, 8 intervalos. Como los datos van de 30 a 77 años, se toman intervalos de amplitud 6, desde 30 hasta 78: $(78 - 30) \/ 8 = 6$.
-#tabla(([Edad (en años cumplidos)], [Cantidad de asociados], [% de asociados], [Cantidad de asociados de menor edad]), ([\[30 ; 36)], [6], [5,0], [0]), ([\[36 ; 42)], [11], [9,2], [6]), ([\[42 ; 48)], [18], [15,0], [17]), ([\[48 ; 54)], [24], [20,0], [35]),
-    ([\[54 ; 60)], [22], [18,3], [59]), ([\[60 ; 66)], [17], [14,2], [81]), ([\[66 ; 72)], [13], [10,8], [98]), ([\[72 ; 78)], [9], [7,5], [111]),
-    ([Total], [120], [100,0], []),
+#tabla(([Edad (en años cumplidos)], [Cantidad de asociados], [% de asociados], [Cantidad de asociados con edad menor al límite superior]),
+  ([\[30 ; 36)], [6], [5,0], [6]),
+  ([\[36 ; 42)], [11], [9,2], [17]),
+  ([\[42 ; 48)], [18], [15,0], [35]),
+  ([\[48 ; 54)], [24], [20,0], [59]),
+  ([\[54 ; 60)], [22], [18,3], [81]),
+  ([\[60 ; 66)], [17], [14,2], [98]),
+  ([\[66 ; 72)], [13], [10,8], [111]),
+  ([\[72 ; 78)], [9], [7,5], [120]),
+  ([Total], [120], [100,0], []),
   titulo: [Distribución de los asociados activos de una mutual de la ciudad de Santa Fe según edad. 30 de septiembre de 2026], fuente: [Padrón de asociados de la mutual.], total: true, alinear: (center, center, center, center), columnas: (2.7cm, 2.5cm, 2.3cm, 3.4cm))
 #lectura[Uno de cada tres asociados activos (39 de 120, es decir, el 32,5 %) tiene 60 años o más, y solo el 14,2 % es menor de 42 años. La mutual puede usar esta información para orientar sus servicios hacia los asociados de mayor edad y diseñar estrategias para incorporar asociados jóvenes.]]
 
@@ -184,6 +191,8 @@ El gráfico adecuado depende del tipo de dato. Como en las tablas, todo gráfico
     ([Cuantitativos agrupados en intervalos de clase], [Histograma y polígono de frecuencias], [El área es proporcional a la cantidad de datos]),
     ([Cuantitativos agrupados en intervalos de clase], [Ojiva], [Frecuencias acumuladas]),
     )
+    
+#tener[Los gráficos de una distribución de frecuencias pueden construirse con frecuencias absolutas, relativas o relativas porcentuales. Como unas se obtienen de las otras dividiendo por $n$ (y multiplicando por 100), la forma del gráfico es la misma: solo cambia la escala del eje que representa las frecuencias. Para comparar distribuciones de conjuntos de datos con distinta cantidad de observaciones conviene usar frecuencias relativas, porque las absolutas dependen del tamaño de cada conjunto.]
 
 #ejemplo("Cooperativa: sectores y barras simples")[
 #figura([Distribución de los asociados de la sucursal Centro de una cooperativa de servicios públicos según nivel de satisfacción con el servicio. Año 2025],
@@ -208,14 +217,14 @@ El gráfico adecuado depende del tipo de dato. Como en las tablas, todo gráfico
   bastones((1, 2, 3, 4, 5, 6, 7), (3, 8, 12, 15, 8, 3, 1), max: 16, paso: 2, ancho: 10cm,
     ylab: [Cantidad de hogares], xlab: [Cantidad de integrantes del hogar]),
   fuente: [Registro de asistencia del comedor comunitario.])
-#lectura[Los bastones finos y separados indican que la variable solo toma valores enteros: no hay hogares de 2,5 integrantes. La cantidad de integrantes más frecuente es 4.]]
+#lectura[Los bastones finos y separados indican que la variable solo toma valores discretos ( en este caso enteros): no hay hogares de 2,5 integrantes. La cantidad de integrantes más frecuente es 4.]]
 
 #ejemplo("Mutual: histograma con corte en el eje de la variable")[
 #figura([Distribución de los asociados activos de una mutual de la ciudad de Santa Fe según edad. 30 de septiembre de 2026],
   histograma((30, 36, 42, 48, 54, 60, 66, 72, 78), (6, 11, 18, 24, 22, 17, 13, 9), max: 30, paso: 5,
     ylab: [Cantidad de asociados], xlab: [Edad (en años cumplidos)]),
   fuente: [Padrón de asociados de la mutual.], obs: [El eje horizontal se cortó entre 0 y 30 años, porque no hay asociados menores de 30.])
-#lectura[Los rectángulos están unidos porque la edad se agrupó en intervalos contiguos. Como las clases son homogéneas, la altura de cada rectángulo refleja la cantidad de asociados de cada intervalo: la franja de 48 a 54 años es la de mayor frecuencia.]]
+#lectura[Los rectángulos están unidos porque la edad se agrupó en intervalos de números reales. Como las clases son homogéneas, la altura de cada rectángulo refleja la cantidad de asociados de cada intervalo: la franja de 48 a 54 años es la de mayor frecuencia.]]
 
 #tener[*El eje de las frecuencias nunca se corta*: siempre empieza en cero. Si se corta, la comparación se distorsiona. En cambio, *el eje de la variable cuantitativa sí puede cortarse* cuando los datos están lejos del cero, como en el histograma de las edades.
 
@@ -237,7 +246,7 @@ Cuando se comparan montos de distintos períodos (ventas, sueldos, ingresos, cos
 
 #defi("Moneda corriente")[Un monto está expresado *en moneda corriente* (*a precios corrientes* o en *valores nominales*) cuando está medido en pesos de cada período, tal como se registró.]
 
-#defi("Moneda constante")[Un monto está expresado *en moneda constante* (*a precios constantes* o en *valores reales*) cuando está medido en pesos de un mismo período de referencia, de modo que se elimina el efecto de la variación de los precios.]
+#defi("Moneda constante")[Un monto está expresado *en moneda constante* (*a precios constantes* o en *valores reales*) cuando está medido en pesos de un mismo período de referencia, de modo que se elimina el efecto de la variación de los precios respecto a la inflación.]
 
 #defi("Índice de Precios al Consumidor (IPC)")[Es un indicador que mide la variación de los precios de una canasta de bienes y servicios que consumen los hogares, con respecto a un período base, en el que el índice vale 100.]
 
@@ -245,11 +254,14 @@ En la Argentina, el IPC lo publica el Instituto Nacional de Estadística y Censo
 
 Para pasar un monto de moneda corriente a moneda constante se lo *deflacta*, es decir, se lo divide por un índice de precios. El IPC actúa como *deflactor*:
 
-#formula([Monto a precios constantes], $V_t^"const" = V_t^"corr" dot "IPC"_"ref" / "IPC"_t$)<f-deflactar>
+#formula([Monto a precios constantes], $V_i^((j)) = V_i dot "IPC"_(j\/0) / "IPC"_(i\/0)$)<f-deflactar>
 
-donde $V_t^"corr"$ es el monto del período $t$ a precios corrientes, $"IPC"_t$ es el índice de ese período y $"IPC"_"ref"$, el del período de referencia en cuyos pesos se quieren expresar los montos. Si se toma como referencia el período base ($"IPC"_"ref" = 100$), los montos quedan expresados en pesos del período base. Para comparar dos períodos se usa la variación porcentual:
+donde $V_i$ es el monto del período $i$ (período actual) a precios corrientes, $"IPC"_(i\/0)$ es el índice de ese período y $"IPC"_(j\/0)$ el del período $j$, cuyos pesos se quieren usar para expresar el monto. Ambos índices tienen base en el período $0$, es decir, $"IPC"_(0\/0) = 100$. Así, $V_i^((j))$ es el monto del período $i$ expresado en pesos del período $j$.
 
-#formula([Variación porcentual], $"Var" % = (V_t / V_(t_0) - 1) dot 100$)
+Si se toma $j = 0$, la fórmula queda $V_i^((0)) = V_i dot 100 / "IPC"_(i\/0)$ y los montos quedan expresados en pesos del período base. Para comparar dos períodos se usa la variación porcentual:
+
+
+#formula([Variación porcentual], $"Var" % = (V_i / V_(t_j) - 1) dot 100$)
 
 #ejemplo("Mutual")[La mutual ofrece tres planes de cobertura, que forman una variable ordinal: básico, intermedio y superior. Para saber si las actualizaciones de la cuota acompañaron la inflación, se comparan los ingresos de diciembre de 2024 y de diciembre de 2025 en pesos de un mismo mes.
 #tabla(([Plan de cobertura], [Dic. 2024 a precios corrientes (millones de \$)], [Dic. 2024 a precios constantes de dic. 2025 (millones de \$)], [Dic. 2025 (millones de \$)], [Variación a precios constantes (%)]), ([Básico], [18,0], [23,9], [25,8], [+7,7]),
@@ -259,7 +271,7 @@ donde $V_t^"corr"$ es el monto del período $t$ a precios corrientes, $"IPC"_t$ 
   titulo: [Ingresos por cuotas sociales de una mutual de la ciudad de Santa Fe según plan de cobertura, a precios corrientes y a precios constantes de diciembre de 2025. Diciembre de 2024 y diciembre de 2025], fuente: [Ingresos: área contable de la mutual (datos ficticios). IPC: Instituto Provincial de Estadística y Censos (IPEC) de Santa Fe, Índice de Precios al Consumidor, nivel general (base 2014 = 100): diciembre de 2024 = 14.839,1; diciembre de 2025 = 19.743,0.], total: true, columnas: (2.3cm, 2.6cm, 3.9cm, 2.6cm, 2.6cm))
 
 #paso([Deflactar])[Se expresan los montos de diciembre de 2024 en pesos de diciembre de 2025 con la fórmula @f-deflactar. El cociente de los índices es $19.743,0 \/ 14.839,1 approx 1,3305$; por ejemplo, para el plan básico:
-$ V_"dic 2024"^"const" = 18,0 dot (19.743,0) / (14.839,1) approx 23,9 "millones." $]
+$ V_"dic 2024"^"dic 2025" = 18,0 dot (19.743,0) / (14.839,1) approx 23,9 "millones." $]
 
 #paso([Comparar])[Con los dos años en pesos de diciembre de 2025:
 - plan básico: $(25,8 \/ 23,9 - 1) dot 100 approx +7,7 %$;
@@ -270,7 +282,7 @@ A precios corrientes, en cambio, el total habría crecido un $(66,6 \/ 52,0 - 1)
   barras(("Básico", "Intermedio", "Superior"), (23.9, 29.3, 16.0), (25.8, 28.4, 12.4),
     leyenda: ([Diciembre de 2024], [Diciembre de 2025]), temporal: true, ylab: [Ingresos (millones de \$ de dic. 2025)], xlab: [Plan de cobertura],
     max: 35, paso: 5, ancho: 11cm, alto: 4.4cm, dec: 1, ancho-barra: 1.1cm),
-  fuente: [Área contable de la mutual (datos ficticios), deflactados con el IPC de Santa Fe (IPEC).], obs: [En este gráfico la altura de cada barra representa pesos de ingresos, no cantidad de asociados. El orden de los planes lo da la variable (ordinal).])
+  fuente: [Área contable de la mutual (datos ficticios), deflactados con el IPC de Santa Fe (IPEC).], obs: [En este gráfico la altura de cada barra representa pesos de ingresos, cada peso asignado a algún plan es la unidad experimental. El orden de los planes lo da la variable (ordinal).])
 
 #figura([Variación de los ingresos por cuotas sociales de una mutual de la ciudad de Santa Fe a precios constantes, según plan de cobertura. Diciembre de 2025 respecto de diciembre de 2024],
   bidireccional(("Básico", "Intermedio", "Superior", "Total"), (7.7, -3.0, -22.3, -3.7), desde: -30, hasta: 10, paso: 5,
@@ -279,7 +291,7 @@ A precios corrientes, en cambio, el total habría crecido un $(66,6 \/ 52,0 - 1)
 
 #lectura[En pesos de cada mes, los ingresos parecen haber crecido un 28,1 %; pero los precios en Santa Fe subieron un 33,0 %, y a precios constantes los ingresos totales cayeron un 3,7 %. La caída no fue pareja: el plan básico creció un 7,7 % en términos reales, el intermedio cayó un 3,0 % y el superior un 22,3 %. La comisión directiva debería analizar qué pasa con el plan superior (bajas de asociados, pasaje a planes más baratos o cuotas desactualizadas) antes de fijar un nuevo aumento.]]
 
-#tener[El título o el encabezado debe indicar siempre si los montos están *a precios corrientes* o *a precios constantes*, y de qué período. Comparar montos de distintos períodos sin deflactarlos es otra forma de presentar los datos de manera engañosa. Los montos a precios constantes se retoman en la Unidad 3 (Series de tiempo), sección 3.2, para analizar la evolución de una serie anual.]
+#tener[El título o el encabezado debe indicar siempre si los montos están *a precios corrientes* o *a precios constantes*, y de qué período. Comparar montos de distintos períodos sin deflactarlos es otra forma de presentar los datos de manera engañosa. ]
 
 #sec([Medidas de tendencia central], min: 15)<s-tendencia>
 
@@ -289,10 +301,10 @@ A precios corrientes, en cambio, el total habría crecido un $(66,6 \/ 52,0 - 1)
 Las fórmulas de esta unidad usan una notación que conviene tener clara desde el principio.
 
 #tener(titulo: [NOTACIÓN · SUBÍNDICES Y SUMATORIA], partir: true)[
-- $x$ designa la variable, y $x_i$, el valor observado en la unidad experimental $i$. El *subíndice* $i$ es un contador: $x_1$ es el primer dato registrado, $x_2$ el segundo, y así hasta $x_n$, donde $n$ es la cantidad de datos.
+- $X$ designa la variable, y $x_i$, el valor observado en la unidad experimental $i$. El *subíndice* $i$ es un contador: $x_1$ es el primer dato registrado, $x_2$ el segundo, y así hasta $x_n$, donde $n$ es la cantidad de datos.
 - El paréntesis en el subíndice indica *lote ordenado*: $x_((1))$ es el menor valor, $x_((2))$ el segundo menor, …, $x_((n))$ el mayor. Se los llama *estadísticos de orden*.
 - La letra griega $sum$ (sigma mayúscula) indica una *sumatoria*. La expresión $sum_(i=1)^n x_i$ se lee «sumatoria de $x_i$, para $i$ desde 1 hasta $n$» y significa $x_1 + x_2 + dots + x_n$.
-- En los datos agrupados, $k$ es la cantidad de categorías o intervalos, $f_i$ la frecuencia de la categoría o intervalo $i$, y $m_i$ su marca de clase.]
+- En los datos agrupados, $k$ es la cantidad de intervalos, $f_i$ la frecuencia del intervalo $i$, y $m_i$ su marca de clase.]
 
 #ejemplo("Cadena de ferreterías")[Las ventas semanales (en millones de \$) de las cuatro sucursales de una cadena de ferreterías fueron $x_1 = 12$, $x_2 = 8$, $x_3 = 15$ y $x_4 = 10$. Entonces $n = 4$, $sum_(i=1)^4 x_i = 12 + 8 + 15 + 10 = 45$ y $sum_(i=1)^4 x_i^2 = 144 + 64 + 225 + 100 = 533$. Ordenado el lote, $x_((1)) = 8$ y $x_((4)) = 15$. Observen que $sum x_i^2 = 533$ no es lo mismo que $(sum x_i)^2 = 2.025$.]
 
@@ -303,7 +315,7 @@ Puede haber más de una moda o ser única. Se puede calcular en cualquier escala
 #defi("Mediana (Me)")[Es el valor de la variable al que le corresponde la posición central cuando el lote está ordenado:
 #formula([Posición de la mediana], caso: [datos sin agrupar], $Pos Me = (n + 1) / 2$)]
 
-Si la cantidad de datos $n$ es impar, la posición es un número entero y la mediana es el dato que ocupa esa posición: con $n = 9$, $Me = x_((5))$. Si $n$ es par, la posición cae entre dos datos y la mediana es el promedio de los dos valores centrales: con $n = 10$, $Pos Me = 5,5$ y $Me = (x_((5)) + x_((6))) \/ 2$. Es el mismo procedimiento de interpolación que se usa para los percentiles (@s-posicion). La mediana se puede calcular desde la escala ordinal, puede no ser representativa y no se ve afectada por valores extremos.
+Si los datos están agrupados en intervalos de clase la fórmula anterior cambia a: $Pos Me = n/ 2$. Si la cantidad de datos $n$ es impar, la posición es un número entero y la mediana es el dato que ocupa esa posición: con $n = 9$, $Me = x_((5))$. Si $n$ es par, la posición cae entre dos datos y la mediana es el promedio de los dos valores centrales: con $n = 10$, $Pos Me = 5,5$ y $Me = (x_((5)) + x_((6))) \/ 2$. La mediana se puede calcular desde la escala ordinal, puede no ser representativa y no se ve afectada por valores extremos.
 
 #defi("Media aritmética")[Es el promedio aritmético del lote de datos: la suma de todos los datos dividida por la cantidad de datos.
 #formula([Media aritmética], caso: [datos sin agrupar], $overline(x) = (sum_(i=1)^n x_i) / n$)]
@@ -312,23 +324,22 @@ La media requiere escala numérica, es afectada por valores extremos y es el pun
 
 #ejemplo("Fundación")[Sueldos de bolsillo (en miles de \$) de los nueve integrantes del área administrativa de una fundación en septiembre de 2026, ya ordenados:
 #lote(850, 900, 920, 950, 980, 1000, 1050, 3200, 4500)
-La media es $overline(x) = 14.350 \/ 9 approx 1.594,4$ miles de pesos. La posición de la mediana es $(9 + 1) \/ 2 = 5$, de modo que $Me = x_((5)) = 980$ miles de pesos.
+La media es $overline(x) = 14.350 \/ 9 approx 1.594,4$ miles de pesos. La posición de la mediana es $(9 + 1) \/ 2 = 5$, de modo que $Me = x_((5)) = 980$ miles de pesos.Como no hay datos que se repiten no hay moda.
 
-#lectura[Siete de las nueve personas cobran menos que el promedio: los dos sueldos más altos lo empujan hacia arriba. La mediana describe mejor lo que gana la mayoría del área: la mitad cobra 980 mil pesos o menos. Por eso la promesa del político es imposible: siempre habrá personas por debajo del promedio.]]
+#lectura[Siete de las nueve personas cobran menos que el promedio: los dos sueldos más altos lo empujan hacia arriba. La mediana describe mejor lo que gana la mayoría del área: la mitad cobra 980 mil pesos o menos. Por eso la promesa del político es imposible: siempre habrá personas por debajo del promedio, salvo que todos cobren lo mismo]]
 
 #subsec[Media y mediana con datos agrupados en intervalos]
 Cuando solo se dispone de la tabla agrupada, se supone que todos los datos de un intervalo toman el valor de su marca de clase. El resultado es una *aproximación*.
 
 #formula([Media aritmética], caso: [datos agrupados], $overline(x) approx (sum_(i=1)^k m_i dot f_i) / n$)
-#formula([Mediana], caso: [datos agrupados], $Me approx L_i + (n\/2 - F_(i))/f_i dot A_i$)<f-mediana-agrupados>
+#formula([Mediana], caso: [datos agrupados], $Me approx L_i$)<f-mediana-agrupados>
 
-En la fórmula @f-mediana-agrupados, el intervalo $\[L_i ; L_(i+1))$ es el que contiene la posición central, $F_i$ es la cantidad de datos menores que $L_i$ (la frecuencia acumulada «menor que» de ese intervalo), $f_i$ su frecuencia y $A_i$ su amplitud.
+En la fórmula @f-mediana-agrupados, el intervalo $i$ es el que tiene una frecuencia acumulada porcentual de al menos 50%.
 
 #ejemplo("Mutual")[Con la tabla de edades de los 120 asociados (@s-tablas), las marcas de clase son 33, 39, 45, 51, 57, 63, 69 y 75. Entonces:
 $ sum_(i=1)^8 m_i f_i = 33 dot 6 + 39 dot 11 + 45 dot 18 + 51 dot 24 + 57 dot 22 + 63 dot 17 + 69 dot 13 + 75 dot 9 = 6.558 $
 y $overline(x) approx 6.558 \/ 120 approx 54,7$ años.
-Para la mediana, $n \/ 2 = 60$. Hay 59 asociados menores de 54 años y 81 menores de 60, de modo que el dato central está en el intervalo $\[54 ; 60)$: $Me approx 54 + (60 - 59) \/ 22 dot 6 approx 54,3$ años.
-
+Para la mediana, $n \/ 2 = 60$. Hay 59 asociados menores de 54 años y 81 menores de 60, de modo que el dato central está en el intervalo $\[54 ; 60)$. Se toma como mediana su marca de clase: $"Me" approx (54 + 60) \/ 2 = 57$ años.
 #lectura[La edad promedio de los asociados es de aproximadamente 54,7 años, y la mitad de ellos tiene 54,3 años o menos. Como la media y la mediana son muy parecidas, la distribución de las edades es aproximadamente simétrica: ambas medidas describen bien la edad típica del padrón.]]
 
 #tener[Elegir qué medida usar también es tomar una decisión. En el comedor comunitario, la moda es 4 integrantes (la cantidad más frecuente) y sirve para planificar; en la cooperativa, con datos ordinales, la moda y la mediana son las medidas posibles.]
@@ -349,13 +360,14 @@ Para la mediana, $n \/ 2 = 60$. Hay 59 asociados menores de 54 años y 81 menore
 
 #formula([Posición de un percentil], caso: [datos sin agrupar], $Pos P_i = ((n + 1) dot i) / 100$)
 
-Cuando la posición no es un número entero, el valor se obtiene interpolando entre los dos estadísticos de orden vecinos. Por ejemplo, si $Pos P_(25) = 30,25$, entonces $P_(25) = x_((30)) + 0,25 dot (x_((31)) - x_((30)))$.
+Cuando la posición no es un número entero, se separa en su parte entera $e$ y su parte decimal $d$, es decir, $"Pos" = e + d$, y el valor se obtiene interpolando entre los dos estadísticos de orden vecinos: se parte de $x_((e))$ y se le suma la fracción $d$ de la distancia hasta $x_((e+1))$. Por ejemplo, si $"Pos" P_(25) = 30,25$, la parte entera es $30$ y la parte decimal es $0,25$, de modo que
+$ P_(25) = underbrace(x_((30)), "parte entera") + underbrace("0,25", "parte decimal") dot (x_((31)) - x_((30))) $
 
 #subsec[Cómo se lee la notación]
 #tabla(([Resultado informado], [Cómo se interpreta]), ([$P_(80) = 1.450$ (sueldos, en miles de \$, de los empleados de una empresa de transporte en septiembre de 2026)], [Aproximadamente el 80 % de los empleados cobra 1.450 mil pesos o menos, y el 20 % restante cobra más.]),
     ([$D_1 = 2$ (días de demora en la entrega de los envíos de una empresa de logística en octubre de 2026)], [Aproximadamente el 10 % de los envíos se entregó en 2 días o menos; el 90 % demoró más de 2 días.]),
     ([$Q_3 = 38$ (monto, en miles de \$, de las compras con tarjeta en un supermercado el sábado 3 de octubre de 2026)], [Aproximadamente el 75 % de las compras fue de 38 mil pesos o menos; una de cada cuatro superó ese monto.]),
-  titulo: [Ejemplos de lectura de medidas de posición en distintas organizaciones], fuente: [Elaboración propia de la cátedra.], alinear: (left, left), columnas: (4.4cm, 1fr))
+  titulo: [Ejemplos de lectura de medidas de posición en distintas organizaciones], alinear: (left, left), columnas: (4.4cm, 1fr))
 
 #ejemplo("Centro de atención al cliente")[Duración (en minutos) de las 23 llamadas atendidas por un operador del centro de atención al cliente de una empresa de servicios de internet de Santa Fe, el martes 6 de octubre de 2026 entre las 8 y las 12, ya ordenadas:
 #lote(2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 11, 12, 13, 15, 24, 38)
@@ -404,12 +416,16 @@ A diferencia de la varianza, la desviación estándar se expresa en la misma uni
 
 #tener[El rango solo usa dos valores y es muy sensible a un valor alejado. Para comparar la variabilidad de lotes con medias distintas o con distintas unidades (por ejemplo, precios de quesos por kilo y de leches por litro), se usa el coeficiente de variación, que no tiene unidad de medida.]
 
-#sec([Forma de la distribución y diagrama de caja], min: 10)<s-forma>
+#sec([Simetría de la distribución y diagrama de caja], min: 10)<s-forma>
 
 #pregunta("Centro de atención al cliente")[Dos llamadas duraron mucho más que el resto. ¿Fue un error de registro, un caso aislado o un problema del proceso de atención?]
 
-#subsec[Forma de la distribución]
-Una distribución es *simétrica* cuando sus dos mitades son aproximadamente iguales alrededor del centro; en ese caso, media y mediana coinciden o están muy cerca, como en las edades de los asociados de la mutual. Es *asimétrica a la derecha* (positiva) cuando tiene una cola hacia los valores altos, como los sueldos de la fundación o la duración de las llamadas; allí la media queda por encima de la mediana. Es *asimétrica a la izquierda* (negativa) cuando la cola se extiende hacia los valores bajos.
+#subsec[Simetría de la distribución]
+Una distribución es *simétrica* respecto de un valor $c$ cuando los valores que se encuentran a igual distancia de $c$, uno por debajo y otro por encima, tienen la misma frecuencia. Gráficamente, el eje vertical trazado en $c$ divide la representación en dos mitades que son imagen especular una de la otra. En ese caso, la media y la mediana coinciden en $c$ (o toman valores muy próximos, si la simetría es aproximada). En la mutual, por ejemplo, la edad promedio y la mediana son prácticamente iguales: hay tantos asociados unos años por debajo de la edad típica como unos años por encima, y cualquiera de las dos medidas sirve para describir la edad de un asociado típico.
+
+Una distribución es *asimétrica a la derecha* (o de asimetría positiva) cuando las frecuencias se concentran en los valores bajos y la distribución presenta una cola que se extiende hacia los valores altos. Los pocos valores extremos altos desplazan la media hacia arriba, de modo que, en general, $ "Me" < overline(x)$. En la fundación, la mayoría de los empleados cobra sueldos cercanos al mínimo de la escala y unos pocos cargos jerárquicos cobran mucho más: el sueldo promedio resulta mayor que el que percibe la mayoría, y la mediana describe mejor el sueldo de un empleado típico. Con las llamadas ocurre algo similar: casi todas son breves, pero algunas muy largas elevan la duración promedio, que deja de representar a la llamada habitual.
+
+Una distribución es *asimétrica a la izquierda* (o de asimetría negativa) cuando la cola se extiende hacia los valores bajos. En ese caso la media queda por debajo de la mediana y, en general, $overline(x) < "Me" < "Mo"$. Por ejemplo, en un examen sencillo la mayoría de los estudiantes obtiene calificaciones altas y solo unos pocos obtienen notas muy bajas: esas pocas notas bajan el promedio, que subestima el rendimiento de un estudiante típico del curso.
 
 #columnas(
   figura(none, histograma((0, 1, 2, 3, 4, 5, 6, 7), (2, 5, 9, 12, 9, 5, 2), ancho: 4.2cm, alto: 2.4cm, max: 12, paso: 4), epigrafe: [Simétrica]),
@@ -461,6 +477,23 @@ En el diagrama anterior, el círculo vacío marca un valor alejado y la cruz, un
 #lectura[La mitad de las llamadas duró entre 5 y 11 minutos. La distribución es asimétrica a la derecha: la media (9,3 minutos) supera a la mediana (7 minutos) y la cola derecha es más larga que la izquierda. Hay dos valores atípicos a la derecha: 24 minutos (alejado) y 38 minutos (muy alejado). Antes de sacar conclusiones, hay que volver a la fuente: si fueron errores de registro, se corrigen; si ocurrieron, se investiga qué tipo de consulta las originó, por ejemplo, para derivar esos casos al área técnica.]]
 
 #tener[Las zonas de valores alejados y muy alejados se calculan para detectar atípicos, pero no se dibujan en el diagrama. El diagrama de caja también permite comparar varios lotes sobre una misma escala, por ejemplo, la duración de las llamadas de distintos operadores o de distintos días.]
+#subsec[Qué hacer con los valores alejados]
+Detectar un valor alejado no es motivo suficiente para eliminarlo. Un valor atípico es, ante todo, una señal que obliga a volver a la fuente y preguntarse por qué ocurrió. El tratamiento sigue tres pasos.
+
++ *Verificar.* Revisar si el valor es un error de registro, de carga o de medición (por ejemplo, un 380 en lugar de 38, o una unidad equivocada). Si es un error y puede corregirse con la fuente, se corrige; si no puede corregirse, se descarta.
++ *Analizar.* Si el valor es real, investigar qué lo explica: puede deberse a una situación excepcional (un corte de servicio, un reclamo complejo) o pertenecer a otra población (una llamada de un cliente corporativo en una base de clientes particulares). Muchas veces el valor alejado es el dato más informativo del conjunto.
++ *Decidir y comparar.* Si el valor es real y pertenece a la población estudiada, se conserva. En ese caso conviene describir la distribución con medidas resistentes, como la mediana y el rango intercuartílico, que casi no se ven afectadas por él. Para ver cuánto influye el valor, se pueden calcular las medidas con y sin él y comparar los resultados.
+#tener[Si se decide excluir un valor, el informe debe decirlo explícitamente: cuántos valores se excluyeron, cuáles eran, por qué motivo y cómo cambian los resultados al quitarlos (por ejemplo, la media con y sin ese dato). Eliminar datos sin informarlo distorsiona las conclusiones y le quita al lector la posibilidad de evaluarlas.]
+
+#subsec[Cómo se lee la asimetría en el diagrama de caja]
+El diagrama de caja divide los datos en cuatro partes con igual cantidad de observaciones (25 % cada una). Por eso, cuando un tramo del diagrama es más largo que otro, no significa que tenga más datos, sino que esos datos están más dispersos. La simetría o asimetría de la distribución se reconoce comparando las longitudes de los tramos a cada lado de la mediana: en una distribución asimétrica, la mediana se acerca al extremo de la caja opuesto a la cola, y el bigote del lado de la cola es más largo. El diagrama no permite, en cambio, apreciar otros rasgos de la forma, como la cantidad de modos: para eso se recurre al histograma.
+
+#figura([Asimetría de la distribución vista en la curva de frecuencias y en el diagrama de caja],
+  image("asimetria_caja.svg", width: 100%),
+  fuente: [Elaboración propia.])
+
+#lectura[En las llamadas, la mediana está más cerca de $Q_1$ que de $Q_3$ ($7 - 5 = 2$ minutos contra $11 - 7 = 4$ minutos), el bigote derecho es más largo que el izquierdo y los dos valores alejados (24 y 38 minutos) están del lado de las duraciones altas. Los tres rasgos indican lo mismo: la distribución es asimétrica a la derecha. Esto coincide con que la media (9,3 minutos) supera a la mediana (7 minutos). Para describir la duración de una llamada típica, el centro de atención debería informar la mediana, porque la media está sesgada por unas pocas llamadas muy largas.]
+
 
 #sec([Tableros de control], min: 5)<s-tableros>
 
@@ -473,7 +506,7 @@ El contenido de un tablero depende de quién decide y con qué frecuencia:
 #tabla(([Nivel], [Quién lo usa], [Qué muestra], [Frecuencia]), ([Estratégico], [Dirección, consejo de administración], [Pocos indicadores agregados, su evolución y su comparación con las metas], [Mensual, trimestral o anual]),
     ([Táctico], [Gerencias de área o de sucursal], [Comparaciones entre áreas, sucursales o productos], [Semanal o mensual]),
     ([Operativo], [Responsables de turno, de proceso o de atención], [Seguimiento del día a día y alertas cuando un valor sale de lo esperado], [Diaria o en tiempo real]),
-  titulo: [Características de los tableros de control según el nivel de decisión], fuente: [Elaboración propia de la cátedra.], alinear: (left, left, left, left), columnas: (2.5cm, 3.4cm, 1fr, 2.6cm))
+  titulo: [Características de los tableros de control según el nivel de decisión], alinear: (left, left, left, left), columnas: (2.5cm, 3.4cm, 1fr, 2.6cm))
 
 Un buen tablero aplica todo lo trabajado en la unidad:
 - cada indicador está definido en tiempo y espacio, y tiene fuente;
@@ -494,7 +527,7 @@ Un buen tablero aplica todo lo trabajado en la unidad:
 #ideas-clave(
   [Describir datos es el primer paso para decidir: ordena, resume y muestra la información.],
   [Una variable estadística se define en tiempo y espacio; los indicadores de gestión se construyen a partir de ellas.],
-  [La población estadística es un conjunto de medidas, no de personas: de las mismas unidades pueden surgir varias poblaciones.],
+  [La población estadística es un conjunto de medidas, no de personas u objetos: de las mismas unidades elementales pueden surgir varias poblaciones.],
   [La escala de medición (nominal, ordinal o numérica) define qué tablas, gráficos y medidas tienen sentido.],
   [Tablas y gráficos se comunican con título («Distribución de…»), encabezados en contexto, leyenda en los ejes y fuente. El eje de las frecuencias nunca se corta.],
   [Los montos de distintos períodos se comparan a precios constantes, deflactados con el IPC.],

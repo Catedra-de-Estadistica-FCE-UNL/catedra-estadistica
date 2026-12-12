@@ -271,7 +271,7 @@ La recta de regresión muestral es $hat(Y) = 15,56 + 1,84 X$.
 
 #lectura[La empresa puede informar un tiempo estimado de alrededor de 32 minutos para un envío de 9 km, aclarando que se trata de un valor promedio sujeto a error. Para distancias superiores a 18 km, es necesario registrar más envíos antes de comprometer un tiempo de entrega.]]
 
-#tener[La ordenada al origen solo se interpreta si hay observaciones con $X$ igual o cercano a cero y si ese valor tiene sentido. En muchos casos no lo tiene: en la relación entre la temperatura y las ventas de bebidas frías, la recta estima ventas negativas para 0 °C. Tampoco es válido utilizar la recta fuera del rango observado de la variable explicativa.]
+#tener[La interpretación de la ordenada al origen solo es válida si hay observaciones con $X$ igual o cercano a cero. Cuando no las hay, suele dar estimaciones sin sentido: en la relación entre la temperatura y las ventas de bebidas frías, la recta estima ventas negativas para 0 °C. Por eso, no es válido utilizar la recta fuera del rango observado de la variable explicativa.]
 
 #sec("2.5", [¿Cuánto se equivoca la recta? Error estándar de estimación], min: 10)
 
@@ -298,17 +298,17 @@ La recta de regresión muestral es $hat(Y) = 15,56 + 1,84 X$.
 La suma de los errores al cuadrado, $sum_(i=1)^n e_i^2$, se expresa en unidades al cuadrado (minutos al cuadrado) y crece con la cantidad de datos, por lo que no resulta adecuada para comunicar ni para comparar. Para expresar el error en las unidades de $Y$ se calcula el error estándar de estimación.
 
 #defi("Error estándar de estimación")[Es la raíz cuadrada de la suma de los errores al cuadrado dividida por $n - 2$:
-#formula([Error estándar de estimación], $S_e = sqrt((sum_(i=1)^n e_i^2) / (n - 2))$)]
+#formula([Error estándar de estimación], $s_e = sqrt((sum_(i=1)^n e_i^2) / (n - 2))$)]
 
 El error estándar de estimación mide la dispersión de los valores observados alrededor de la recta de regresión, y está en las unidades de la variable explicada. Se divide por $n - 2$ porque, para calcular los residuos, se estimaron dos parámetros ($a$ y $b$) con los mismos datos: con solo dos puntos, la recta pasa por ambos y no queda información disponible para medir el error.
 
 #ejemplo("Empresa de logística")[
 $ 
-S_e = sqrt(161\,74 \/ 13) approx 3,53 "minutos."
+s_e = sqrt(161\,74 \/ 13) approx 3,53 "minutos."
 $
 #lectura[Los tiempos de entrega observados se apartan de los estimados por la recta, en promedio, alrededor de 3,5 minutos. Al informar un tiempo estimado, la empresa debe considerar ese margen, que resulta moderado en relación con tiempos de entrega de entre 19 y 52 minutos.]]
 
-#tener[Usamos la notación $S_e$ para no confundir el error estándar de estimación con la covarianza. Excel lo informa como «Error típico» y lo calcula con la función ERROR.TIPICO.XY.]
+#tener[Usamos la notación $S_e$ para no confundir el error estándar de estimación con la covarianza (un concepto que no se aborda en este curso). Excel lo informa como «Error típico» y lo calcula con la función ERROR.TIPICO.XY.]
 
 #sec("2.6", [Descomposición de la variación y coeficiente de determinación], min: 15)
 
@@ -321,6 +321,69 @@ Se requiere una medida relativa, sin unidades. La idea consiste en comparar el e
 
 La variación total mide cuánto varían los valores observados alrededor de su media; la explicada es la parte debida a la relación con $X$, y la no explicada, la parte debida a otros factores.
 
+#figura([Descomposición del desvío total de un envío de 18 km y 52 min en desvío explicado por la recta y desvío no explicado. Empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
+  {
+    let b = 627 / 340
+    let a = 34 - b * 10
+    let ym = 34
+    let (x0, y0) = (18, 52)
+    let yh = a + b * x0
+    let ROJO = rgb("#de5552")
+    let OSC = rgb("#2b3440")
+    let W = 10cm
+    let H = 5cm
+    let L = 26pt
+    let R = 84pt
+    let T = 6pt
+    let B = 22pt
+    let X(x) = L + (W - L - R) * x / 20
+    let Y(y) = T + (H - T - B) * (60 - y) / 60
+    let seg(x1, y1, x2, y2, st) = place(top + left, line(start: (X(x1), Y(y1)), end: (X(x2), Y(y2)), stroke: st))
+    let rot(y, cuerpo) = place(top + left, dx: X(19.6), dy: Y(y) - 7pt, box(width: R - 4pt, text(size: 5.8pt, cuerpo)))
+    stack(dir: ttb, spacing: 4pt,
+      box(width: W, height: H, {
+        for val in range(0, 61, step: 10) {
+          place(top + left, dx: L, dy: Y(val), line(length: W - L - R, stroke: 0.4pt + rgb("#eef1f4")))
+          place(top + left, dy: Y(val) - 3pt, box(width: L - 4pt, align(right, text(size: 5.4pt, fill: TMUTE, str(val)))))
+        }
+        for val in range(0, 21, step: 2) {
+          place(top + left, dx: X(val) - 5pt, dy: H - B + 2pt, box(width: 10pt, align(center, text(size: 5.4pt, fill: TMUTE, str(val)))))
+        }
+        place(top + left, dx: L, dy: H - B, line(length: W - L - R, stroke: 0.5pt + TLINE))
+        place(top + left, dx: L, dy: T, line(start: (0pt, 0pt), end: (0pt, H - B - T), stroke: 0.5pt + TLINE))
+        place(top + left, dx: L, dy: H - 9pt, box(width: W - L - R, align(center, text(size: 5.8pt)[X: distancia del envío (km)])))
+        place(top + left, dx: -2pt, dy: T - 1pt, text(size: 5.8pt)[Y (min)])
+        // media y recta
+        seg(0, ym, 20, ym, (paint: TMUTE, thickness: 0.6pt, dash: "dashed"))
+        place(top + left, dx: X(0.3), dy: Y(ym) - 9pt, text(size: 5.8pt, fill: TMUTE)[$overline(Y) = 34$])
+        seg(0, a, 20, a + b * 20, 0.9pt + TB)
+        // puntos
+        for (x, y) in LP {
+          place(top + left, dx: X(x) - 2.2pt, dy: Y(y) - 2.2pt, circle(radius: 2.2pt, fill: rgb("#9fb7cf"), stroke: 0.4pt + white))
+        }
+        // desvíos del envío destacado
+        seg(x0, ym, x0, yh, 1.6pt + TB)
+        seg(x0, yh, x0, y0, 1.6pt + ROJO)
+        seg(x0, y0, 19.2, y0, (paint: OSC, thickness: 0.4pt, dash: "dotted"))
+        seg(19.2, ym, 19.2, y0, 0.8pt + OSC)
+        seg(19.0, y0, 19.4, y0, 0.8pt + OSC)
+        seg(19.0, ym, 19.4, ym, 0.8pt + OSC)
+        place(top + left, dx: X(x0) - 2.8pt, dy: Y(y0) - 2.8pt, circle(radius: 2.8pt, fill: OSC, stroke: 0.6pt + white))
+        place(top + left, dx: X(x0) - 2pt, dy: Y(yh) - 2pt, circle(radius: 2pt, fill: white, stroke: 0.8pt + TB))
+        rot(56.5, text(fill: ROJO)[*No explicado* \ $y_i - hat(y)_i$ = 3,25])
+        rot(46, text(fill: OSC)[*Total* \ $y_i - overline(Y)$ = 18])
+        rot(36.5, text(fill: TB)[*Explicado* \ $hat(y)_i - overline(Y)$ = 14,75])
+      }),
+      align(center, text(size: 5.8pt, fill: TMUTE)[
+        #box(baseline: -2pt, line(length: 10pt, stroke: 0.9pt + TB)) recta $hat(Y) = 15,56 + 1,844 X$ #h(6pt)
+        #box(baseline: -2pt, line(length: 10pt, stroke: (paint: TMUTE, thickness: 0.6pt, dash: "dashed"))) media de $Y$ #h(6pt)
+        #box(circle(radius: 2.4pt, fill: OSC)) envío observado #h(6pt)
+        #box(circle(radius: 2pt, fill: white, stroke: 0.8pt + TB)) valor estimado por la recta
+      ])
+    )
+  },
+  fuente: [Elaboración propia de la cátedra sobre datos del sistema de seguimiento de envíos de la empresa (datos ficticios).])
+
 #defi("Coeficiente de determinación")[Es el cociente entre la variación explicada y la variación total:
 #formula([Coeficiente de determinación], $r^2 = "SSR" / "SST" = 1 - "SSE" / "SST"$)]
 
@@ -330,7 +393,7 @@ El coeficiente de determinación mide la proporción de la variación total de l
 
 #lectura[Aproximadamente el 87,7 % de la variación del tiempo de entrega se explica por la variación de la distancia, en el modelo lineal. En la cooperativa, la antigüedad explica solo el 15,7 % de la variación de las prendas confeccionadas: si bien la recta puede calcularse, su capacidad explicativa es baja, y otros factores (el tipo de prenda, la máquina, el turno) tienen mayor incidencia.]]
 
-#tener[Un $r^2$ bajo no implica ausencia de relación entre las variables: puede deberse a que intervienen muchos otros factores o a que la forma de la relación es otra. Asimismo, un $r^2$ alto calculado con pocos datos es menos confiable que uno calculado con muchos.]
+#tener[Un $r^2$ bajo no implica ausencia de relación entre las variables: puede deberse a que intervienen muchos otros factores. ]
 
 #sec("2.7", [Coeficiente de correlación lineal], min: 15, video: 4)
 
@@ -351,7 +414,7 @@ En la regresión lineal simple, el valor absoluto de $r$ es la raíz cuadrada de
 
 #video([Regresión lineal: diagrama de dispersión, recta de regresión y coeficiente de correlación con Excel], "https://youtu.be/9MYAIMWJRYs", dur: [3 min])[Paso a paso para construir el diagrama de dispersión, agregar la recta de regresión con su ecuación y obtener $b$, $a$, $hat(Y)$, $r$, $r^2$ y $S_e$ con las funciones de Excel y la herramienta Regresión.]
 
-#leer([Lind, D., Marchal, W. y Wathen, S. _Estadística aplicada a los negocios y la economía_.], [Capítulo 13: regresión lineal y correlación], "https://biblioteca/pegar-enlace-capitulo-13")[Diagrama de dispersión, coeficiente de correlación, recta de mínimos cuadrados, error estándar de estimación y coeficiente de determinación, con ejemplos de negocios.]
+#leer([Lind, D., Marchal, W. y Wathen, S. _Estadística aplicada a los negocios y la economía_.], [Capítulo 13: regresión lineal y correlación], "https://drive.google.com/drive/u/0/folders/1BniWiQ1WdP2yTPKjgXw_fOFuGjnzXSGE")[Diagrama de dispersión, coeficiente de correlación, recta de mínimos cuadrados, error estándar de estimación y coeficiente de determinación, con ejemplos de negocios.]
 
 #sec("2.8", [Correlación no implica causalidad], min: 10)
 
@@ -396,7 +459,7 @@ $alpha$ y $beta$ son los *parámetros* del modelo: características de la poblac
 
 #pregunta("Cooperativa eléctrica")[Una cooperativa quiere promover el pago de la factura por la app. ¿El medio de pago que eligen los asociados depende de la zona donde viven?]
 
-Cuando al menos una de las variables está medida en escala nominal, no corresponde estimar una recta ni calcular $r$. La relación se analiza mediante una *tabla de contingencia* (o de clasificación cruzada).
+Cuando al menos una de las variables está medida en escala nominal, no corresponde estimar una recta ni calcular $r$. La relación se analiza mediante una *tabla de contingencia*.
 
 #ejemplo("Cooperativa eléctrica")[La cooperativa relevó el medio de pago de la factura de septiembre de 2026 en una muestra de 400 asociados.
 
@@ -418,7 +481,7 @@ Como las zonas tienen distinta cantidad de asociados, se comparan los porcentaje
 
 #tener[Si no hubiera asociación, todas las columnas se parecerían a la distribución del total. Esa es la idea de las *frecuencias esperadas*: las que se tendrían si las variables fueran independientes.]
 
-#recurso([¿Hay asociación?], "https://aula-virtual/pegar-enlace-tablero-asociacion", etiqueta: ([AULA VIRTUAL], [TABLERO \ INTERACTIVO]))[Se trabaja en grupos en la clase 4: filtrar por categoría en dos casos de Grano Litoral y ver cuándo cambia el reparto de la otra variable (asociación) y cuándo no (independencia).]
+#recurso([¿Hay asociación?], "https://servicios.unl.edu.ar/aulavirtual/fce/pluginfile.php/216942/mod_resource/content/1/3_tablero_asociacion.html", etiqueta: ([AULA VIRTUAL], [TABLERO \ INTERACTIVO]))[Se trabaja en grupos en la clase 4: filtrar por categoría en dos casos de Grano Litoral y ver cuándo cambia el reparto de la otra variable (asociación) y cuándo no (independencia).]
 
 #formula([Frecuencia esperada], $e_(i j) = ("total de la fila" i dot "total de la columna" j) / n$)
 #formula([Estadístico ji cuadrado], $chi^2 = sum_(i=1)^f sum_(j=1)^c (o_(i j) - e_(i j))^2 / e_(i j)$)
@@ -464,7 +527,7 @@ $ r_s = 1 - (6 dot 14) / (8 (64 - 1)) = 1 - 84 / 504 approx 0,83 $
 
 #video([Asociación de atributos], "https://youtu.be/b18Q8vzyzbo", dur: [3 min])[Paso a paso para armar una tabla de contingencia con una tabla dinámica, calcular las frecuencias esperadas y obtener los valores de $chi^2$ y $C$]
 
-#leer([Lind, D., Marchal, W. y Wathen, S. _Estadística aplicada a los negocios y la economía_.], [Capítulos 15 y 16: métodos no paramétricos (tablas de contingencia y análisis de datos ordinales)], "https://biblioteca/pegar-enlace-capitulos-15-16")[Amplía el análisis de tablas de contingencia y el coeficiente de correlación por rangos.]
+#leer([Lind, D., Marchal, W. y Wathen, S. _Estadística aplicada a los negocios y la economía_.], [Capítulos 15 y 16: métodos no paramétricos (tablas de contingencia y análisis de datos ordinales)], "https://drive.google.com/drive/u/0/folders/1BniWiQ1WdP2yTPKjgXw_fOFuGjnzXSGE")[Amplía el análisis de tablas de contingencia y el coeficiente de correlación por rangos.]
 
 #pagebreak(weak: true)
 #sec("2.12", [¿Qué incorporamos al tablero construido en la Unidad 1?], min: 20)
@@ -487,10 +550,10 @@ En la Unidad 1, el tablero de la semana del 14 al 20 de septiembre se construyó
   [Las relaciones de la gestión son estadísticas, no determinísticas: la recta da un promedio estimado y siempre deja un error.],
   [Antes de calcular, se define cuál es la variable explicativa y cuál la explicada, y se mira el diagrama de dispersión.],
   [La recta de mínimos cuadrados es la que hace mínima la suma de los errores al cuadrado y pasa por $(overline(X) ; overline(Y))$.],
-  [La pendiente se interpreta como cambio promedio estimado; la ordenada, solo si tiene sentido; nunca se extrapola fuera del rango observado.],
-  [$S_e$ dice cuánto se equivoca la recta en las unidades de $Y$; $r^2$, qué proporción de la variación explica; $r$, la intensidad y el sentido de la relación lineal.],
-  [Correlación no implica causalidad: antes de afirmar una causa, se buscan terceras variables.],
+  [La pendiente se interpreta como cambio promedio estimado; la interpretación de la ordenada es válida solo si tiene sentido; nunca se extrapola fuera del rango observado de la variable explicativa.],
+  [$s_e$ dice cuánto se equivoca la recta en las unidades de $Y$; $r^2$, qué proporción de la variación explica; $r$, la intensidad y el sentido de la relación lineal.],
+  [Correlación no implica causalidad: antes de afirmar una causa, se analiza el contexto],
   [Los gráficos de residuos permiten analizar si se cumplen los supuestos del modelo.],
-  [Con variables nominales se usa el coeficiente de contingencia; con ordinales, el de Spearman.],
-  [Cada resultado obtenido con IA se verifica con el software.],
+  [Con variables ambas en escalas nominales se usa el coeficiente de contingencia; con ordinales, el de Spearman.Si las variables no tienen la misma escala debe bajarse la medición a la escala inferior],
+  [Cada resultado obtenido con IA se verifica con el software y las conclusiones se analizan de manera crítica}],
 )

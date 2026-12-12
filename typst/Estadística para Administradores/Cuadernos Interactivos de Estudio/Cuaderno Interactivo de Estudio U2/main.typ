@@ -2,8 +2,8 @@
 #show: cuaderno.with(asignatura: "ea", unidad: 2, titulo: [Regresión y asociación: relacionar variables para decidir], guiones: false, formulas-con-unidad: true)
 #let p = colores("ea")
 
-#let LX = (2, 4, 5, 7, 8, 10, 12, 13, 15, 18)
-#let LY = (22, 20, 29, 33, 26, 31, 43, 37, 41, 52)
+#let LX = (2, 4, 5, 6, 7, 8, 8, 10, 10, 12, 13, 14, 15, 18, 18)
+#let LY = (22, 19, 28, 24, 33, 26, 31, 35, 29, 43, 37, 43, 41, 52, 47)
 #let LP = LX.zip(LY)
 #let ED = (22, 25, 28, 31, 34, 37, 40, 43, 46, 49, 52, 55, 58, 61, 64, 67, 70, 73, 76, 79)
 #let RES = (-3.1, -1.1, -3.0, -5.9, -3.0, -6.1, 1.6, 12.3, -1.5, -2.2, 8.6, 8.2, 6.5, -4.0, 6.6, 16.0, -8.6, 3.0, -16.3, -7.9)
@@ -128,17 +128,21 @@ En la unidad anterior, el análisis se centró en una variable por vez. Sin emba
 
 #resultados(
   [Distinguir relaciones determinísticas (causa-efecto) y estadísticas, e identificar la variable explicativa y la explicada en problemas de gestión de distintas organizaciones.],
-  [Interpretar diagramas de dispersión y estimar con software la recta de regresión por el método de mínimos cuadrados.],
+  [Interpretar diagramas de dispersión y estimar con software la recta de regresión muestral por el método de mínimos cuadrados.],
   [Interpretar en contexto la pendiente, la ordenada al origen y las estimaciones, reconociendo los límites de la extrapolación.],
-  [Evaluar la bondad del ajuste con el error estándar de estimación, el coeficiente de determinación y el coeficiente de correlación, y analizar los supuestos del modelo con gráficos de residuos.],
-  [Medir la asociación entre atributos con el coeficiente de contingencia de Pearson y entre variables ordinales con el coeficiente de Spearman, eligiendo la medida adecuada según la escala.],
-  [Comunicar conclusiones para la toma de decisiones, teniendo en cuenta los alcances y limitaciones de las herramientas utilizadas.],
+  [Evaluar la bondad del ajuste con el error estándar de estimación, el coeficiente de determinación y la asociación con el coeficiente de correlación. Analizar los supuestos del modelo con gráficos de residuos.],
+  [Medir la asociación entre atributos con el coeficiente de contingencia de Pearson y con el coeficiente de Spearman, eligiendo la medida adecuada según la escala de medición de la variable.],
+ [Diseñar tableros de control (_dashboards_) mediante software e inteligencia artificial y comunicar conclusiones orientadas a la toma de decisiones.],
+  [Trabajar en equipo en el análisis de problemas de gestión con datos y autorregular el propio aprendizaje mediante procesos metacognitivos.],
 )
 
 #hoja-de-ruta()
 
+#sec(none, [Actividad introductoria], min: 15, oculta: true)
+#recurso([Mi recta, a ojo], "https://servicios.unl.edu.ar/aulavirtual/fce/pluginfile.php/216941/mod_resource/content/1/1_individual_recta_a_ojo.html", etiqueta: ([ACTIVIDAD], [PREVIA \ INDIVIDUAL]))[Para empezar, antes de la clase 1: ubicar a ojo la mejor recta para los datos de Grano Litoral, anotar el criterio que usaste y el error de una estimación, y subir el registro al Espacio Colaborativo. Al recorrer el cuaderno vas a ver cómo la estadística responde a la pregunta de cuál es la mejor recta.]
+
 #sec(none, [Sobre los ejemplos y la notación], min: 5, video: 0, oculta: true)
-#tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno se construyeron con fines didácticos a partir de situaciones habituales en distintas organizaciones, y son diferentes de los del caso Grano Litoral que se trabaja en las clases. Los datos son ficticios.]
+#tener(titulo: [SOBRE LOS EJEMPLOS])[Los ejemplos de este cuaderno se construyeron con fines didácticos a partir de situaciones habituales en distintas organizaciones. Los datos son ficticios.]
 
 #tener(titulo: [NOTACIÓN DE LA UNIDAD])[Cuando una variable se escribe sin subíndice, va en mayúscula: $X$, $Y$, $hat(Y)$, $overline(X)$, $overline(Y)$. Cuando lleva subíndice, porque se refiere al dato de una unidad experimental, va en minúscula: $x_i$, $y_i$, $hat(y)_i$, $e_i$. Las sumatorias indican siempre el recorrido del subíndice, por ejemplo, $sum_(i=1)^n x_i$.]
 
@@ -150,9 +154,9 @@ Algunas relaciones entre variables pueden expresarse mediante una función. Si l
 $  C = 1.500 + 300 X, $ 
 y un envío de 10 km cuesta siempre \$ 4.500. El tiempo de entrega, en cambio, no queda determinado por la distancia: dos envíos de 10 km pueden demorar tiempos distintos según el tránsito, el horario, las condiciones climáticas o la demora en la recepción.
 
-#defi("Relación determinística y relación estadística")[Entre dos variables $X$ e $Y$ existe una *relación determinística* (o funcional) cuando puede expresarse como $Y = f(X)$: a cada valor de $X$ le corresponde un único valor de $Y$. Existe una *relación estadística* cuando, para un mismo valor de $X$, la variable $Y$ puede tomar distintos valores. En ese caso, la relación describe el comportamiento promedio de $Y$ para cada valor de $X$, y puede expresarse como $Y = f(X) + epsilon$, donde $epsilon$ representa la variabilidad de $Y$ que no se explica por $X$.]
+#defi("Relación determinística y relación estadística")[Entre dos variables $X$ e $Y$ existe una *relación determinística* (o funcional) cuando puede expresarse como $Y = f(X)$: a cada valor de $X$ le corresponde un único valor de $Y$. Existe una *relación estadística* cuando, para un mismo valor de $X$, la variable $Y$ puede tomar distintos valores. En ese caso, la relación puede expresarse como $Y = f(X) + epsilon$, donde $epsilon$ representa la variabilidad de $Y$ que no se explica por $X$.]
 
-Esa variabilidad es la que hace que el problema requiera un tratamiento estadístico y no solo matemático. La recta que se estimará no proporciona el tiempo de entrega de un envío en particular, sino una estimación del tiempo promedio para cada distancia, que debe acompañarse de una medida de su error.
+Esa variabilidad es la que hace que el problema requiera un tratamiento estadístico y no solo matemático. La función que se estimará no proporciona el tiempo de entrega de un envío en particular, sino una estimación del tiempo promedio para cada distancia.
 
 #concepto("Análisis de regresión y análisis de correlación")[El *análisis de regresión* tiene por objeto construir un modelo que permita estimar los valores de una variable explicada a partir de los valores de una o más variables explicativas. El *análisis de correlación* tiene por objeto medir la intensidad de la asociación entre las variables.]
 
@@ -173,7 +177,7 @@ Esa variabilidad es la que hace que el problema requiera un tratamiento estadís
 
 Cuando sobre cada unidad experimental se observan dos variables, cada observación es un par de valores $(x_i ; y_i)$: la distancia y el tiempo de un envío, la temperatura y las consultas de un día, el consumo y la factura de un asociado.
 
-#defi("Población y muestra bivariada")[La *población estadística bivariada* es el conjunto de todos los pares de valores $(x ; y)$ de dos variables, observadas sobre cada una de las unidades experimentales de la población en estudio, definidas en tiempo y espacio. Una *muestra bivariada* de tamaño $n$ es un subconjunto de esos pares: $(x_1 ; y_1), (x_2 ; y_2), dots, (x_n ; y_n)$.]
+#defi("Población y muestra bivariada")[La *población estadística bivariada* es el conjunto de todos los pares de valores $(X ; Y)$ de dos variables estadísticas, observadas sobre cada una de las unidades experimentales de la población en estudio, definidas en tiempo y espacio. Una *muestra bivariada* de tamaño $n$ es un subconjunto de esos pares: $(x_1 ; y_1), (x_2 ; y_2), dots, (x_n ; y_n)$.]
 
 #defi("Diagrama de dispersión")[Es un gráfico en un sistema de ejes cartesianos en el que cada unidad experimental de una muestra o población bivariada se representa con un punto. La variable explicativa se ubica en el eje horizontal y la variable explicada, en el eje vertical: el punto de la unidad $i$ tiene abscisa $x_i$ y ordenada $y_i$. El conjunto de los $n$ puntos forma una *nube* que muestra cómo se comportan los valores de $Y$ a medida que cambian los de $X$.]
 
@@ -183,34 +187,46 @@ El diagrama de dispersión es el primer paso del análisis: permite explorar si 
 
 En una relación directa, la nube de puntos sube de izquierda a derecha; en una inversa, baja. El precio de un producto y la cantidad vendida, por ejemplo, suelen tener una relación inversa.
 
-#ejemplo("Empresa de logística")[Una empresa de logística de la ciudad de Santa Fe registró la distancia y el tiempo de entrega de 10 envíos realizados el 12 de octubre de 2026.
+#ejemplo("Empresa de logística")[Una empresa de logística de la ciudad de Santa Fe registró la distancia y el tiempo de entrega de 15 envíos realizados el 12 de octubre de 2026.
 
-#tabla(([Envío], ..range(1, 11).map(str)), ([Distancia (km)], ..LX.map(str)),
+#tabla(([Envío], ..range(1, 16).map(str)), ([Distancia (km)], ..LX.map(str)),
     ([Tiempo (min)], ..LY.map(str)),
-  titulo: [Distancia y tiempo de entrega de 10 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026], fuente: [Sistema de seguimiento de envíos de la empresa (datos ficticios).], columnas: (2.6cm,) + (0.9cm,) * 10)
+  titulo: [Distancia y tiempo de entrega de 15 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026], fuente: [Sistema de seguimiento de envíos de la empresa (datos ficticios).], columnas: (2.6cm,) + (0.75cm,) * 15)
 
-#figura([Tiempo de entrega según distancia de 10 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
+#figura([Tiempo de entrega según distancia de 15 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
   dispersion(LP, xmin: 0, xmax: 20, xpaso: 2, ymin: 0, ymax: 60, ypaso: 10,
     ancho: 10cm, alto: 4.6cm, xlab: [X: distancia del envío (km)], ylab: [Y: tiempo de entrega (min)], radio: 3pt),
   fuente: [Sistema de seguimiento de envíos de la empresa (datos ficticios).])
 
-#lectura[A mayores distancias corresponden, en general, mayores tiempos de entrega: la relación es *directa*. Sin embargo, envíos de distancias similares registran tiempos distintos (por ejemplo, el envío de 8 km demoró menos que el de 7 km), lo que pone de manifiesto la variabilidad propia de una relación estadística.]]
+#lectura[A mayores distancias corresponden, en general, mayores tiempos de entrega: la relación es *directa*. Esta tendencia se reconoce mirando la nube en su conjunto y no punto por punto: hay envíos más largos que demoraron menos que otros más cortos (uno de los de 8 km tardó 26 minutos, menos que el de 7 km, que tardó 33) y envíos de igual distancia con tiempos distintos (los dos de 10 km tardaron 35 y 29 minutos). Por eso no se trata de una relación funcional, en la que a cada distancia le corresponde un único tiempo, sino de una relación estadística.]]
 
 #sec("2.3", [La recta de regresión: el método de mínimos cuadrados], min: 25)
+
+Para estimar los valores de $Y$ a partir de los de $X$ se necesita una función que describa cómo cambia, en promedio, la variable explicada cuando cambia la explicativa. En esta unidad se trabaja con la más simple de todas: la recta. El modelo lineal supone que, por cada unidad que aumenta $X$, el valor de $Y$ cambia en promedio siempre en la misma cantidad. Es fácil de estimar y de interpretar, y en muchas situaciones de gestión describe bien la relación, al menos dentro del rango de valores observados.
+
+Sin embargo, no es el único modelo posible. Cuando la nube de puntos dibuja una curva, otros modelos pueden resultar más adecuados: una función *cuadrática*, si la tendencia primero baja y después sube (o al revés); una *logarítmica*, si $Y$ crece cada vez menos a medida que aumenta $X$; o una *exponencial*, si $Y$ crece cada vez más rápido. Por eso, el diagrama de dispersión se mira antes de elegir el modelo: si la nube no se parece a una recta, ajustar una recta lleva a estimaciones con errores sistemáticos.
+
+#figura([Relaciones no lineales entre dos variables: nubes de puntos que se describen mejor con una curva que con una recta],
+  image("modelos_no_lineales.svg", width: 100%),
+  fuente: [Elaboración propia de la cátedra (datos ficticios).])
+
+
+
+
 
 #pregunta("Empresa de logística")[Cada persona que traza «a ojo» una recta sobre la nube obtiene una distinta. ¿Cómo decidir cuál es la mejor?]
 
 //poner enlace
-#recurso([Mi recta, a ojo], "https://aula-virtual/pegar-enlace-mi-recta-a-ojo", etiqueta: ([ACTIVIDAD], [PREVIA \ INDIVIDUAL]))[Antes de la clase 1: ubicar a ojo la mejor recta para los datos de Grano Litoral, anotar el criterio y el error de una estimación, y subir el registro al Espacio Colaborativo.]
+#recurso([Mi recta, a ojo], "https://servicios.unl.edu.ar/aulavirtual/fce/pluginfile.php/216941/mod_resource/content/1/1_individual_recta_a_ojo.html", etiqueta: ([ACTIVIDAD], [PREVIA \ INDIVIDUAL]))[Antes de la clase 1: ubicar a ojo la mejor recta para los datos de Grano Litoral, anotar el criterio y el error de una estimación, y subir el registro al Espacio Colaborativo.]
 
 //poner enlace
-#recurso([¿Dónde va la recta?], "https://aula-virtual/pegar-enlace-donde-va-la-recta", etiqueta: ([AULA VIRTUAL], [PÁGINA \ INTERACTIVA]))[Se trabaja en grupos en la clase 1: comparar las rectas a ojo, probar distintas formas de medir el error y encontrar la recta de menor error cuadrático.]
+#recurso([¿Dónde va la recta?], "https://servicios.unl.edu.ar/aulavirtual/fce/pluginfile.php/216943/mod_resource/content/1/2_clase_medir_el_error.html", etiqueta: ([AULA VIRTUAL], [PÁGINA \ INTERACTIVA]))[Se trabaja en grupos en la clase 1: comparar las rectas a ojo, probar distintas formas de medir el error y encontrar la recta de menor error cuadrático.]
 
 Para comparar rectas es necesario medir el error que comete cada una. Para cada unidad experimental, la recta proporciona un valor estimado $hat(y)_i$; la diferencia entre el valor observado y el estimado es el error.
 
-#defi("Error o residuo")[Es la diferencia entre el valor observado de la variable explicada y el valor que estima la recta: $e_i = y_i - hat(y)_i$. Es positivo cuando la recta estima de menos y negativo cuando estima de más.]
+#defi("Error o residuo")[Es la diferencia entre el valor observado de la variable explicada y el valor que estima la recta: $e_i = y_i - hat(y)_i$. Es positivo cuando la recta estima de menos y negativo cuando estima de más (subestimación/ sobrestimación.]
 
-#figura([Errores de una recta trazada a ojo, $hat(Y) = 18 + 1,7 X$, para 10 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
+#figura([Errores de una recta trazada a ojo, $hat(Y) = 18 + 1,7 X$, para 15 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
   dispersion(LP, recta: (18, 1.7), residuos: true, xmin: 0, xmax: 20, xpaso: 2, ymin: 0, ymax: 60, ypaso: 10,
     ancho: 10cm, alto: 4.6cm, xlab: [X: distancia del envío (km)], ylab: [Y: tiempo de entrega (min)], radio: 3pt),
   fuente: [Sistema de seguimiento de envíos de la empresa (datos ficticios).],
@@ -226,19 +242,19 @@ La suma de los errores no constituye un criterio adecuado: los errores positivos
 
 Las fórmulas @f-pendiente y @f-ordenada se obtienen al derivar $sum_(i=1)^n e_i^2$ con respecto a $a$ y a $b$, e igualar a cero. De @f-ordenada se deduce que la recta de mínimos cuadrados pasa siempre por el punto $(overline(X) ; overline(Y))$.
 
-#ejemplo("Empresa de logística")[Con los 10 envíos: 
+#ejemplo("Empresa de logística")[Con los 15 envíos: 
 $ 
-n = 10,quad sum_(i=1)^n x_i = 94,quad sum_(i=1)^n y_i = 334,quad sum_(i=1)^n x_i y_i = 3.566 quad "y" quad sum_(i=1)^n x_i^2 = 1.120
+n = 15,quad sum_(i=1)^n x_i = 150,quad sum_(i=1)^n y_i = 510,quad sum_(i=1)^n x_i y_i = 5.727 quad "y" quad sum_(i=1)^n x_i^2 = 1.840
 $
 
-Entonces $overline(X) = 9,4$ km y $overline(Y) = 33,4$ min.
-$ b = (3.566 - 10 dot 9,4 dot 33,4) / (1.120 - 10 dot 9,4^2) = (426,4) / (236,4) approx 1,804 $
-$ a = 33,4 - 1,804 dot 9,4 approx 16,45 $
-La recta de regresión muestral es $hat(Y) = 16,45 + 1,80 X$.
+Entonces $overline(X) = 10$ km y $overline(Y) = 34$ min.
+$ b = (5.727 - 15 dot 10 dot 34) / (1.840 - 15 dot 10^2) = (627) / (340) approx 1,844 $
+$ a = 34 - 1,844 dot 10 approx 15,56 $
+La recta de regresión muestral es $hat(Y) = 15,56 + 1,84 X$.
 
-#figura([Tiempo de entrega según distancia y recta de regresión de 10 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
+#figura([Tiempo de entrega según distancia y recta de regresión de 15 envíos de una empresa de logística de la ciudad de Santa Fe. 12 de octubre de 2026],
   dispersion(LP, xmin: 0, xmax: 20, xpaso: 2, ymin: 0, ymax: 60, ypaso: 10,
-    ancho: 10cm, alto: 4.6cm, xlab: [X: distancia del envío (km)], ylab: [Y: tiempo de entrega (min)], radio: 3pt, recta: (16.445, 1.80372)),
+    ancho: 10cm, alto: 4.6cm, xlab: [X: distancia del envío (km)], ylab: [Y: tiempo de entrega (min)], radio: 3pt, recta: (15.5588, 1.84412)),
   fuente: [Sistema de seguimiento de envíos de la empresa (datos ficticios).])]
 
 #sec("2.4", [Interpretar la recta y estimar], min: 15)
@@ -248,12 +264,12 @@ La recta de regresión muestral es $hat(Y) = 16,45 + 1,80 X$.
 #concepto("Interpretación de los coeficientes")[$hat(Y)$ es el valor estimado, en promedio, de la variable $Y$ para un valor de $X$. La *pendiente* $b$ es el cambio estimado, en promedio, de $Y$ por cada aumento de una unidad en $X$. La *ordenada al origen* $a$ es el valor estimado, en promedio, de $Y$ cuando $X = 0$.]
 
 #ejemplo("Empresa de logística")[
-- *Pendiente.* Se estima que, por cada kilómetro adicional de distancia, el tiempo de entrega aumenta en promedio 1,80 minutos.
-- *Ordenada al origen.* Se estima que un envío de 0 km demoraría en promedio 16,4 minutos. Si bien no se observaron envíos de 0 km, el de menor distancia es de 2 km y el valor admite una interpretación para la gestión: el tiempo fijo de preparación y salida de cada envío.
-- *Estimación.* Para un envío de 9 km: $hat(Y) = 16,45 + 1,80 dot 9 approx 32,7$ minutos.
-- *Extrapolación.* Para 30 km la recta estima unos 70,6 minutos, pero las distancias observadas van de 2 a 18 km: no se dispone de información para afirmar que la relación se mantiene fuera de ese rango (podrían intervenir rutas, peajes u otro tipo de vehículo).
+- *Pendiente.* Se estima que, por cada kilómetro adicional de distancia, el tiempo de entrega aumenta en promedio 1,84 minutos.
+- *Ordenada al origen.* Se estima que un envío de 0 km demoraría en promedio 15,6 minutos. Si bien no se observaron envíos de 0 km, el de menor distancia es de 2 km y el valor admite una interpretación para la gestión: el tiempo fijo de preparación y salida de cada envío.
+- *Estimación.* Para un envío de 9 km: $hat(Y) = 15,56 + 1,84 dot 9 approx 32,1$ minutos.
+- *Extrapolación.* Para 30 km la recta estima unos 70,9 minutos, pero las distancias observadas van de 2 a 18 km: no se dispone de información para afirmar que la relación se mantiene fuera de ese rango (podrían intervenir rutas, peajes u otro tipo de vehículo).
 
-#lectura[La empresa puede informar un tiempo estimado de alrededor de 33 minutos para un envío de 9 km, aclarando que se trata de un valor promedio sujeto a error. Para distancias superiores a 18 km, es necesario registrar más envíos antes de comprometer un tiempo de entrega.]]
+#lectura[La empresa puede informar un tiempo estimado de alrededor de 32 minutos para un envío de 9 km, aclarando que se trata de un valor promedio sujeto a error. Para distancias superiores a 18 km, es necesario registrar más envíos antes de comprometer un tiempo de entrega.]]
 
 #tener[La ordenada al origen solo se interpreta si hay observaciones con $X$ igual o cercano a cero y si ese valor tiene sentido. En muchos casos no lo tiene: en la relación entre la temperatura y las ventas de bebidas frías, la recta estima ventas negativas para 0 °C. Tampoco es válido utilizar la recta fuera del rango observado de la variable explicativa.]
 
@@ -261,18 +277,23 @@ La recta de regresión muestral es $hat(Y) = 16,45 + 1,80 X$.
 
 #pregunta("Empresa de logística")[La recta de mínimos cuadrados es la de menor error, pero ¿cuánto se equivoca? ¿Alcanza para prometer un horario de entrega?]
 
-#tabla(([Envío], [$x_i$ (km)], [$y_i$ (min)], [$hat(y)_i$], [$e_i$], [$e_i^2$]), ([1], [2], [22], [20,05], [1,95], [3,79]),
-    ([2], [4], [20], [23,66], [−3,66], [13,39]),
-    ([3], [5], [29], [25,46], [3,54], [12,51]),
-    ([4], [7], [33], [29,07], [3,93], [15,44]),
-    ([5], [8], [26], [30,87], [−4,87], [23,76]),
-    ([6], [10], [31], [34,48], [−3,48], [12,13]),
-    ([7], [12], [43], [38,09], [4,91], [24,11]),
-    ([8], [13], [37], [39,89], [−2,89], [8,37]),
-    ([9], [15], [41], [43,50], [−2,50], [6,25]),
-    ([10], [18], [52], [48,91], [3,09], [9,54]),
-    ([Total], [94], [334], [334,00], [0,00], [129,29]),
-  titulo: [Valores observados, estimados y residuos de 10 envíos de una empresa de logística. 12 de octubre de 2026], fuente: [Elaboración propia a partir de los datos de la sección 2.2.], total: true, ancho: 10cm, columnas: (1.4cm,) * 6)
+#tabla(([Envío], [$x_i$ (km)], [$y_i$ (min)], [$hat(y)_i$], [$e_i$], [$e_i^2$]), ([1], [2], [22], [19,25], [2,75], [7,58]),
+    ([2], [4], [19], [22,94], [−3,94], [15,49]),
+    ([3], [5], [28], [24,78], [3,22], [10,37]),
+    ([4], [6], [24], [26,62], [−2,62], [6,88]),
+    ([5], [7], [33], [28,47], [4,53], [20,54]),
+    ([6], [8], [26], [30,31], [−4,31], [18,59]),
+    ([7], [8], [31], [30,31], [0,69], [0,47]),
+    ([8], [10], [35], [34,00], [1,00], [1,00]),
+    ([9], [10], [29], [34,00], [−5,00], [25,00]),
+    ([10], [12], [43], [37,69], [5,31], [28,21]),
+    ([11], [13], [37], [39,53], [−2,53], [6,41]),
+    ([12], [14], [43], [41,38], [1,62], [2,64]),
+    ([13], [15], [41], [43,22], [−2,22], [4,93]),
+    ([14], [18], [52], [48,75], [3,25], [10,54]),
+    ([15], [18], [47], [48,75], [−1,75], [3,07]),
+    ([Total], [150], [510], [510,00], [0,00], [161,74]),
+  titulo: [Valores observados, estimados y residuos de 15 envíos de una empresa de logística. 12 de octubre de 2026], fuente: [Elaboración propia a partir de los datos de la sección 2.2.], total: true, ancho: 10cm, columnas: (1.4cm,) * 6)
 
 La suma de los errores al cuadrado, $sum_(i=1)^n e_i^2$, se expresa en unidades al cuadrado (minutos al cuadrado) y crece con la cantidad de datos, por lo que no resulta adecuada para comunicar ni para comparar. Para expresar el error en las unidades de $Y$ se calcula el error estándar de estimación.
 
@@ -283,9 +304,9 @@ El error estándar de estimación mide la dispersión de los valores observados 
 
 #ejemplo("Empresa de logística")[
 $ 
-S_e = sqrt(129\,29 \/ 8) approx 4,02 "minutos."
+S_e = sqrt(161\,74 \/ 13) approx 3,53 "minutos."
 $
-#lectura[Los tiempos de entrega observados se apartan de los estimados por la recta, en promedio, alrededor de 4 minutos. Al informar un tiempo estimado, la empresa debe considerar ese margen, que resulta moderado en relación con tiempos de entrega de entre 20 y 52 minutos.]]
+#lectura[Los tiempos de entrega observados se apartan de los estimados por la recta, en promedio, alrededor de 3,5 minutos. Al informar un tiempo estimado, la empresa debe considerar ese margen, que resulta moderado en relación con tiempos de entrega de entre 19 y 52 minutos.]]
 
 #tener[Usamos la notación $S_e$ para no confundir el error estándar de estimación con la covarianza. Excel lo informa como «Error típico» y lo calcula con la función ERROR.TIPICO.XY.]
 
@@ -305,9 +326,9 @@ La variación total mide cuánto varían los valores observados alrededor de su 
 
 El coeficiente de determinación mide la proporción de la variación total de la variable explicada que es explicada por la variación de la variable explicativa, en el modelo lineal. Toma valores entre 0 y 1 (o entre 0 % y 100 %).
 
-#ejemplo("Empresa de logística y cooperativa textil")[En la logística, SST $= 898,4$ y SSE $= 129,29$, de modo que $r^2 = 1 - 129,29 \/ 898,4 approx 0,856$. En la cooperativa textil, con 10 asociados, SST $= 410,9$ y SSE $= 346,3$: $r^2 approx 0,157$.
+#ejemplo("Empresa de logística y cooperativa textil")[En la logística, SST $= 1.318$ y SSE $= 161,74$, de modo que $r^2 = 1 - 161,74 \/ 1.318 approx 0,877$. En la cooperativa textil, con 10 asociados, SST $= 410,9$ y SSE $= 346,3$: $r^2 approx 0,157$.
 
-#lectura[Aproximadamente el 85,6 % de la variación del tiempo de entrega se explica por la variación de la distancia, en el modelo lineal. En la cooperativa, la antigüedad explica solo el 15,7 % de la variación de las prendas confeccionadas: si bien la recta puede calcularse, su capacidad explicativa es baja, y otros factores (el tipo de prenda, la máquina, el turno) tienen mayor incidencia.]]
+#lectura[Aproximadamente el 87,7 % de la variación del tiempo de entrega se explica por la variación de la distancia, en el modelo lineal. En la cooperativa, la antigüedad explica solo el 15,7 % de la variación de las prendas confeccionadas: si bien la recta puede calcularse, su capacidad explicativa es baja, y otros factores (el tipo de prenda, la máquina, el turno) tienen mayor incidencia.]]
 
 #tener[Un $r^2$ bajo no implica ausencia de relación entre las variables: puede deberse a que intervienen muchos otros factores o a que la forma de la relación es otra. Asimismo, un $r^2$ alto calculado con pocos datos es menos confiable que uno calculado con muchos.]
 
@@ -322,7 +343,7 @@ El coeficiente de correlación lineal mide la intensidad y el sentido de la rela
 
 En la regresión lineal simple, el valor absoluto de $r$ es la raíz cuadrada de $r^2$, y su signo es el mismo que el de la pendiente $b$.
 
-#ejemplo("Empresa de logística")[$r = 426,4 \/ sqrt(236\,4 dot 898\,4) approx 0,925$, que coincide con $sqrt(0\,856)$ con signo positivo, porque $b > 0$.
+#ejemplo("Empresa de logística")[$r = 627 \/ sqrt(340 dot 1.318) approx 0,937$, que coincide con $sqrt(0\,877)$ con signo positivo, porque $b > 0$.
 
 #lectura[La relación lineal entre la distancia y el tiempo de entrega es directa y fuerte.]]
 

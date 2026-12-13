@@ -607,6 +607,9 @@ En la AATD 1 van a elaborar un *informe técnico* con microdatos de una base eco
 - distingue *asociación* de *causalidad* y lo que los datos permiten concluir de lo que no;
 - comunica en lenguaje claro para un lector no especializado, con un resumen ejecutivo al principio.
 
+
+
+
 #tener[Si usan inteligencia artificial para redactar o calcular, cada número se verifica con el software y la entrega incluye una declaración de uso (qué herramienta, para qué y qué verificaron). La IA puede elegir mal la medida, confundir media con mediana o afirmar más de lo que los datos permiten: la responsabilidad del informe es de ustedes.]
 
 #reforzar(
@@ -615,8 +618,7 @@ En la AATD 1 van a elaborar un *informe técnico* con microdatos de una base eco
     ([2], [Tablas de frecuencias, distribuciones de frecuencias y su representación gráfica.], [1.5 y 1.6]),
     ([3], [Medidas numéricas de tendencia central y de dispersión.], [1.8 y 1.10]),
     ([4], [Cuartiles, diagrama de caja, asimetría y tablas de contingencia.], [1.9, 1.11 y 1.13])),
-  libro([Walpole, R. E., Myers, R. H., Myers, S. L. y Ye, K. (2012). _Probabilidad y estadística para ingeniería y ciencias_ (9.ª ed.). Pearson.],
-    ([1], [Medidas de posición y de variabilidad, con un tratamiento más formal.])))
+  )
 
 #ideas-clave(
   [Describir los datos es el primer paso del análisis económico: antes de modelizar, se mira, se ordena y se resume.],

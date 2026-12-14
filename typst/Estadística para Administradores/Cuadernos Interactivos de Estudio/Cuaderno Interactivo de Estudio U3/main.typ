@@ -185,8 +185,8 @@ Por ejemplo, para 2021: $V_2021^((2025)) = 120 dot 1.660 \/ 100 = 1.992$ millone
 Cuando la tendencia de una serie es aproximadamente lineal, puede estimarse con la recta de mínimos cuadrados de la Unidad 2, tomando el tiempo como variable explicativa.
 
 #formula([Recta de tendencia], $hat(T) = a + b t$)
-#formula([Pendiente], $b = (sum_(t=0)^(n-1) t thin y_t - n overline(t) thin overline(Y)) / (sum_(t=0)^(n-1) t^2 - n overline(t)^2)$)
-#formula([Ordenada al origen], $a = overline(Y) - b overline(t)$)
+#formula([Pendiente], $b = (sum_(t=0)^(n-1) t thin y_t - n overline(t) thin overline(Y)) / (sum_(t=0)^(n-1) t^2 - n overline(t)^2)$)<f-pendiente>
+#formula([Ordenada al origen], $a = overline(Y) - b overline(t)$)<f-ordenada>
 
 Con $t = 0, 1, dots, n - 1$, el promedio de los códigos es $overline(t) = (n - 1) \/ 2$. La *ordenada al origen* $a$ es el valor de la tendencia estimado para el primer período observado, y la *pendiente* $b$ es el cambio promedio estimado de la tendencia por período.
 
@@ -250,7 +250,8 @@ Cuando los datos son trimestrales, cuatrimestrales, mensuales o de cualquier per
 Para medir la variación estacional, primero hay que estimar la parte de la serie que no depende de la estación. Eso se logra con una media móvil de orden $L$: como promedia exactamente un año, cada estación aparece una sola vez y su efecto se compensa.
 
 #defi("Media móvil centrada")[Es el promedio de $L$ valores consecutivos de la serie, ubicado en el centro de esos períodos. Si $L$ es impar, el promedio ya queda centrado en un período; si $L$ es par, queda ubicado entre dos períodos y se centra promediando dos medias móviles consecutivas. Con datos trimestrales ($L = 4$):
-#formula([Media móvil centrada (L = 4)], $"MMC"_t = ("MM"_(t - 1\/2) + "MM"_(t + 1\/2)) / 2 , quad "MM"_(t - 1\/2) = (y_(t-2) + y_(t-1) + y_t + y_(t+1)) / 4$)]
+#formula([Media móvil de orden 4], caso: [ubicada entre los períodos $t - 1$ y $t$], $"MM"_(t - 1\/2) = (y_(t-2) + y_(t-1) + y_t + y_(t+1)) / 4$)
+#formula([Media móvil centrada], caso: [$L = 4$], $"MMC"_t = ("MM"_(t - 1\/2) + "MM"_(t + 1\/2)) / 2$)]
 
 La media móvil centrada elimina la variación estacional y gran parte de la irregularidad, y estima la tendencia-ciclo ($T dot C$).
 
@@ -328,7 +329,7 @@ Se llama *neta* porque se estima una vez eliminado el efecto estacional, que de 
 
 #formula([Pronóstico], $hat(y)_t = hat(T)_t dot "IE"_j / 100$)
 
-La recta se calcula con las fórmulas (3-3) y (3-4), reemplazando $y_t$ por $y_t^d$. Para pronosticar, se prolonga la tendencia neta y se le devuelve el efecto de la estación multiplicando por el índice estacional correspondiente.
+La recta se calcula con las fórmulas @f-pendiente y @f-ordenada, reemplazando $y_t$ por $y_t^d$. Para pronosticar, se prolonga la tendencia neta y se le devuelve el efecto de la estación multiplicando por el índice estacional correspondiente.
 
 #ejemplo("Terminal de ómnibus")[Con los 16 trimestres ($t = 0$ en 2022-T1): $overline(t) = 7,5$, $overline(Y^d) approx 203,09$, $sum_(t=0)^(n-1) t thin y_t^d approx 25.513,99$ y $sum_(t=0)^(n-1) t^2 = 1.240$.
 $ b = (25.513\,99 - 16 dot 7\,5 dot 203\,09) / (1.240 - 16 dot 7\,5^2) approx (1.142\,74) / (340) approx 3,361 wide a = 203,09 - 3,361 dot 7,5 approx 177,89 $

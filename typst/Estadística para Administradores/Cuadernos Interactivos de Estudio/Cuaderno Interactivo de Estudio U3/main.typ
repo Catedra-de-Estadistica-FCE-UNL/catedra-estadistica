@@ -154,7 +154,9 @@ Una serie de tiempo puede pensarse como el resultado de la combinación de disti
 
 Cuando la serie se expresa en pesos, la primera tarea es verificar si los montos están en moneda corriente. En un contexto de inflación, una serie en pesos corrientes casi siempre crece, aunque la actividad de la organización no lo haga. Como se vio en la sección 1.7, para analizar la evolución real hay que expresar los montos a precios constantes:
 
-#formula([Monto a precios constantes], $V_t^"const" = V_t^"corr" dot "IPC"_"ref" / "IPC"_t$)
+#formula([Monto a precios constantes], $V_t^((j)) = V_t dot "IPC"_(j\/0) / "IPC"_(t\/0)$)
+
+donde $V_t$ es el monto del período $t$ a precios corrientes y $"IPC"_(t\/0)$ y $"IPC"_(j\/0)$ son los índices de los períodos $t$ y $j$, con base en el período $0$. Así, $V_t^((j))$ es el monto del período $t$ expresado en pesos del período $j$.
 
 #ejemplo("Mutual")[La mutual registró la recaudación anual por cuotas sociales entre 2021 y 2025.
 
@@ -165,7 +167,7 @@ Cuando la serie se expresa en pesos, la primera tarea es verificar si los montos
     ([2025], [1.500], [1.660], [1.500]),
   titulo: [Recaudación anual por cuotas sociales de una mutual santafesina, a precios corrientes y a precios constantes de 2025. Años 2021 a 2025], fuente: [Tesorería de la mutual; IPC ilustrativo (datos ficticios).], columnas: (2.4cm, 3.2cm, 2.4cm, 3.4cm))
 
-Por ejemplo, para 2021: $120 dot 1.660 \/ 100 = 1.992$ millones de pesos de 2025.
+Por ejemplo, para 2021: $V_2021^((2025)) = 120 dot 1.660 \/ 100 = 1.992$ millones de pesos de 2025.
 
 #figura([Recaudación anual por cuotas sociales de una mutual santafesina, a precios constantes de 2025. Años 2021 a 2025],
   lineas(("2021", "2022", "2023", "2024", "2025"), (v: (1992, 1788, 1328, 1435, 1500), color: "primario", grosor: 1.4pt),

@@ -60,7 +60,7 @@ f) Junio y agosto no son comparables sin considerar la estación, y además la d
 + Redactar un párrafo breve para el Concejo que describa la evolución real de la recaudación sin elegir una ventana conveniente.
 
 #solucion[
-a) $V_t^"const" = V_t^"corr" dot 4.500 \/ "IPC"_t$. A precios constantes de 2025 (millones de \$): 2019: 810,0; 2020: 810,7; 2021: 850,7; 2022: 826,5; 2023: 693,8; 2024: 668,6; 2025: 690,0.
+a) $V_t^((2025)) = V_t dot "IPC"_(2025\/2019) \/ "IPC"_(t\/2019) = V_t dot 4.500 \/ "IPC"_(t\/2019)$. A precios constantes de 2025 (millones de \$): 2019: 810,0; 2020: 810,7; 2021: 850,7; 2022: 826,5; 2023: 693,8; 2024: 668,6; 2025: 690,0.
 
 b) A precios corrientes, la recaudación aumentó un 3.733 % (se multiplicó por 38,3). A precios constantes, disminuyó un 14,8 %: el crecimiento en pesos corrientes se debe a la inflación y la recaudación real cayó.
 

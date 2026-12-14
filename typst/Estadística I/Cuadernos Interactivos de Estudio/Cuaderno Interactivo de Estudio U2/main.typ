@@ -291,18 +291,19 @@ El período común es 2023: $k = 905,4 \/ 100 = 9,054$. Cada valor de la serie n
   [La variación entre $u$ y $t$ es la misma en las dos series],
 ))
 ¿Por qué, en cambio, la serie empalmada puede no coincidir con la que se obtendría calculando un Laspeyres con la canasta anterior hasta 2025?]
-
 #sec([Del índice al informe], min: 10)<s-informe>
 
-#pregunta("Consultora")[Un cliente recibe un informe que dice «las ventas crecieron un 4.000 %». ¿Qué le falta a esa frase para que sirva para decidir?]
+#pregunta("Consultora")[Un cliente recibe un informe que dice «las ventas crecieron un 4.000 %». ¿Qué información le faltaría a esa frase para que resulte útil al momento de decidir?]
 
-Al usar números índice en un informe técnico:
-- indiquen siempre el *período actual* y el *período base*, y si los montos están a precios corrientes o constantes (y de qué período);
-- elijan el índice según la pregunta: de precios, de cantidad o de valor; Laspeyres, Paasche o Fisher;
-- no confundan *puntos* con *porcentajes*, ni sumen inflaciones;
-- deflacten flujos con el IPC promedio y stocks con el IPC del mes, y no presenten un valor real como si fuera volumen;
-- comparen unidades de distinto tamaño con índices, no con variaciones absolutas;
-- si una serie está empalmada, díganlo y adviertan sobre su homogeneidad.
+No hay una única forma de incorporar números índice a un informe técnico, pero algunos criterios suelen ayudar a que los resultados se interpreten correctamente. Se sugiere:
+- indicar el *período actual* y el *período base*, y aclarar si los montos están a precios corrientes o constantes (y de qué período);
+- elegir el índice según la pregunta que se quiere responder: de precios, de cantidad o de valor; Laspeyres, Paasche o Fisher;
+- distinguir *puntos* de *porcentajes* y evitar sumar inflaciones de distintos períodos;
+- deflactar los flujos con el IPC promedio y los stocks con el IPC del mes, sin presentar un valor real como si fuera un volumen;
+- comparar unidades de distinto tamaño mediante índices, más que con variaciones absolutas;
+- advertir cuando una serie está empalmada y señalar los posibles problemas de homogeneidad.
+
+#video([Del dato al informe: los números índice en el informe estadístico], "https://studio.youtube.com/video/EQt_Br4cxOA/edit", dur: 4)[Algunas formas de incorporar los números índice en las distintas partes de un informe: preguntas sobre la evolución, métodos, tablas y gráficos en términos reales, redacción y conclusiones. Al final, una lista de preguntas para revisar el propio informe.]
 
 #tener[Si usan inteligencia artificial para calcular o redactar, verifiquen cada número con la planilla. Errores frecuentes de la IA con índices: sumar inflaciones, tratar puntos como porcentajes, deflactar con el IPC de diciembre un flujo anual y afirmar que Laspeyres cumple la circularidad.]
 

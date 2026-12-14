@@ -4,7 +4,7 @@
 
 Enlaces de los PDF que genera este repositorio, para usar desde otros repositorios (banners del aula, bot, etc.).
 Los enlaces no cambian cuando se actualiza un PDF. Las rutas son relativas a la carpeta compartida
-«Drive Cátedra de Estadística2027». Actualizado: 2026-12-11.
+«Drive Cátedra de Estadística2027». Actualizado: 2026-12-14.
 
 ## Cátedra de Estadística
 
@@ -17,6 +17,8 @@ Los enlaces no cambian cuando se actualiza un PDF. Las rutas son relativas a la 
 | Uso de Typst | 1-General/Materiales enlazados al aula virtual_Generales_/Uso de Typst.pdf | https://drive.google.com/file/d/1j--RWg2z_oN-02JFPUP387nnbJFhDrkk/view |
 | Actualización de HTML de aula virtual | 1-General/Materiales enlazados al aula virtual_Generales_/Actualización de HTML de aula virtual.pdf | https://drive.google.com/file/d/1VRABFWQYr1qbc1iqJTv3aB5tcgkhMoDf/view |
 | Manual del BOT para docentes | 1-General/Materiales enlazados al aula virtual_Generales_/Manual del BOT para docentes.pdf | https://drive.google.com/file/d/1dyajmUEde5mj7uYNfZ10rEJXTC0GeHmo/view |
+| Cronograma de clases de consulta para exámenes_Estadística (LA-LE-CP) | 1-General/Materiales enlazados al aula virtual_Generales_/Cronograma de clases de consulta para exámenes_Estadística (LA-LE-CP).pdf | https://drive.google.com/file/d/1jZCLevibbDwfwrPgJ5FpErl2eyfymqQq/view |
+| Cronograma de clases de consulta para exámenes_Inferencia Estadística | 1-General/Materiales enlazados al aula virtual_Generales_/Cronograma de clases de consulta para exámenes_Inferencia Estadística.pdf | https://drive.google.com/file/d/1nCnqIl2e9HiuVBLn7Rr1z-eaC9rSIaJy/view |
 
 ## Estadística para Administradores
 
@@ -25,7 +27,6 @@ Los enlaces no cambian cuando se actualiza un PDF. Las rutas son relativas a la 
 | Consigna AATD1 | Lic. Administración/Materiales linkeados al aula virtual/Consigna AATD1.pdf | https://drive.google.com/file/d/1WBI4uHMGFA_YDnCCEVw-px7TEizJg7Xg/view |
 | Modalidad de Cursado | Lic. Administración/Materiales linkeados al aula virtual/Modalidad de cursado.pdf | https://drive.google.com/file/d/1SCneYp86vBMzSwROaelpzZIkYhi_Uz6p/view |
 | Programa modificado | Lic. Administración/Materiales linkeados al aula virtual/Programa modificado.pdf | https://drive.google.com/file/d/1tljQ9Fkiv1ktI-u1lG6dHyWYRuvkwk91/view |
-| Cronograma de Clases de Consulta Exámenes | Lic. Administración/Materiales linkeados al aula virtual/Cronograma de Clases de Consulta Exámenes.pdf | https://drive.google.com/file/d/1urssS9Z5e48i4KdqszgI6EpjTbwzVBGu/view |
 | Cronograma de Consulta Permanentes | Lic. Administración/Materiales linkeados al aula virtual/Cronograma de Consulta Permanentes.pdf | https://drive.google.com/file/d/1N5oXMuLYSsH_B_BDdG_meyOfe_9EMjfC/view |
 | Resumen de Fórmulas | Lic. Administración/Materiales linkeados al aula virtual/Resumen de Fórmulas.pdf | https://drive.google.com/file/d/1Fwi6-IaOZn5wR1igtWP3kUXhNLxaYyIz/view |
 | Cuadernos Interactivos de Estudio/Cuaderno Interactivo de Estudio U1 | Lic. Administración/Materiales linkeados al aula virtual/Cuadernos interactivos de estudio/Cuaderno Interactivo de Estudio_U1.pdf | https://drive.google.com/file/d/1Lr64kXYljfhX9NMjovK12T-ji7zg-Pzg/view |
@@ -45,7 +46,6 @@ Los enlaces no cambian cuando se actualiza un PDF. Las rutas son relativas a la 
 | Consigna AATD1 | Lic. Economía/Estadística I/Materiales linkeados al aula virtual/Consigna AATD1.pdf | https://drive.google.com/file/d/1MF7jllE_kLT7I4fvZRsXZPFIOpX6M6Uw/view |
 | Modalidad de Cursado | Lic. Economía/Estadística I/Materiales linkeados al aula virtual/Modalidad de cursado.pdf | https://drive.google.com/file/d/1Yw_I64gfHKGDjv39OYgDgkkj_RmxEzd5/view |
 | Programa Modificado | Lic. Economía/Estadística I/Materiales linkeados al aula virtual/Programa modificado.pdf | https://drive.google.com/file/d/1pOMcCWEbi_XleIDn9oMdx1_GfI-6ssQV/view |
-| Cronograma de Clases de Consulta Exámenes | Lic. Economía/Estadística I/Materiales linkeados al aula virtual/Cronograma de Clases de Consulta Exámenes.pdf | https://drive.google.com/file/d/1vYMrny_sFt6qAPqVyNM5WSiTFc1XcsO8/view |
 | Cronograma de Consulta Permanentes | Lic. Economía/Estadística I/Materiales linkeados al aula virtual/Cronograma de Consulta Permanentes.pdf | https://drive.google.com/file/d/1Zlqitr7L22cfZ30Twxf6T17lQ1POoH5g/view |
 | Resumen de Fórmulas | Lic. Economía/Estadística I/Materiales linkeados al aula virtual/Resumen de Fórmulas.pdf | https://drive.google.com/file/d/1CpfN4GIq0gOGq8V3RTIZYxBJFww1-jgm/view |
 | Cuadernos Interactivos de Estudio/Cuaderno Interactivo de Estudio U1 | Lic. Economía/Estadística I/Materiales linkeados al aula virtual/Cuadernos interactivos de estudio/Cuaderno Interactivo de Estudio_U1.pdf | https://drive.google.com/file/d/14s2bwi4A-Rn1ilrqeUEl6BqsQ2zMNosq/view |

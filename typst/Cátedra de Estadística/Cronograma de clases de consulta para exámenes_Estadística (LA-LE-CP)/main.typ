@@ -2,7 +2,7 @@
 #show: documento.with(asignatura: "catedra", portada: "banda", rotulo: [AGENDA], hoja: "ajustada",
   sup: [Cátedra de Estadística · FCE-UNL],
   titulo: [Cronograma de consultas \ para exámenes],
-  subtitulo: [Año académico 2027. Para las trescarreras.],
+  subtitulo: [Año académico 2027. Para las tres carreras.],
   detalle: [Cronograma de consultas para exámenes · 2027])
 
 // Turnos según el Calendario Académico 2027 (Res. CD 801/26).

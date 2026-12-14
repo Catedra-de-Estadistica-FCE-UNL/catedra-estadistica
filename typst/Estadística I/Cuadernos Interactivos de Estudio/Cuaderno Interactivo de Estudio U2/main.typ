@@ -232,12 +232,14 @@ Para leer el IPC con base 2019, se aplica la fórmula @f-cambio-base: $"IPC"_(20
 
 #pregunta("Observatorio de empleo")[El salario básico de un convenio pasó de \$ 98.000 en diciembre de 2021 a \$ 1.380.000 en diciembre de 2025. Se multiplicó por 14. ¿Mejoró el poder adquisitivo?]
 
-#formula([Monto a precios constantes], caso: [en pesos del período $k$], $V_t^("real") = V_t / "IPC"_t dot "IPC"_k$)<f-deflactar>
+#formula([Monto a precios constantes], $V_t^((j)) = V_t dot "IPC"_(j\/0) / "IPC"_(t\/0)$)<f-deflactar>
 
-#prop("Índice real = índice nominal / índice de precios", [Si $V_t^("real") = V_t \/ "IPC"_t dot "IPC"_k$, el índice de los montos reales es $I(V^("real"))_(t\/0) = I(V)_(t\/0) \/ I("IPC")_(t\/0) dot 100$, y no depende del período $k$ elegido.],
+donde $V_t$ es el monto del período $t$ a precios corrientes y $"IPC"_(t\/0)$ y $"IPC"_(j\/0)$ son los índices de los períodos $t$ y $j$, con base en el período $0$. Así, $V_t^((j))$ es el monto del período $t$ expresado en pesos del período $j$.
+
+#prop("Índice real = índice nominal / índice de precios", [El índice de los montos a precios constantes es $I(V^((j)))_(t\/0) = I(V)_(t\/0) \/ I("IPC")_(t\/0) dot 100$, y no depende del período $j$ elegido.],
   (
-    ($I(V^("real"))_(t\/0) = (V_t \/ "IPC"_t dot "IPC"_k) / (V_0 \/ "IPC"_0 dot "IPC"_k) dot 100$, [Definición de índice simple y de monto real @f-deflactar]),
-    ($= (V_t \/ V_0) / ("IPC"_t \/ "IPC"_0) dot 100$, [Se simplifica $"IPC"_k$; álgebra de cocientes]),
+    ($I(V^((j)))_(t\/0) = (V_t dot "IPC"_(j\/0) \/ "IPC"_(t\/0)) / (V_0 dot "IPC"_(j\/0) \/ "IPC"_(0\/0)) dot 100$, [Definición de índice simple y de monto a precios constantes @f-deflactar]),
+    ($= (V_t \/ V_0) / ("IPC"_(t\/0) \/ "IPC"_(0\/0)) dot 100$, [Se simplifica $"IPC"_(j\/0)$; álgebra de cocientes]),
     ($= I(V)_(t\/0) / I("IPC")_(t\/0) dot 100 quad square$, [Definición de índice simple]),
   ), cierre: [Es la variación real de la Unidad 1 escrita con índices: $1 + r = (1 + n) \/ (1 + pi)$. El período de los pesos constantes cambia el nivel de la serie, no su evolución. La misma idea da otra propiedad: el índice de un cociente es el cociente de los índices (por ejemplo, ventas por empleado).])
 
@@ -245,7 +247,7 @@ Para leer el IPC con base 2019, se aplica la fórmula @f-cambio-base: $"IPC"_(20
 #tabla(([Diciembre de], [Salario (\$ corrientes)], [IPC (dic. 2016 = 100)], [Salario (\$ de dic. 2025)], [Índice nominal], [Índice real]),
   (2021, 98000, [581,8], 1702618, [100,0], [100,0]), (2022, 185000, [1.133,4], 1649962, [188,8], [96,9]), (2023, 520000, [3.529,5], 1489316, [530,6], [87,5]), (2024, 1100000, [7.687,2], 1446500, [1.122,4], [85,0]), (2025, 1380000, [10.108,7], 1380000, [1.408,2], [81,1]),
   titulo: [Salario básico de convenio de una actividad, a precios corrientes y constantes. Diciembre de cada año. Índices base 2021 = 100], fuente: [Escalas del convenio (datos ficticios) e IPC del INDEC.], columnas: (2cm, 2.6cm, 2.4cm, 2.6cm, 1.9cm, 1.8cm))
-Por ejemplo, el salario de 2023 en pesos de diciembre de 2025 es $520.000 \/ 3.529,5 dot 10.108,7 approx 1.489.316$; el índice real de 2025 es $1.408,2 \/ (10.108,7 \/ 581,8 dot 100) dot 100 approx 81,1$.
+Por ejemplo, el salario de 2023 en pesos de diciembre de 2025 es $V_2023^((2025)) = 520.000 dot 10.108,7 \/ 3.529,5 approx 1.489.316$; el índice real de 2025 es $1.408,2 \/ (10.108,7 \/ 581,8 dot 100) dot 100 approx 81,1$.
 #figura([Índice del salario básico de convenio a precios constantes. Diciembre de cada año. Base 2021 = 100],
   lineas(("2021", "2022", "2023", "2024", "2025"), (100, 96.9, 87.5, 85.0, 81.1), min: 70, max: 105, paso: 5, ylab: [Índice real (2021 = 100)], ancho: 10cm, alto: 4cm),
   fuente: [Elaboración propia con datos del convenio (ficticios) e IPC del INDEC.])

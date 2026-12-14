@@ -223,7 +223,7 @@ Notación: $p_(i 0)$ y $q_(i 0)$ son el precio y la cantidad del bien $i$ en el 
   ([Índice del IPC], [100], [136,1], [205,4], [400,1], [1.245,9], [2.713,4], [3.568,2]),
   ([Índice real], [100], [94,7], [95,2], [94,4], [80,3], [86,0], [85,9]),
   filetes: true, cebra: false, inset: (x: 4pt, y: 3.6pt), alinear: (left,) + (right,) * 7, columnas: (3cm,) + (1.55cm,) * 7, tam: 8.5pt)
-Salario real $= "salario"_t dot "IPC"_"dic 25" \/ "IPC"_t$. Corresponde un gráfico de líneas (serie de tiempo).
+Salario a precios constantes: $V_t^((2025)) = V_t dot "IPC"_(2025\/0) \/ "IPC"_(t\/0)$, con $V_t$ el salario de diciembre del año $t$. Corresponde un gráfico de líneas (serie de tiempo).
 #grafico([Índice del salario básico real de convenio (base 2019 = 100). Diciembre de cada año], lineas(("2019", "2020", "2021", "2022", "2023", "2024", "2025"), (100, 94.7, 95.2, 94.4, 80.3, 86.0, 85.9), min: 70, max: 105, paso: 5), [Escalas del convenio (datos ficticios) e IPC del INDEC.])
 El salario perdió poder adquisitivo en casi todo el período: la caída más fuerte fue en 2023 (−15 %); en 2024 recuperó parte, pero en diciembre de 2025 compraba 14,1 % menos que en diciembre de 2019.
 

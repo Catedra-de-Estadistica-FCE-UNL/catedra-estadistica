@@ -2,26 +2,35 @@
 #show: documento.with(asignatura: "ea", portada: "banda", rotulo: [AGENDA], hoja: "ajustada",
   sup: [Estadística para Administradores · Cátedra de Estadística],
   titulo: [Cronograma de consultas \ permanentes],
-  subtitulo: [Año 2027 · Segundo cuatrimestre],
-  detalle: [Cronograma de consultas permanentes · 2.º cuatrimestre 2027])
+  subtitulo: [Año 2027 · Primer cuatrimestre],
+  detalle: [Cronograma de consultas permanentes · 1.er cuatrimestre 2027])
 
+// Fuente: planilla «Cronograma_Linkeado_al_aula_LA» (pestañas General y Comisión 1).
+// Cursado del 1.er cuatrimestre 2027: semana del 15/03 a semana del 21/06 (martes y jueves).
+// Primer turno de exámenes: 03 al 07/05 (sin consulta). Parcial 1: semana del 10/05. Parcial 2: sábado 19/06, 9 h.
+// Docentes: ciclo de dos semanas Perren y una semana Meyer (se saltea la semana sin consulta).
 // Completar en cada fila, dentro de los corchetes vacíos:
-//   fecha (p. ej. [Lunes \ 23/08/2027]), horario ([18:00 h]), docente ([Apellido, Nombre]) y modalidad ([Virtual] o [Presencial]).
-// Cursado del 2.º cuatrimestre 2027: 17/08 al 26/11. Cuarto turno de exámenes: 04 al 08/10 (sin consulta).
+//   horario ([18:00 h]) y modalidad ([Virtual] o [Presencial]).
+//   Si se fija el día, reemplazar la semana por la fecha (p. ej. [Miércoles \ 17/03/2027]).
+
+#tener(titulo: none)[Los temas prioritarios indican con qué contenidos se inicia cada consulta. Una vez abordados, se continúa con las dudas sobre el resto de los temas.]
 
 #tabla(([Fecha], [Horario], [Profesor/a a cargo], [Tema/s prioritario/s], [Modalidad]),
-  ([], [], [], [Estadística descriptiva. \ Medidas descriptivas.], []),
-  ([], [], [], [Continuación de Estadística descriptiva. \ Regresión y asociación.], []),
-  ([], [], [], [Regresión y correlación lineal simple. \ Asociación entre variables.], []),
-  ([], [], [], [Series temporales.], []),
-  ([], [], [], [Números índices. (Continuación)], []),
-  ([Semana del \ 04/10/2027], [—], [—], [*Sin consulta* (turno de exámenes).], [—]),
-  ([], [], [], [Probabilidad básica.], []),
-  ([], [], [], [Probabilidad básica. (Continuación)], []),
-  ([], [], [], [Distribuciones de probabilidad.], []),
-  ([], [], [], [Distribuciones de probabilidad. \ Distribuciones muestrales y estimación.], []),
-  ([], [], [], [Distribuciones muestrales y estimación. (Continuación)], []),
-  ([], [], [], [Test de hipótesis.], []),
+  ([Semana del \ 15/03/2027], [], [Perren], [Unidad 1. Estadística descriptiva.], []),
+  ([Semana del \ 22/03/2027], [], [Perren], [Unidad 1. Estadística descriptiva.], []),
+  ([Semana del \ 29/03/2027], [], [Meyer], [Unidad 1. Estadística descriptiva. \ Unidad 2. Regresión lineal simple y asociación.], []),
+  ([Semana del \ 05/04/2027], [], [Perren], [Unidad 2. Regresión lineal simple y asociación.], []),
+  ([Semana del \ 12/04/2027], [], [Perren], [Unidad 2. Regresión lineal simple y asociación. \ Unidad 3. Series de tiempo.], []),
+  ([Semana del \ 19/04/2027], [], [Meyer], [Unidad 3. Series de tiempo.], []),
+  ([Semana del \ 26/04/2027], [], [Perren], [Unidad 4. Probabilidad básica.], []),
+  ([Semana del \ 03/05/2027], [—], [—], [*Sin consulta* (turno de exámenes).], [—]),
+  ([Semana del \ 10/05/2027], [], [Perren], [Unidad 4. Probabilidad básica.], []),
+  ([Semana del \ 17/05/2027], [], [Meyer], [Unidad 5. Distribuciones de probabilidad.], []),
+  ([Semana del \ 24/05/2027], [], [Perren], [Unidad 5. Distribuciones de probabilidad.], []),
+  ([Semana del \ 31/05/2027], [], [Perren], [Unidad 6. Intervalos de confianza.], []),
+  ([Semana del \ 07/06/2027], [], [Meyer], [Unidad 6. Intervalos de confianza.], []),
+  ([Semana del \ 14/06/2027], [], [Perren], [Unidad 6. Intervalos de confianza. \ Revisión de las unidades 4 a 6.], []),
+  ([Semana del \ 21/06/2027], [], [Perren], [Unidades 1 a 6.], []),
   columnas: (2.4cm, 1.7cm, 3.3cm, 1fr, 2.2cm),
   alinear: (left + horizon, center + horizon, left + horizon, left + horizon, center + horizon),
   ancho: 100%, tam: 9.8pt, filetes: true, cebra: false, destacar-primera: true, partir: true,

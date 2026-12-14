@@ -256,12 +256,12 @@ Para pasar un monto de moneda corriente a moneda constante se lo *deflacta*, es 
 
 #formula([Monto a precios constantes], $V_i^((j)) = V_i dot "IPC"_(j\/0) / "IPC"_(i\/0)$)<f-deflactar>
 
-donde $V_i$ es el monto del período $i$ (período actual) a precios corrientes, $"IPC"_(i\/0)$ es el índice de ese período y $"IPC"_(j\/0)$ el del período $j$, cuyos pesos se quieren usar para expresar el monto. Ambos índices tienen base en el período $0$, es decir, $"IPC"_(0\/0) = 100$. Así, $V_i^((j))$ es el monto del período $i$ expresado en pesos del período $j$.
+donde $V_i$ es el monto del período $i$ a precios corrientes, $"IPC"_(i\/0)$ es el índice de ese período y $"IPC"_(j\/0)$ el del período $j$, cuyos pesos se quieren usar para expresar el monto. Ambos índices tienen base en el período $0$, es decir, $"IPC"_(0\/0) = 100$. Así, $V_i^((j))$ es el monto del período $i$ expresado en pesos del período $j$.
 
 Si se toma $j = 0$, la fórmula queda $V_i^((0)) = V_i dot 100 / "IPC"_(i\/0)$ y los montos quedan expresados en pesos del período base. Para comparar dos períodos se usa la variación porcentual:
 
 
-#formula([Variación porcentual], $"Var" % = (V_i / V_(t_j) - 1) dot 100$)
+#formula([Variación porcentual], caso: [del período $i$ al $j$, con los dos montos en pesos del período $j$], $"Var" % = (V_j / V_i^((j)) - 1) dot 100$)
 
 #ejemplo("Mutual")[La mutual ofrece tres planes de cobertura, que forman una variable ordinal: básico, intermedio y superior. Para saber si las actualizaciones de la cuota acompañaron la inflación, se comparan los ingresos de diciembre de 2024 y de diciembre de 2025 en pesos de un mismo mes.
 #tabla(([Plan de cobertura], [Dic. 2024 a precios corrientes (millones de \$)], [Dic. 2024 a precios constantes de dic. 2025 (millones de \$)], [Dic. 2025 (millones de \$)], [Variación a precios constantes (%)]), ([Básico], [18,0], [23,9], [25,8], [+7,7]),
@@ -271,7 +271,7 @@ Si se toma $j = 0$, la fórmula queda $V_i^((0)) = V_i dot 100 / "IPC"_(i\/0)$ y
   titulo: [Ingresos por cuotas sociales de una mutual de la ciudad de Santa Fe según plan de cobertura, a precios corrientes y a precios constantes de diciembre de 2025. Diciembre de 2024 y diciembre de 2025], fuente: [Ingresos: área contable de la mutual (datos ficticios). IPC: Instituto Provincial de Estadística y Censos (IPEC) de Santa Fe, Índice de Precios al Consumidor, nivel general (base 2014 = 100): diciembre de 2024 = 14.839,1; diciembre de 2025 = 19.743,0.], total: true, columnas: (2.3cm, 2.6cm, 3.9cm, 2.6cm, 2.6cm))
 
 #paso([Deflactar])[Se expresan los montos de diciembre de 2024 en pesos de diciembre de 2025 con la fórmula @f-deflactar. El cociente de los índices es $19.743,0 \/ 14.839,1 approx 1,3305$; por ejemplo, para el plan básico:
-$ V_"dic 2024"^"dic 2025" = 18,0 dot (19.743,0) / (14.839,1) approx 23,9 "millones." $]
+$ V_"dic 2024"^(("dic 2025")) = 18,0 dot (19.743,0) / (14.839,1) approx 23,9 "millones." $]
 
 #paso([Comparar])[Con los dos años en pesos de diciembre de 2025:
 - plan básico: $(25,8 \/ 23,9 - 1) dot 100 approx +7,7 %$;

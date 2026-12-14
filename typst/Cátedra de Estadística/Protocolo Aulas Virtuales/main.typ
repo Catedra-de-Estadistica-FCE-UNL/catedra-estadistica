@@ -11,10 +11,10 @@ Este protocolo vale para todas las asignaturas de la cátedra. Su objetivo es qu
 
 El aula funciona en dos niveles:
 
-- *Paneles HTML interactivos (nivel visible).* Son los bloques con diseño que ven los estudiantes en cada sección: encabezado de la materia, bienvenida, unidades, apps y enlaces de utilidad, espacios de consulta, avisos de examen, equipo docente y panel de uso interno. Cada panel está pegado en el editor del aula (modo código) y sus botones contienen los enlaces a los materiales.
+- *Paneles HTML interactivos (nivel visible).* Son los bloques con diseño que ven los estudiantes en cada sección: encabezado de la materia, bienvenida, unidades, apps y enlaces de utilidad, espacios de consulta, avisos de examen, equipo docente y panel de uso interno. Los paneles se guardan en el repositorio de GitHub de los banners y en el aula cada uno es un `<iframe>` que muestra la versión del repositorio: cuando el archivo cambia, el aula lo muestra sola. Sus botones contienen los enlaces a los materiales.
 - *Materiales enlazados (nivel oculto).* Son los archivos a los que apuntan los botones de los paneles. Según su tipo, están en el Drive de la cátedra o subidos al aula como recurso oculto pero disponible.
 
-Por eso, *cada vez que un material cambia de dirección, hay que actualizar el enlace en el panel que lo contiene* (ver sección 3).
+Por eso, *cada vez que un material cambia de dirección, hay que actualizar el enlace en el panel que lo contiene*, en el repositorio de los banners (ver sección 3).
 
 == Dónde está cada material y cómo llega al aula
 
@@ -41,7 +41,7 @@ Por eso, *cada vez que un material cambia de dirección, hay que actualizar el e
 #tener(titulo: [Antes de terminar, controlar que], en-linea: true, color: "primario", borde: 3pt)[
 - el archivo figure como «Disponible pero no visible en la página del curso»;
 - muestre la fecha de modificación y se abra en ventana emergente;
-- el botón del panel HTML lleve al archivo correcto (probarlo haciendo clic con la edición desactivada).
+- el botón del panel HTML lleve al archivo correcto (probarlo en el aula después del push, haciendo clic con la edición desactivada).
 ]
 
 = Cómo cambiar un enlace en un panel HTML
@@ -51,23 +51,22 @@ Por eso, *cada vez que un material cambia de dirección, hay que actualizar el e
 - *Archivo del Drive:* en el Drive, clic derecho sobre el archivo → «Compartir» → «Copiar vínculo». Verificar que el acceso permita verlo a quienes tienen el enlace.
 - *Recurso oculto pero disponible del aula:* con la edición activada, abrir el recurso y copiar la dirección que aparece en la barra del navegador (tiene la forma `.../mod/resource/view.php?id=...`).
 
-== Cómo localizar el enlace dentro del panel
+== Cómo cambiar el enlace en el panel
 
-+ Activar la edición del aula.
-+ En el panel que se quiere modificar, abrir el menú de tres puntos (⋮) → «Editar ajustes».
-+ En el editor, pasar al *modo código*: botón `</>` o «HTML» (si no se ve, tocar «Mostrar más botones»).
-+ Buscar con *Ctrl + F* la palabra `ENLACE`. Cada botón está entre dos marcas bien visibles:
+Los paneles no se editan en el aula: se cambian en el repositorio de los banners, y se lo pedimos a Claude en palabras, sin tocar el código.
 
-  `▼▼▼ ENLACE 3: "Trabajo Práctico" ▼▼▼` … `▲▲▲ FIN ENLACE 3 ▲▲▲`
++ *Pull:* «Hacé un pull del repositorio de los banners.»
++ *Pedir el cambio,* con la dirección nueva: «En la unidad 2 de LA, el botón del TP2 tiene que llevar a _(dirección)_.»
++ *Revisar* las capturas que muestra Claude: el texto, el orden de los botones y que cada botón lleve a donde tiene que llevar.
++ *Push:* «Hacé commit y push de los cambios.» Con eso alcanza: en uno o dos minutos el aula muestra el panel actualizado, sin tocar nada en el aula.
 
-  El comentario indica a qué botón corresponde ese enlace.
-+ Entre esas marcas, ubicar `href="..."` y reemplazar *todo lo que está entre las comillas* por la nueva dirección, sin borrar las comillas.
-+ Guardar los cambios y probar el botón con la edición desactivada.
+El paso a paso, con ejemplos, está en la guía _Actualizar los paneles HTML del aula virtual_.
 
 == Cuidados
 
-- El aula reescribe los enlaces vacíos (`href="#"`) como la dirección de la propia página. Por eso siempre hay que reemplazar todo el contenido entre comillas, no solo el símbolo `#`.
-- Los enlaces marcados *NO TOCAR* (en el panel de apps: «Sitios de interés» y «Volver») sirven para cambiar de pantalla dentro del mismo panel y no deben modificarse.
-- En el panel del equipo docente, las fotos se ubican igual: buscar `FOTO` y reemplazar lo que está entre las comillas de `src="..."`.
-- No editar el panel en modo visual (sin código): el editor puede borrar el diseño. Ante cualquier error, volver a pegar el código original del panel, que se guarda en el Drive de la cátedra.
+- *Nunca editar un panel en el aula:* el aula solo muestra el `<iframe>`, y el panel vive en el repositorio.
+- *El `<iframe>` del aula se toca solo en dos casos:* cuando hay un panel nuevo o cuando un panel cambió de alto. En los dos, Claude avisa y da el `<iframe>` listo para pegar (con la edición activada: ⋮ → «Editar ajustes» → *modo código*, pegarlo y guardar).
+- *No renombrar ni mover los archivos de los paneles:* de su nombre y su carpeta sale la dirección del `<iframe>`, y el aula deja de mostrarlo.
+- *No escribir claves ni datos reservados en los paneles:* todo lo del repositorio queda publicado en internet.
+- Si después del push el aula no muestra el cambio, avisar a Jonatán.
 - Los paneles de uso interno y los archivos internos deben quedar siempre «Ocultado a los estudiantes».

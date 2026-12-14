@@ -14,10 +14,10 @@
 #formula([Cuartiles], caso: [si los datos son agrupados se toma $n$ en vez de $n+1$],
   $"Posición" Q_i = (i (n+1))/4 quad "con" i = 1, 2 "y" 3$)
 #formula([Varianza], $s^2 = 1/(n-1) sum_(i=1)^n (x_i - overline(x))^2$)
-#formula([Coeficiente de variación], $"CV" = s/overline(x) dot 100 %$)
+#formula([Coeficiente de variación], $"CV" = s/overline(x) dot 100$)
 #formula([Rango], $R = x_"máx" - x_"mín"$)
 #formula([Rango intercuartílico], $Q_3 - Q_1$)
-#formula([Coeficiente de asimetría de Pearson], $A_p = (overline(x) - "Me")/s$)
+#formula([Coeficiente de asimetría de Pearson], $A_P = (3 (overline(x) - "Me"))/s$)
 #formula([Coeficiente de asimetría de Bowley], $A_B = ((Q_3 - "Me") - ("Me" - Q_1))/(("Me" - Q_1) + (Q_3 - "Me"))$)
 #formula([Diagrama de caja], caso: [región de valores alejados],
   $[Q_1 - 3(Q_3 - Q_1); Q_1 - 1,5(Q_3 - Q_1)) union \

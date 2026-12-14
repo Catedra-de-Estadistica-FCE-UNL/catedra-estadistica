@@ -167,12 +167,14 @@ $ P_L approx 0,479 dot 130,6 + 0,408 dot 123,5 + 0,112 dot 145,3 approx 129,3 . 
 
 Para medir cantidades se intercambian los papeles: se suman cantidades valorizadas a precios fijos.
 
-#formula([Índices de cantidad], caso: [Laspeyres, Paasche y Fisher], $Q_L^((t)) = (sum p_(i 0) q_(i t)) / (sum p_(i 0) q_(i 0)) dot 100 quad quad Q_P^((t)) = (sum p_(i t) q_(i t)) / (sum p_(i t) q_(i 0)) dot 100 quad quad Q_F^((t)) = sqrt(Q_L^((t)) Q_P^((t)))$)<f-cantidad>
+#formula([Índice de cantidad de Laspeyres], caso: [precios del período base], $Q_L^((t)) = (sum_(i=1)^n p_(i 0) q_(i t)) / (sum_(i=1)^n p_(i 0) q_(i 0)) dot 100$)<f-cantidad-laspeyres>
+#formula([Índice de cantidad de Paasche], caso: [precios del período actual], $Q_P^((t)) = (sum_(i=1)^n p_(i t) q_(i t)) / (sum_(i=1)^n p_(i t) q_(i 0)) dot 100$)<f-cantidad-paasche>
+#formula([Índice de cantidad de Fisher], $Q_F^((t)) = sqrt(Q_L^((t)) dot Q_P^((t)))$)<f-cantidad-fisher>
 #formula([Índice de valor], $I(V)^((t)) = (sum p_(i t) q_(i t)) / (sum p_(i 0) q_(i 0)) dot 100$)<f-valor>
 
 #prop("El valor se descompone en precio y cantidad", [$I(V)^((t)) = P_L^((t)) dot Q_P^((t)) \/ 100 = P_P^((t)) dot Q_L^((t)) \/ 100$ y, en consecuencia, $I(V)^((t)) = P_F^((t)) dot Q_F^((t)) \/ 100$.],
   (
-    ($P_L dot Q_P = (sum p_t q_0) / (sum p_0 q_0) dot (sum p_t q_t) / (sum p_t q_0) dot 100^2$, [Definiciones @f-laspeyres y @f-cantidad]),
+    ($P_L dot Q_P = (sum p_t q_0) / (sum p_0 q_0) dot (sum p_t q_t) / (sum p_t q_0) dot 100^2$, [Definiciones @f-laspeyres y @f-cantidad-paasche]),
     ($= (sum p_t q_t) / (sum p_0 q_0) dot 100^2 = I(V) dot 100$, [Se simplifica $sum p_t q_0$; definición @f-valor]),
     ($P_P dot Q_L = (sum p_t q_t) / (sum p_0 q_t) dot (sum p_0 q_t) / (sum p_0 q_0) dot 100^2 = I(V) dot 100$, [Análogo, simplificando $sum p_0 q_t$]),
     ($P_F dot Q_F = sqrt(P_L P_P Q_L Q_P) = sqrt((P_L Q_P) (P_P Q_L))$, [Definición de Fisher; conmutatividad]),
@@ -260,7 +262,8 @@ Por ejemplo, el salario de 2023 en pesos de diciembre de 2025 es $V_2023^((2025)
 
 #pregunta("Estudio contable")[Un inquilino dejó un depósito de garantía de \$ 350.000 en diciembre de 2022. Si el contrato prevé devolverlo actualizado por el IPC en diciembre de 2025, ¿cuánto hay que devolver?]
 
-#formula([Coeficiente de actualización], caso: [del período $0$ al período $t$], $c_(0,t) = "IPC"_t / "IPC"_0 quad quad "monto actualizado" = c_(0,t) dot "monto"_0$)<f-actualizacion>
+#formula([Coeficiente de actualización], caso: [del período $0$ al período $t$], $c_(0,t) = "IPC"_t / "IPC"_0$)<f-actualizacion>
+#formula([Monto actualizado], $"monto actualizado" = c_(0,t) dot "monto"_0$)
 
 #ejemplo("Estudio contable")[$c = 10.108,7 \/ 1.133,4 approx 8,9187$ y el monto actualizado es $350.000 dot 8,9187 approx 3.121.550$ pesos.
 

@@ -232,7 +232,7 @@ El gráfico adecuado depende del tipo de dato. Como las tablas, todo gráfico de
 #subsec[Histograma con clases heterogéneas: la densidad]
 En un histograma, *el área de cada rectángulo es proporcional a la frecuencia*. Si las clases son homogéneas, la altura puede ser la frecuencia (o el porcentaje), porque todas las bases son iguales. Si no lo son, la altura debe ser la *densidad de clase*.
 
-#formula([Densidad de clase], $d_i = f_i / A_i quad "o, en porcentaje," quad d_i = (100 dot h_i) / A_i$)<f-densidad>
+#formula([Densidad de clase], caso: [en porcentaje, $d_i = (100 dot h_i) \/ A_i$], $d_i = f_i / A_i$)<f-densidad>
 
 #prop("Propiedad del área", [En un histograma construido con la densidad porcentual, el área total es 100 y el área de cada rectángulo es el porcentaje de datos de su clase, cualesquiera sean las amplitudes.],
   (
@@ -396,7 +396,8 @@ El rango solo usa dos valores y es muy sensible a un valor alejado.
 La varianza mide cuánto se alejan, en promedio, los datos de la media. Como se calcula con los desvíos al cuadrado, se expresa en la unidad de la variable al cuadrado.
 
 #defi("Desviación estándar y coeficiente de variación")[La *desviación estándar* es la raíz cuadrada de la varianza; el *coeficiente de variación* expresa la desviación estándar como porcentaje de la media:
-#formula([Desviación estándar y CV], $s = sqrt(s^2) quad quad CV = s / overline(x) dot 100 quad (overline(x) > 0)$)]
+#formula([Desviación estándar], $s = sqrt(s^2)$)
+#formula([Coeficiente de variación], caso: [$overline(x) > 0$], $CV = s / overline(x) dot 100$)]
 
 La desviación estándar se expresa en la unidad de la variable; el coeficiente de variación no tiene unidad. Por eso se usa para comparar la variabilidad de lotes con medias distintas o con distintas unidades (por ejemplo, precios de quesos por kilo y de leches por litro).
 
@@ -452,7 +453,8 @@ Una distribución es *simétrica* respecto de un valor $c$ cuando los valores qu
 
 #defi("Momentos centrados")[El momento centrado de orden $r$ es $mu_r = 1/n sum_(i=1)^n (x_i - overline(x))^r$. Así, $mu_1 = 0$ (primera proposición de la sección 1.8) y $mu_2 = (n - 1) / n dot s^2$.]
 
-#formula([Coeficiente de asimetría], $g_1 = mu_3 / mu_2^(3\/2) quad quad "(de Pearson:" A_P = (3 (overline(x) - Me)) / s ")"$)
+#formula([Coeficiente de asimetría], $g_1 = mu_3 / mu_2^(3\/2)$)
+#formula([Coeficiente de asimetría de Pearson], $A_P = (3 (overline(x) - Me)) / s$)
 
 Al elevar los desvíos al cubo se conserva su signo: si los desvíos positivos grandes predominan, $mu_3 > 0$ y la asimetría es positiva. Dividir por $mu_2^(3\/2)$ hace que el coeficiente no tenga unidad.
 
@@ -554,7 +556,7 @@ Hasta ahora analizamos una variable por vez. Cuando se observan *dos* variables 
 
 #defi("Independencia estadística")[Las variables son *independientes* (no están asociadas) si todas las distribuciones condicionales de $Y$ son iguales entre sí, y por lo tanto iguales a la marginal: $f_(i j) \/ f_(i dot) = f_(dot j) \/ n$ para todo $i, j$. Equivalentemente, $f_(i j) = (f_(i dot) dot f_(dot j)) \/ n$: la frecuencia *esperada bajo independencia*, que se anota $e_(i j)$.]
 
-#formula([Valor chi-cuadrado], $chi^2 = sum_(i=1)^r sum_(j=1)^c (f_(i j) - e_(i j))^2 / e_(i j) quad "con" quad e_(i j) = (f_(i dot) f_(dot j)) / n$)
+#formula([Valor chi-cuadrado], caso: [con frecuencias esperadas $e_(i j) = f_(i dot) f_(dot j) \/ n$], $chi^2 = sum_(i=1)^r sum_(j=1)^c (f_(i j) - e_(i j))^2 / e_(i j)$)
 
 #prop("El valor chi-cuadrado y la independencia", [$chi^2 >= 0$, y $chi^2 = 0$ si y solo si las variables son independientes en la tabla.],
   (
@@ -563,7 +565,7 @@ Hasta ahora analizamos una variable por vez. Cuando se observan *dos* variables 
     ($chi^2 = 0 <==> f_(i j) = e_(i j) = (f_(i dot) f_(dot j)) / n quad forall i, j quad square$, [Definición de independencia]),
   ), cierre: [Cuanto más se alejan las frecuencias observadas de las esperadas bajo independencia, mayor es $chi^2$. Pero $chi^2$ crece con $n$ y con el tamaño de la tabla: para medir la *intensidad* de la asociación se usa un coeficiente acotado.])
 
-#formula([Coeficiente de contingencia de Pearson], $C = sqrt(chi^2 / (chi^2 + n)) quad quad 0 <= C < C_max = sqrt((q - 1) / q), quad q = min(r, c)$)
+#formula([Coeficiente de contingencia de Pearson], caso: [$0 <= C < C_max = sqrt((q - 1) \/ q)$, con $q = min(r, c)$], $C = sqrt(chi^2 / (chi^2 + n))$)
 
 Como $C$ nunca alcanza el valor 1, conviene compararlo con su máximo posible: el cociente $C \/ C_max$ va de 0 a 1.
 
@@ -582,7 +584,7 @@ Como $C$ nunca alcanza el valor 1, conviene compararlo con su máximo posible: e
 #subsec[Asociación entre variables ordinales: coeficiente de Spearman]
 Cuando las dos variables son al menos ordinales, se puede analizar si los *órdenes* coinciden: si a mayor rango en una variable corresponde mayor rango en la otra.
 
-#formula([Coeficiente de correlación por rangos de Spearman], $r_s = 1 - (6 sum_(i=1)^n d_i^2) / (n (n^2 - 1)) quad "con" quad d_i = "rango"(x_i) - "rango"(y_i)$)<f-spearman>
+#formula([Coeficiente de correlación por rangos de Spearman], caso: [con $d_i = "rango"(x_i) - "rango"(y_i)$], $r_s = 1 - (6 sum_(i=1)^n d_i^2) / (n (n^2 - 1))$)<f-spearman>
 
 $r_s$ va de −1 (órdenes exactamente inversos) a 1 (órdenes idénticos); cerca de 0 indica que no hay asociación monótona. La fórmula @f-spearman vale cuando no hay empates.
 

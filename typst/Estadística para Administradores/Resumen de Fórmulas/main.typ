@@ -45,7 +45,7 @@
 = Probabilidad básica
 
 #formula([Regla de la adición], $P(A union B) = P(A) + P(B) - P(A inter B)$)
-#formula([Probabilidad de $A$ condicionado a $B$], $P(A | B) = P(A inter B)/P(B), quad "con" P(B) != 0$)
+#formula([Probabilidad de $A$ condicionado a $B$], caso: [$P(B) != 0$], $P(A | B) = P(A inter B) / P(B)$)
 #formula([Teorema de Bayes], caso: [siendo $B_1, B_2, dots, B_k$ eventos mutuamente excluyentes y colectivamente exhaustivos],
   $P(B_1 | A) = \
   (P(A | B_1) dot P(B_1))/(P(A | B_1) dot P(B_1) + P(A | B_2) dot P(B_2) + dots + P(A | B_k) dot P(B_k))$)

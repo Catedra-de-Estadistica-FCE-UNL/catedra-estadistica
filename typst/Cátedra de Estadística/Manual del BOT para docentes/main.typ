@@ -227,6 +227,31 @@ Con `/mis_recordatorios` cada docente elige si quiere ese recordatorio, a qué h
 cuánta anticipación: 1, 2, 3 días o una semana antes (se pueden marcar varios). Se guarda al tocar cada botón. Quien
 nunca lo cambió lo recibe con la configuración común de la cátedra.
 
+== Tareas asignadas y para revisar <avisos-tareas>
+
+Cada 5 minutos el bot mira la planilla de tareas y avisa lo que cambió:
+
+- a cada docente, las tareas sin terminar en las que ahora figura como encargado o como revisor (las que solo revisa
+  van con 🔍);
+- a quien revisa una tarea, cuando esa tarea pasa a *En revisión*.
+
+#chat(titulo: [Bot de profes],
+  bot([🆕 *Pérez, te asignaron 1 tarea(s):*
+
+    *1. 🔍 Corregir el Parcial 1* \
+    …
+
+    🔵 *1 tarea(s) para revisar* (pasaron a En revisión):
+
+    *2. Armar el Parcial 1 (tema 2)* \
+    …],
+    botones: ([1\. Corregir el Parcial 1], [2\. Armar el Parcial 1 (tema 2)], [📋 Mis tareas])),
+)
+
+Da lo mismo si el cambio se hizo desde el bot o a mano en la planilla. Lo que un docente cambia desde el bot no se le
+avisa a él (sí a los demás). Corregir el texto de una tarea o moverla de fila no cuenta como tarea nueva, y las tareas
+ya terminadas no se avisan.
+
 == Qué se cursa hoy: `/hoy` <hoy>
 
 Para cada asignatura, las comisiones que cursan hoy con su horario, aula y docentes y lo que se ve; los feriados,
@@ -628,7 +653,8 @@ editar la planilla. Ninguna advertencia frena al bot: son cosas para revisar.
 
 = Avisos que les llegan a los docentes <alertas>
 
-Por el bot de profes les pueden llegar estos avisos. Cada uno se activa por docente: para recibirlos (o dejar de
+Además del recordatorio de tareas (@recordatorios) y de los avisos de tareas asignadas y para revisar
+(@avisos-tareas), que les llegan a todos, por el bot de profes les pueden llegar estos avisos. Cada uno se activa por docente: para recibirlos (o dejar de
 recibirlos), pedírselo a quien administra los bots.
 
 #tabla(([Aviso], [Cuándo llega], [Qué trae]), columnas: (3.2cm, 1fr, 1fr), alinear: left + horizon, ancho: 100%,

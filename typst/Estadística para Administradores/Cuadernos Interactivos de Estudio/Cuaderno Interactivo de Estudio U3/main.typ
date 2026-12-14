@@ -144,7 +144,11 @@ Los datos con los que se trabajó hasta ahora eran, en general, *de corte transv
 
 Una serie de tiempo puede pensarse como el resultado de la combinación de distintos movimientos. En las series anuales se distinguen tres:
 
-#defi("Componentes de una serie anual")[La *tendencia* ($T$) es el movimiento de largo plazo de la serie: su crecimiento, su disminución o su estabilidad a lo largo de muchos años. El *ciclo* ($C$) está formado por oscilaciones alrededor de la tendencia que duran más de un año y no tienen una duración fija, asociadas en general a las fases de expansión y recesión de la economía. La *irregularidad* ($I$) reúne los movimientos imprevisibles, de corta duración, debidos a hechos aislados: una inundación, un conflicto gremial, una medida de gobierno.]
+#momentos(
+  ([COMPONENTE $T$], [Tendencia], [El movimiento de largo plazo de la serie: su crecimiento, su disminución o su estabilidad a lo largo de muchos años.]),
+  ([COMPONENTE $C$], [Ciclo], [Oscilaciones alrededor de la tendencia que duran más de un año y no tienen una duración fija, asociadas en general a las fases de expansión y recesión de la economía.]),
+  ([COMPONENTE $I$], [Irregularidad], [Movimientos imprevisibles, de corta duración, debidos a hechos aislados: una inundación, un conflicto gremial, una medida de gobierno.]),
+)
 
 #subsec[Antes de analizar: series en moneda corriente]
 

@@ -134,7 +134,7 @@ Los datos con los que se trabajó hasta ahora eran, en general, *de corte transv
     ([Municipio], [Recaudación de la tasa general de inmuebles], [Trimestral]),
     ([Terminal de ómnibus], [Pasajeros que salen de la terminal], [Trimestral]),
     ([Empresa de servicios], [Llamadas al centro de atención], [Mensual]),
-  titulo: [Ejemplos de series de tiempo en distintas organizaciones], fuente: [Elaboración propia de la cátedra.], alinear: (left, left, left), columnas: (3cm, 1fr, 2.6cm))
+  titulo: [Ejemplos de series de tiempo en distintas organizaciones], fuente: [Elaboración propia de la cátedra.], alinear: (left, left, left), columnas: (auto, 1fr, auto))
 
 #concepto("Para qué sirve analizar una serie de tiempo")[El análisis de una serie de tiempo permite *describir* cómo evolucionó una variable, *separar* los movimientos que la componen (de largo plazo, estacionales, cíclicos e irregulares) y *pronosticar* sus valores en los períodos siguientes, bajo el supuesto de que el comportamiento observado se mantiene.]
 

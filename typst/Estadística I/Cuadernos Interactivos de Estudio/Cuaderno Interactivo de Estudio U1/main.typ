@@ -597,18 +597,17 @@ $sum d_i^2 = 28$ y $r_s = 1 - 6 dot 28 \/ (8 dot 63) = 1 - 168 \/ 504 approx 0,6
 
 #sec("1.14", [Del análisis al informe técnico], min: 10)
 
-#pregunta("Consultora")[El cliente no va a leer la base de datos ni las salidas de InfoStat. ¿Qué tiene que tener un informe técnico para que pueda tomar una decisión con él?]
+#pregunta("Consultora")[Quien encarga un estudio no suele leer la base de datos ni las salidas de InfoStat. ¿Qué conviene que tenga un informe técnico para que pueda tomar una decisión con él?]
 
-En la AATD 1 van a elaborar un *informe técnico* con microdatos de una base económica. Un buen informe aplica todo lo trabajado en la unidad:
-- parte de una *pregunta económica* clara y define las variables en tiempo y espacio, con su fuente;
-- usa tablas y gráficos adecuados a cada tipo de dato, con título, leyendas y fuente, sin cortar el eje de las frecuencias;
-- elige la medida adecuada y lo justifica (media o mediana; desvío o rango intercuartílico); compara montos de distintos períodos a precios constantes;
-- muestra la variabilidad, la concentración y los valores atípicos, no solo los promedios;
-- distingue *asociación* de *causalidad* y lo que los datos permiten concluir de lo que no;
-- comunica en lenguaje claro para un lector no especializado, con un resumen ejecutivo al principio.
+No hay una única forma de escribir un informe técnico, pero sí algunos criterios que, en general, ayudan a que cumpla su propósito. Se sugiere que:
+- parta de una *pregunta económica* clara y defina las variables en tiempo y espacio, con su fuente;
+- use tablas y gráficos adecuados a la escala de cada variable, con título, encabezados y ejes en contexto y fuente, de modo que se entiendan por sí mismos;
+- elija la medida más representativa y justifique la elección (media o mediana; desvío o rango intercuartílico), y presente cada resultado con su unidad;
+- muestre la variabilidad y los valores atípicos, no solo los promedios, y compare montos de distintos períodos a precios constantes;
+- distinga *asociación* de *causalidad*: qué permiten afirmar los datos y qué no;
+- comunique en un lenguaje claro para un lector no especializado, con un resumen al principio.
 
-
-
+#video([Del dato al informe: aspectos básicos para escribir un informe estadístico], "https://studio.youtube.com/video/0HKEM8-b5JQ/edit", dur: 5)[Una estructura posible para un informe estadístico y algunas recomendaciones para cada parte, del título a las conclusiones. Al final, una lista de preguntas para revisar el propio informe.]
 
 #tener[Si usan inteligencia artificial para redactar o calcular, cada número se verifica con el software y la entrega incluye una declaración de uso (qué herramienta, para qué y qué verificaron). La IA puede elegir mal la medida, confundir media con mediana o afirmar más de lo que los datos permiten: la responsabilidad del informe es de ustedes.]
 

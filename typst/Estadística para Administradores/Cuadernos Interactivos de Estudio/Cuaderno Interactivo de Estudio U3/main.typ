@@ -144,11 +144,11 @@ Los datos con los que se trabajó hasta ahora eran, en general, *de corte transv
 
 Una serie de tiempo puede pensarse como el resultado de la combinación de distintos movimientos. En las series anuales se distinguen tres:
 
-#momentos(
-  ([COMPONENTE $T$], [Tendencia], [El movimiento de largo plazo de la serie: su crecimiento, su disminución o su estabilidad a lo largo de muchos años.]),
-  ([COMPONENTE $C$], [Ciclo], [Oscilaciones alrededor de la tendencia que duran más de un año y no tienen una duración fija, asociadas en general a las fases de expansión y recesión de la economía.]),
-  ([COMPONENTE $I$], [Irregularidad], [Movimientos imprevisibles, de corta duración, debidos a hechos aislados: una inundación, un conflicto gremial, una medida de gobierno.]),
-)
+#defi([Tendencia ($T$)])[Es el movimiento de largo plazo de la serie: su crecimiento, su disminución o su estabilidad a lo largo de muchos años.]
+
+#defi([Ciclo ($C$)])[Son las oscilaciones alrededor de la tendencia que duran más de un año y no tienen una duración fija, asociadas en general a las fases de expansión y recesión de la economía.]
+
+#defi([Irregularidad ($I$)])[Son los movimientos imprevisibles, de corta duración, debidos a hechos aislados: una inundación, un conflicto gremial, una medida de gobierno.]
 
 #subsec[Antes de analizar: series en moneda corriente]
 
@@ -222,7 +222,7 @@ La recta de tendencia es $hat(T) = 4.163,3 + 171,2 t$, con $t = 0$ en 2015, y $r
 
 Cuando los datos son trimestrales, cuatrimestrales, mensuales o de cualquier período menor al año, aparece un cuarto componente.
 
-#defi("Variación estacional")[Es el movimiento de la serie que se repite con regularidad en los mismos períodos de cada año, debido al clima, al calendario, a las costumbres o a las normas: las vacaciones, las fiestas, el inicio de clases, los vencimientos impositivos. La cantidad de estaciones por año se indica con $L$: $L = 4$ en series trimestrales, $L = 3$ en cuatrimestrales, $L = 12$ en mensuales.]
+#defi([Variación estacional ($E$)])[Es el movimiento de la serie que se repite con regularidad en los mismos períodos de cada año, debido al clima, al calendario, a las costumbres o a las normas: las vacaciones, las fiestas, el inicio de clases, los vencimientos impositivos. La cantidad de estaciones por año se indica con $L$: $L = 4$ en series trimestrales, $L = 3$ en cuatrimestrales, $L = 12$ en mensuales.]
 
 #concepto("Modelo multiplicativo")[Se supone que el valor observado de la serie resulta del producto de sus componentes: $Y = T dot E dot C dot I$, donde $E$ es la variación estacional. En este modelo, la estacionalidad se expresa como un *porcentaje* de la tendencia: un trimestre con índice estacional de 117 % está, por efecto de la estación, un 17 % por encima del nivel que le correspondería por la tendencia-ciclo.]
 

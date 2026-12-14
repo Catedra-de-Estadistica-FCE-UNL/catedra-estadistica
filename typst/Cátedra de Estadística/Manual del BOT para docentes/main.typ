@@ -14,7 +14,7 @@ feriados y las evaluaciones de un *cronograma en Google Sheets*, que el equipo d
 
 #tabla(([Para…], [se usa…], [Sección]), columnas: (1fr, 5.2cm, 1.6cm), alinear: (left + horizon, left + horizon, center + horizon), ancho: 100%,
   ([ver y actualizar mis tareas, o crear una nueva], [`/tareas`], [@tareas]),
-  ([elegir cuándo me llega el recordatorio de tareas], [`/mis_recordatorios`], [@recordatorios]),
+  ([elegir cuándo me llega el recordatorio de tareas y qué avisos de tareas recibo], [`/mis_recordatorios`], [@recordatorios]),
   ([saber qué comisiones cursan hoy y qué ven], [`/hoy`], [@hoy]),
   ([leer un protocolo o una guía de la cátedra], [`/guias`], [@guias]),
   ([leer las consultas anónimas de los estudiantes], [`/consultas`], [@consultas]),
@@ -251,6 +251,9 @@ Cada 5 minutos el bot mira la planilla de tareas y avisa lo que cambió:
 Da lo mismo si el cambio se hizo desde el bot o a mano en la planilla. Lo que un docente cambia desde el bot no se le
 avisa a él (sí a los demás). Corregir el texto de una tarea o moverla de fila no cuenta como tarea nueva, y las tareas
 ya terminadas no se avisan.
+
+Los dos avisos vienen activados. Cada uno se apaga (o se vuelve a activar) por separado en `/mis_recordatorios`, con
+los botones #boton[Asignadas] y #boton[Para revisar], que están debajo de los del recordatorio diario.
 
 == Qué se cursa hoy: `/hoy` <hoy>
 

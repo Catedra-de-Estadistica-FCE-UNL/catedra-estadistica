@@ -40,10 +40,11 @@ $CAT/Acuerdos generales de cátedra|$GEN/Acuerdos generales de cátedra.pdf|
 $CAT/Uso de Typst|$GEN/Uso de Typst.pdf|
 $CAT/Actualización de HTML de aula virtual|$GEN/Actualización de HTML de aula virtual.pdf|
 $CAT/Manual del BOT para docentes|$GEN/Manual del BOT para docentes.pdf|
+$CAT/Cronograma de clases de consulta para exámenes_Estadística (LA-LE-CP)|$GEN/Cronograma de clases de consulta para exámenes_Estadística (LA-LE-CP).pdf|
+$CAT/Cronograma de clases de consulta para exámenes_Inferencia Estadística|$GEN/Cronograma de clases de consulta para exámenes_Inferencia Estadística.pdf|
 $EA/Consigna AATD1|$LA/Consigna AATD1.pdf|
 $EA/Modalidad de Cursado|$LA/Modalidad de cursado.pdf|
 $EA/Programa modificado|$LA/Programa modificado.pdf|
-$EA/Cronograma de Clases de Consulta Exámenes|$LA/Cronograma de Clases de Consulta Exámenes.pdf|
 $EA/Cronograma de Consulta Permanentes|$LA/Cronograma de Consulta Permanentes.pdf|
 $EA/Resumen de Fórmulas|$LA/Resumen de Fórmulas.pdf|
 $EA/Cuadernos Interactivos de Estudio/Cuaderno Interactivo de Estudio U1|$LA/Cuadernos interactivos de estudio/Cuaderno Interactivo de Estudio_U1.pdf|
@@ -58,7 +59,6 @@ $EA/TP y Resoluciones/TP3|$LA/TP y resoluciones/Resoluciones TP3.pdf|true
 $EI/Consigna AATD1|$LE/Consigna AATD1.pdf|
 $EI/Modalidad de Cursado|$LE/Modalidad de cursado.pdf|
 $EI/Programa Modificado|$LE/Programa modificado.pdf|
-$EI/Cronograma de Clases de Consulta Exámenes|$LE/Cronograma de Clases de Consulta Exámenes.pdf|
 $EI/Cronograma de Consulta Permanentes|$LE/Cronograma de Consulta Permanentes.pdf|
 $EI/Resumen de Fórmulas|$LE/Resumen de Fórmulas.pdf|
 $EI/Cuadernos Interactivos de Estudio/Cuaderno Interactivo de Estudio U1|$LE/Cuadernos interactivos de estudio/Cuaderno Interactivo de Estudio_U1.pdf|

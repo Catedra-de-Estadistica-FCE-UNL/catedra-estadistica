@@ -9,7 +9,7 @@ La asignatura se desarrolla con una modalidad teórico-práctica centrada en la 
   Grano Litoral es un tostadero santafesino ficticio, inspirado en los comercios de café de la ciudad, cuya dueña tiene que decidir si abre un nuevo local frente a la Ciudad Universitaria. Sus datos fueron construidos por la cátedra con fines didácticos y nos acompañan en todas las unidades, con nuevas preguntas en cada una. Los cuadernos y los trabajos prácticos suman ejemplos de otras organizaciones: empresas, organismos públicos, cooperativas, instituciones de salud y organizaciones sociales.
 ]
 
-= Cómo trabajamos: dos tiempos que se complementan
+= Cómo trabajamos: interacción pedagógica y trabajo autónomo
 
 La interacción pedagógica (los encuentros presenciales con guion de clase, las clases de consulta y las instancias de evaluación) se sostiene en un *trabajo autónomo* diseñado por la cátedra: el tiempo propio de cada estudiante para apropiarse de los conceptos, ejercitar los procedimientos y registrar sus dudas, de modo que llegue a cada clase con preguntas. Las horas de trabajo autónomo están estimadas en cada sección del Cuaderno Interactivo de Estudio y en cada trabajo práctico, y el cronograma las discrimina semana a semana junto con las de interacción pedagógica. Cada unidad se recorre así en tres momentos:
 
